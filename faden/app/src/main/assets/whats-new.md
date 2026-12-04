@@ -6,6 +6,9 @@
   what the in-app update notice reads. Add a "## x.y.z" section before tagging vx.y.z.
 -->
 
+## 0.18.1
+- Double tap to open NSFW posts no longer shows a message on every first tap. It only reminds you the setting is on when a second tap comes too slowly to open the post
+
 ## 0.18.0
 - Reddit API setup explains Reddit's October 31, 2026 cutoff and walks you through using RedReader's client ID, with a link to the full guide
 - Submit feedback: report a bug or suggest an idea on GitHub from Settings › Everything else
