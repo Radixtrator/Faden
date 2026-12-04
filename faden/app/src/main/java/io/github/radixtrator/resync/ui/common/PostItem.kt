@@ -79,10 +79,22 @@ const val NSFW_TAP_WINDOW_MS = 2_000L
  */
 fun nsfwSecondTap(armedAt: Long, now: Long): Boolean = armedAt > 0 && now - armedAt in 0..NSFW_TAP_WINDOW_MS
 
+/** A tap this long after an earlier one that didn't open the post reads as "why won't it open?", not a stray tap. */
+const val NSFW_RETRY_WINDOW_MS = 10_000L
+
+/**
+ * Whether a tap at [now] that doesn't open the post should explain why: only when it's a retry, tapping the same post
+ * again too slowly after an earlier tap ([armedAt]) also did nothing. That's someone who forgot the setting is on;
+ * a lone stray tap, which the setting is there to swallow, stays silent.
+ */
+fun nsfwForgotSetting(armedAt: Long, now: Long): Boolean =
+    armedAt > 0 && now - armedAt in (NSFW_TAP_WINDOW_MS + 1)..NSFW_RETRY_WINDOW_MS
+
 /**
  * Wraps [post]'s open actions for "Double tap to open NSFW posts": in the Frontpage, Popular and All feeds the first
- * tap on an NSFW post only says to tap again, and a second one within [NSFW_TAP_WINDOW_MS] opens it. Elsewhere, or
- * with the setting off, actions pass straight through.
+ * tap on an NSFW post does nothing, and a second one within [NSFW_TAP_WINDOW_MS] opens it. A toast reminds of the
+ * setting only when a slow second tap suggests it was forgotten ([nsfwForgotSetting]). Elsewhere, or with the
+ * setting off, actions pass straight through.
  */
 @Composable
 fun rememberNsfwTapGuard(post: Post): (() -> Unit) -> Unit {
@@ -96,8 +108,10 @@ fun rememberNsfwTapGuard(post: Post): (() -> Unit) -> Unit {
                 !guarded -> open()
                 nsfwSecondTap(armedAt[0], now) -> { armedAt[0] = 0L; open() }
                 else -> {
+                    if (nsfwForgotSetting(armedAt[0], now)) {
+                        Toast.makeText(context, t("Double tap to open NSFW posts is on: tap twice quickly"), Toast.LENGTH_SHORT).show()
+                    }
                     armedAt[0] = now
-                    Toast.makeText(context, t("NSFW post: tap again to open"), Toast.LENGTH_SHORT).show()
                 }
             }
         }

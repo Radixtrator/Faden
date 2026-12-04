@@ -55,7 +55,7 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Blur NSFW only on Frontpage, Popular & All" to "NSFW nur auf Titelseite, Beliebt & Alle verwischen",
     "Double tap to open NSFW posts" to "NSFW-Beiträge erst bei zweitem Tippen öffnen",
     "On Frontpage, Popular & All" to "Auf Titelseite, Beliebt & Alle",
-    "NSFW post: tap again to open" to "NSFW-Beitrag: zum Öffnen nochmal tippen",
+    "Double tap to open NSFW posts is on: tap twice quickly" to "Doppeltippen für NSFW-Beiträge ist an: zweimal schnell tippen",
     "Show NSFW previews unblurred everywhere else" to "NSFW-Vorschauen überall sonst unverwischt zeigen",
     "Blur spoiler previews" to "Spoiler-Vorschauen verwischen",
     "Show post flair" to "Pfosten-Flair zeigen",
