@@ -6,6 +6,11 @@
   what the in-app update notice reads. Add a "## x.y.z" section before tagging vx.y.z.
 -->
 
+## 0.18.0
+- Reddit API setup explains Reddit's October 31, 2026 cutoff and walks you through using RedReader's client ID, with a link to the full guide
+- Submit feedback: report a bug or suggest an idea on GitHub from Settings › Everything else
+- Double tap to open NSFW posts: in the Frontpage, Popular and All feeds, an NSFW post opens only on a second tap. Turn it on in Settings › Content
+
 ## 0.17.0
 - Offline reading: feeds and threads you've already opened still load without a connection, marked "Offline – showing saved copy"
 - Video posts: pick a video when posting, or share one to Faden, and watch it upload
