@@ -3,6 +3,7 @@
 package io.github.radixtrator.resync.ui.settings
 
 import io.github.radixtrator.resync.data.DONATE_URL
+import io.github.radixtrator.resync.data.feedbackUrl
 import io.github.radixtrator.resync.ui.common.Symbols
 import android.Manifest
 import android.content.Context
@@ -579,6 +580,10 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
                 onClick = { nav.openExternal(DONATE_URL) },
                 supportingContent = { Text(t("Donate on Ko-fi. Faden stays free either way")) },
             ) { Text(t("Support Faden")) }
+            ListItem(
+                onClick = { nav.openExternal(feedbackUrl(BuildConfig.VERSION_NAME, Build.VERSION.RELEASE)) },
+                supportingContent = { Text(t("Report a bug or suggest an idea on GitHub")) },
+            ) { Text(t("Submit feedback")) }
             if (notesOpen) WhatsNewDialog(t("What's new"), container.whatsNew, onDismiss = { notesOpen = false })
         }
     }

@@ -130,6 +130,8 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Say when a new version is out on GitHub" to "Melden, wenn eine neue Version auf GitHub da ist",
     "Support Faden" to "Faden unterstützen",
     "Donate on Ko-fi. Faden stays free either way" to "Auf Ko-fi spenden. Faden bleibt so oder so kostenlos",
+    "Submit feedback" to "Feedback senden",
+    "Report a bug or suggest an idea on GitHub" to "Einen Fehler melden oder eine Idee vorschlagen, auf GitHub",
     "Enjoying Faden?" to "Gefällt dir Faden?",
     "Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going." to
         "Faden ist kostenlos, ohne Werbung und Tracking, und bleibt es auch. Wenn es dir nützt, hilft eine Spende auf Ko-fi, es am Laufen zu halten.",
