@@ -465,6 +465,9 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
                 if (settings.tapToCollapse) t("Tap a comment to collapse it; hold it for options") else t("Hold a comment to collapse it; tap it for options"),
                 settings.tapToCollapse,
             ) { v -> update { it.copy(tapToCollapse = v) } }
+            Toggle(t("Collapse parent"), t("Collapsing a comment hides its own text too, not just its replies"), settings.collapseParent) { v ->
+                update { it.copy(collapseParent = v) }
+            }
             Toggle(t("Comment navigation buttons"), t("Jump between top-level comments"), settings.commentNavigation) { v -> update { it.copy(commentNavigation = v) } }
             Toggle(t("Volume key navigation"), t("Volume buttons jump between top-level comments"), settings.volumeKeyNavigation) { v -> update { it.copy(volumeKeyNavigation = v) } }
             Toggle(t("Remember comment position"), t("Reopen posts where you left off, threads folded as you left them"), settings.rememberCommentPosition) { v -> update { it.copy(rememberCommentPosition = v) } }

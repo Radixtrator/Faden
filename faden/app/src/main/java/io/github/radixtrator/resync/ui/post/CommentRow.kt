@@ -235,8 +235,8 @@ internal fun CommentRow(
             ) {
                 CommentHeader(comment, avatarUrl, collapsed, hiddenCount, isNew)
                 // Collapsing a reply chain keeps the comment itself readable (Sync's default); a lone
-                // comment folds to its header.
-                if (!collapsed || hiddenCount > 0) {
+                // comment folds to its header, and so does every collapsed one with Comment options › "Collapse parent".
+                if (!collapsed || (hiddenCount > 0 && !display.collapseParent)) {
                     val split = remember(comment.bodyHtml, comment.gifs, display.commentGifs) {
                         if (display.commentGifs) cachedGifBody(comment.bodyHtml, comment.gifs) else GifBody(comment.bodyHtml, emptyList())
                     }

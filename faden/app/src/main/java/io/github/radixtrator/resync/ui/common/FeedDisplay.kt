@@ -55,6 +55,7 @@ data class FeedDisplay(
     val commentSwipe: Boolean = true,
     val commentSwipeStages: List<SwipeAction> = emptyList(),
     val tapToCollapse: Boolean = false,
+    val collapseParent: Boolean = false,
     val commentGifs: Boolean = true,
     val linkCards: Boolean = true,
     /** Whether the connection is metered right now, which "Data saving mode: on mobile data" goes by. */
@@ -113,6 +114,7 @@ data class FeedDisplay(
             commentSwipe = settings.commentSwipe,
             commentSwipeStages = settings.commentSwipeStages,
             tapToCollapse = settings.tapToCollapse,
+            collapseParent = settings.collapseParent,
             commentGifs = settings.commentGifs,
             linkCards = settings.linkCards,
             metered = metered,
