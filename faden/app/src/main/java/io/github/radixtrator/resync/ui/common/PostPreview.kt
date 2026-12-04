@@ -6,6 +6,11 @@ import androidx.compose.foundation.BorderStroke
 import androidx.compose.foundation.background
 import androidx.compose.foundation.border
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.pager.HorizontalPager
+import androidx.compose.foundation.pager.rememberPagerState
 import androidx.compose.foundation.layout.aspectRatio
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
@@ -47,7 +52,9 @@ import io.github.radixtrator.resync.data.PostLayout
 import io.github.radixtrator.resync.data.PostMedia
 import io.github.radixtrator.resync.i18n.t
 import io.github.radixtrator.resync.ui.navigation.LocalFrontpageOrAllFeed
+import io.github.radixtrator.resync.ui.navigation.LocalNavigator
 import io.github.radixtrator.resync.ui.theme.FadenColors
+import kotlin.math.abs
 import kotlin.math.min
 import kotlin.math.roundToInt
 
@@ -117,6 +124,18 @@ fun CardPreview(post: Post, onClick: () -> Unit, modifier: Modifier = Modifier, 
     val ratio = image.aspectRatio.coerceIn(0.5f, 2.2f)
     // About a column's width: a three-column grid of cards needn't fetch 1080px previews.
     val columnWidth = LocalWindowInfo.current.containerSize.width / LocalFeedColumns.current
+    // A gallery's pictures swipe sideways in the preview itself. The pager takes those drags, so a swipe on the
+    // picture never reaches the post's swipe actions: those are swiped on the title. Blurred or data-saving previews
+    // stay a single frame.
+    val gallery = (post.media as? PostMedia.Gallery)?.images?.takeIf { it.size > 1 && !blur && !saving }
+    val pager = if (gallery != null) rememberPagerState { gallery.size } else null
+    // The frame takes the first picture's shape. At full height ("Full height", "Preview full height") a picture of
+    // another shape shows whole in it, with bars; one of about the same shape fills it like the first. Cropped
+    // previews crop them all alike.
+    val fullHeight = height == null && maxHeight == null
+    fun fits(page: Int) = fullHeight && page > 0 && gallery != null &&
+        abs(gallery[page].aspectRatio.coerceIn(0.5f, 2.2f) / ratio - 1f) > 0.05f
+    val nav = LocalNavigator.current
     Box(
         modifier
             .fillMaxWidth()
@@ -135,10 +154,24 @@ fun CardPreview(post: Post, onClick: () -> Unit, modifier: Modifier = Modifier, 
             )
             .background(MaterialTheme.colorScheme.surfaceVariant)
             // Holding it peeks at the picture, in feeds.
-            .peekableClick(post, onClick),
+            .then(if (pager == null) Modifier.peekableClick(post, onClick) else Modifier),
     ) {
-        // Data saving leaves the preview unloaded: the empty frame keeps its size, with the post's type in it.
-        if (!saving) {
+        if (gallery != null && pager != null) {
+            HorizontalPager(pager, Modifier.matchParentSize(), beyondViewportPageCount = 1) { page ->
+                // The first picture keeps the preview's own click; the others open the viewer on themselves.
+                val open = if (page == 0) onClick else ({ nav.openMedia(post, start = page) })
+                Box(Modifier.fillMaxSize().peekableClick(post, open, page = page)) {
+                    AsyncImage(
+                        model = rememberPreviewRequest(if (page == 0) image.urlFor(columnWidth) else gallery[page].urlFor(columnWidth)),
+                        contentDescription = null,
+                        contentScale = if (fits(page)) ContentScale.Fit else ContentScale.Crop,
+                        modifier = Modifier.matchParentSize(),
+                    )
+                }
+            }
+            PageCount(pager.currentPage + 1, gallery.size, Modifier.align(Alignment.TopEnd).padding(8.dp))
+        } else if (!saving) {
+            // Data saving leaves the preview unloaded: the empty frame keeps its size, with the post's type in it.
             AsyncImage(
                 model = rememberPreviewRequest(image.urlFor(columnWidth), blurWidth = if (blur) CARD_BLUR_WIDTH else null),
                 contentDescription = null,
@@ -148,7 +181,7 @@ fun CardPreview(post: Post, onClick: () -> Unit, modifier: Modifier = Modifier, 
         }
         if (autoplay != null) AutoplayVideo(autoplay, onFirstFrame = { autoplaying = true }, modifier = Modifier.matchParentSize(), controls = post.media is PostMedia.Video)
         when (post.media) {
-            is PostMedia.Gallery -> CenterBadge(AppIcons.Gallery, t("Gallery"), Modifier.align(Alignment.Center))
+            is PostMedia.Gallery -> if (gallery == null) CenterBadge(AppIcons.Gallery, t("Gallery"), Modifier.align(Alignment.Center))
             // The play badge steps aside once the clip itself is playing.
             is PostMedia.Video -> if (!autoplaying) CenterBadge(AppIcons.PlayCircle, t("Video"), Modifier.align(Alignment.Center))
             is PostMedia.Link -> if (YouTube.isVideo(post.url) && !blur) CenterBadge(AppIcons.PlayCircle, t("YouTube video"), Modifier.align(Alignment.Center))
@@ -168,6 +201,18 @@ fun CardPreview(post: Post, onClick: () -> Unit, modifier: Modifier = Modifier, 
                     .background(if (post.over18) FadenColors.Nsfw else Color.Black.copy(alpha = 0.6f))
                     .padding(horizontal = 10.dp, vertical = 4.dp),
             )
+        }
+    }
+}
+
+/** "2/5" in a swipeable gallery's corner: which picture shows, of how many. */
+@Composable
+private fun PageCount(page: Int, count: Int, modifier: Modifier) {
+    Surface(shape = CircleShape, color = Color.Black.copy(alpha = 0.55f), contentColor = Color.White, modifier = modifier) {
+        Row(Modifier.padding(horizontal = 8.dp, vertical = 4.dp), verticalAlignment = Alignment.CenterVertically) {
+            Icon(AppIcons.Gallery, t("Gallery"), modifier = Modifier.size(14.dp))
+            Spacer(Modifier.width(4.dp))
+            Text("$page/$count", style = MaterialTheme.typography.labelMedium)
         }
     }
 }

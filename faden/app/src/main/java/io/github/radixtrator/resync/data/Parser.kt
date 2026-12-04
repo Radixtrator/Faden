@@ -457,9 +457,11 @@ object Parser {
             val items = d.obj("gallery_data")?.arr("items").orEmpty()
             val images = items.mapNotNull { item ->
                 val mediaId = (item as? JsonObject)?.string("media_id") ?: return@mapNotNull null
-                val source = meta?.obj(mediaId)?.obj("s") ?: return@mapNotNull null
+                val entry = meta?.obj(mediaId) ?: return@mapNotNull null
+                val source = entry.obj("s") ?: return@mapNotNull null
                 val src = source.string("u") ?: source.string("gif") ?: return@mapNotNull null
-                ImageSource(src, source.int("x") ?: 0, source.int("y") ?: 0)
+                // Its narrower renditions too, so a feed swiping through the gallery needn't load every full-size picture.
+                withSmaller(ImageSource(src, source.int("x") ?: 0, source.int("y") ?: 0), entry.arr("p")?.let(::renditions).orEmpty())
             }
             if (images.isNotEmpty()) {
                 val firstPreviews = meta?.obj((items.first() as JsonObject).string("media_id").orEmpty())?.arr("p")
@@ -514,8 +516,11 @@ object Parser {
         return withSmaller(all.firstOrNull { it.width >= PREVIEW_WIDTH } ?: source, all)
     }
 
+    private fun renditions(list: JsonArray): List<ImageSource> =
+        list.mapNotNull { (it as? JsonObject)?.let { o -> o.string("u")?.let { u -> ImageSource(u, o.int("x") ?: 0, o.int("y") ?: 0) } } }
+
     private fun pickFromList(list: JsonArray): ImageSource? {
-        val all = list.mapNotNull { (it as? JsonObject)?.let { o -> o.string("u")?.let { u -> ImageSource(u, o.int("x") ?: 0, o.int("y") ?: 0) } } }
+        val all = renditions(list)
         return withSmaller(all.firstOrNull { it.width >= PREVIEW_WIDTH } ?: all.lastOrNull(), all)
     }
 

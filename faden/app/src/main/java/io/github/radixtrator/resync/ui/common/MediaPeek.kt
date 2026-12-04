@@ -101,9 +101,13 @@ internal fun Modifier.peekRelease(peek: MediaPeek): Modifier = pointerInput(peek
  * Anywhere else, a plain click.
  */
 @Composable
-fun Modifier.peekableClick(post: Post, onClick: () -> Unit): Modifier {
+fun Modifier.peekableClick(post: Post, onClick: () -> Unit): Modifier = peekableClick(post, onClick, page = 0)
+
+/** [peekableClick] for one picture of a gallery: a hold peeks at the gallery's picture [page]. */
+@Composable
+fun Modifier.peekableClick(post: Post, onClick: () -> Unit, page: Int): Modifier {
     val peek = LocalMediaPeek.current
-    val url = if (peek != null) post.peekUrl() else null
+    val url = if (peek != null) post.peekUrl()?.let { first -> (post.media as? PostMedia.Gallery)?.images?.getOrNull(page)?.url ?: first } else null
     return if (peek == null || url == null) {
         clickable(onClick = onClick)
     } else {
