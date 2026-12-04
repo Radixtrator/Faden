@@ -444,6 +444,11 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
                     update { it.copy(blurNsfwOnlyFrontpageAndAll = v) }
                 }
             }
+            if (settings.nsfw != NsfwMode.HIDE) {
+                Toggle(t("Double tap to open NSFW posts"), t("On Frontpage, Popular & All"), settings.nsfwDoubleTap) { v ->
+                    update { it.copy(nsfwDoubleTap = v) }
+                }
+            }
             Toggle(t("Blur spoiler previews"), null, settings.blurSpoilers) { v -> update { it.copy(blurSpoilers = v) } }
             Toggle(t("Show post flair"), t("Flair chips on posts in feeds"), settings.showPostFlair) { v -> update { it.copy(showPostFlair = v) } }
             Toggle(t("Show post author"), t("In feeds"), settings.showPostAuthor) { v -> update { it.copy(showPostAuthor = v) } }

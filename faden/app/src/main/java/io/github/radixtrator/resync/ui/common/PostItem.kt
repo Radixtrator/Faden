@@ -3,6 +3,7 @@
 package io.github.radixtrator.resync.ui.common
 
 import android.Manifest
+import android.os.SystemClock
 import android.widget.Toast
 import androidx.activity.compose.rememberLauncherForActivityResult
 import androidx.activity.result.contract.ActivityResultContracts
@@ -47,6 +48,8 @@ import io.github.radixtrator.resync.ui.navigation.ComposeRoute
 import io.github.radixtrator.resync.ui.navigation.FeedRoute
 import io.github.radixtrator.resync.ui.navigation.LocalAccount
 import io.github.radixtrator.resync.ui.navigation.LocalContainer
+import io.github.radixtrator.resync.ui.navigation.LocalFrontpageOrAllFeed
+import io.github.radixtrator.resync.ui.navigation.LocalSettings
 import io.github.radixtrator.resync.ui.navigation.LocalNavigator
 import io.github.radixtrator.resync.ui.navigation.UserRoute
 
@@ -66,6 +69,40 @@ fun ListingViewModel<*>.postCallbacks(allowHide: Boolean = true) = PostCallbacks
     onDelete = ::delete,
     onMarkRead = ::markRead,
 )
+
+/** How long after a first tap a second one still opens a guarded NSFW post (see [Settings.nsfwDoubleTap]). */
+const val NSFW_TAP_WINDOW_MS = 2_000L
+
+/**
+ * Whether a tap at [now] opens the post, given the time of the last tap that didn't ([armedAt], 0 for none). Only
+ * a second tap within [NSFW_TAP_WINDOW_MS] does.
+ */
+fun nsfwSecondTap(armedAt: Long, now: Long): Boolean = armedAt > 0 && now - armedAt in 0..NSFW_TAP_WINDOW_MS
+
+/**
+ * Wraps [post]'s open actions for "Double tap to open NSFW posts": in the Frontpage, Popular and All feeds the first
+ * tap on an NSFW post only says to tap again, and a second one within [NSFW_TAP_WINDOW_MS] opens it. Elsewhere, or
+ * with the setting off, actions pass straight through.
+ */
+@Composable
+fun rememberNsfwTapGuard(post: Post): (() -> Unit) -> Unit {
+    val guarded = post.over18 && LocalSettings.current.nsfwDoubleTap && LocalFrontpageOrAllFeed.current
+    val context = LocalContext.current
+    val armedAt = remember(post.id) { longArrayOf(0L) }
+    return remember(guarded, post.id, context) {
+        { open ->
+            val now = SystemClock.elapsedRealtime()
+            when {
+                !guarded -> open()
+                nsfwSecondTap(armedAt[0], now) -> { armedAt[0] = 0L; open() }
+                else -> {
+                    armedAt[0] = now
+                    Toast.makeText(context, t("NSFW post: tap again to open"), Toast.LENGTH_SHORT).show()
+                }
+            }
+        }
+    }
+}
 
 /** Applies the NSFW "hide" setting to a list of posts. */
 @Composable
@@ -88,10 +125,11 @@ fun PostListItem(
 ) {
     val nav = LocalNavigator.current
     var sheetOpen by remember { mutableStateOf(false) }
-    val actions = remember(post, callbacks) {
+    val guard = rememberNsfwTapGuard(post)
+    val actions = remember(post, callbacks, guard) {
         PostActions(
-            onOpen = { nav.openPost(post) },
-            onMedia = { nav.openMedia(post) },
+            onOpen = { guard { nav.openPost(post) } },
+            onMedia = { guard { nav.openMedia(post) } },
             onMore = { sheetOpen = true },
             onVote = { callbacks.onVote(post, it) },
             onToggleSave = { callbacks.onToggleSave(post) },

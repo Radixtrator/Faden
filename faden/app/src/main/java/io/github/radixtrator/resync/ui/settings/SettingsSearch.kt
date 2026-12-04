@@ -103,6 +103,7 @@ object SettingsIndex {
 
                 row(SettingsCategory.POSTS, t("NSFW posts"), keywords = "blur adult verwischen nsfa erwachsene 18+ explicit porn anstößig ab 18 unscharf"),
                 row(SettingsCategory.POSTS, t("Blur NSFW only on Frontpage, Popular & All"), t("With NSFW posts set to blur"), keywords = "nsfw blur unscharf verwischen"),
+                row(SettingsCategory.POSTS, t("Double tap to open NSFW posts"), t("On Frontpage, Popular & All"), keywords = "nsfw tap twice confirm accidental doppelt tippen zweimal bestätigen versehentlich"),
                 row(SettingsCategory.POSTS, t("Blur spoiler previews"), keywords = "blur unscharf verwischen"),
                 row(SettingsCategory.POSTS, t("Show post flair"), t("Flair chips on posts in feeds"), keywords = "badge tag abzeichen"),
                 row(SettingsCategory.POSTS, t("Show post author"), t("In feeds"), keywords = "username author autor nutzername"),
