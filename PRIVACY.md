@@ -48,6 +48,7 @@ trace, the Faden and Android versions, and your phone's make, model and screen s
 | **Wikimedia** (`upload.wikimedia.org`) | When you open Settings › View type, for its sample image | That one image. |
 | **Google Translate** | Only when you tap Translate on a post | The post's title. |
 | **Ko-fi** | Only when you tap Support Faden | Nothing from Faden; it just opens the page in your browser. |
+| **GitHub** (`github.com`) | Only when you tap Submit feedback | Opens a new-issue page with Faden's and Android's version numbers filled in. Nothing is sent unless you submit the issue, and you can edit those lines first. |
 
 Like any connection, each of these sees your IP address.
 

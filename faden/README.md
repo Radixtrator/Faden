@@ -15,11 +15,13 @@ GitHub releases and offers each new APK as an update. The APK is also attached t
 
 ## Reddit API access
 
-Reddit no longer issues new API keys, so Faden asks for a client ID on first launch, the same
-approach Boost for Reddit takes:
+On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform.
+Personal apps no longer work and new ones can't be created. RedReader's client ID is still supported, so Faden asks
+for it on first launch, following Boost for Reddit's
+[API setup guide](https://github.com/rubenmayayo/boost-for-reddit/blob/main/REDDIT_API_SETUP.md) (also linked from
+the Setup screen):
 
-- **Client ID**: your own "installed app" ID, or the `App ID: ...` line Reddit emails you after you
-  authorize RedReader once (paste the whole line).
+- **Client ID**: the `App ID: ...` line Reddit emails you after you authorize RedReader once (paste the whole line).
 - **Redirect URI**: defaults to `redreader://rr_oauth_redir`. It must match the app the ID belongs to.
 - **User agent**: defaults to `org.quantumbadger.redreader/1.25.1`.
 

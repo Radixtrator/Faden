@@ -38,6 +38,7 @@ class SettingsSearchTest {
     @Test
     fun `plain English words find their settings`() {
         assertFinds("dark", "Theme", "Dark overlay", "Dark mode")
+        assertFinds("bug", "Submit feedback")
         assertFinds("font", "Typeface", "Base font size")
         assertFinds("notifications", "Periodically check for new messages", "Messaging")
         assertFinds("mute", "Start videos muted")

@@ -103,6 +103,7 @@ object SettingsIndex {
 
                 row(SettingsCategory.POSTS, t("NSFW posts"), keywords = "blur adult verwischen nsfa erwachsene 18+ explicit porn anstößig ab 18 unscharf"),
                 row(SettingsCategory.POSTS, t("Blur NSFW only on Frontpage, Popular & All"), t("With NSFW posts set to blur"), keywords = "nsfw blur unscharf verwischen"),
+                row(SettingsCategory.POSTS, t("Double tap to open NSFW posts"), t("On Frontpage, Popular & All"), keywords = "nsfw tap twice confirm accidental doppelt tippen zweimal bestätigen versehentlich"),
                 row(SettingsCategory.POSTS, t("Blur spoiler previews"), keywords = "blur unscharf verwischen"),
                 row(SettingsCategory.POSTS, t("Show post flair"), t("Flair chips on posts in feeds"), keywords = "badge tag abzeichen"),
                 row(SettingsCategory.POSTS, t("Show post author"), t("In feeds"), keywords = "username author autor nutzername"),
@@ -157,6 +158,7 @@ object SettingsIndex {
                 row(SettingsCategory.OTHER, t("What's new"), t("What changed in each version"), "changelog release notes update änderungen neuigkeiten aufdatum"),
                 row(SettingsCategory.OTHER, t("Check for updates"), t("Say when a new version is out on GitHub"), "release version aufdatum aktualisierung update new version neue version"),
                 row(SettingsCategory.OTHER, t("Support Faden"), t("Donate on Ko-fi. Faden stays free either way"), "donate donation tip kofi ko-fi coffee spende spenden kaffee unterstützen"),
+                row(SettingsCategory.OTHER, t("Submit feedback"), t("Report a bug or suggest an idea on GitHub"), "bug issue report problem feature idea suggestion contact fehler melden vorschlag idee rückmeldung kontakt"),
             ) +
                 FilterType.entries.map { type -> SettingsEntry(type.title, type.summary, SettingsCategory.FILTERS.title, { FilterEditorRoute(type) }, "hide block ausblenden blockieren") } +
                 ViewOption.entries.distinctBy { it.title }.map { view(it.title, it.summary, it.keywords) } +

@@ -30,12 +30,16 @@ import androidx.compose.runtime.remember
 import androidx.compose.runtime.saveable.rememberSaveable
 import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.platform.LocalUriHandler
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import io.github.radixtrator.resync.AppContainer
 import io.github.radixtrator.resync.BuildConfig
 import io.github.radixtrator.resync.data.ApiConfig
 import io.github.radixtrator.resync.i18n.t
+
+/** Boost for Reddit's walkthrough for getting RedReader's client ID. */
+private const val API_SETUP_GUIDE = "https://github.com/rubenmayayo/boost-for-reddit/blob/main/REDDIT_API_SETUP.md"
 
 @Composable
 fun SetupScreen(
@@ -49,6 +53,7 @@ fun SetupScreen(
     var redirectUri by rememberSaveable { mutableStateOf(existing?.redirectUri ?: ApiConfig.DEFAULT_REDIRECT_URI) }
     var userAgent by rememberSaveable { mutableStateOf(existing?.userAgent ?: ApiConfig.DEFAULT_USER_AGENT) }
     val parsedId = ApiConfig.parseClientId(clientId)
+    val uriHandler = LocalUriHandler.current
 
     Scaffold(
         topBar = {
@@ -71,16 +76,17 @@ fun SetupScreen(
         ) {
             Text(t("Connect to Reddit"), style = MaterialTheme.typography.headlineSmall, fontWeight = FontWeight.SemiBold)
             Text(
-                t("Reddit only lets registered apps use its API, and it no longer hands out new registrations. Faden uses a client ID you supply. It's stored only on this device."),
+                t("On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device."),
                 color = MaterialTheme.colorScheme.onSurfaceVariant,
             )
             Card(colors = CardDefaults.cardColors(containerColor = MaterialTheme.colorScheme.surfaceContainerLow)) {
                 Column(Modifier.padding(16.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
                     Text(t("Where to get one"), fontWeight = FontWeight.SemiBold)
-                    Text(t("• Your own Reddit \"installed app\", if you made one before the shutdown. Use its redirect URI too."))
-                    Text(
-                        t("• Otherwise, the approach Boost for Reddit documents: log in to RedReader once, and Reddit emails you \"App ID: …\". Paste that whole line below and keep the default redirect URI and user agent."),
-                    )
+                    Text(t("RedReader's client ID is still supported by Reddit, so you can use it."))
+                    Text(t("1. Follow Boost for Reddit's API setup guide (link below)."))
+                    Text(t("2. Log in to RedReader once. Reddit emails you \"App ID: …\"."))
+                    Text(t("3. Paste that whole line below. Keep the default redirect URI and user agent."))
+                    TextButton(onClick = { uriHandler.openUri(API_SETUP_GUIDE) }) { Text(t("Open the API setup guide")) }
                 }
             }
             OutlinedTextField(

@@ -53,6 +53,9 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Live comments refresh rate" to "Aktualisierungsrate für Live-Kommentare",
     "NSFW posts" to "NSFW-Pfosten",
     "Blur NSFW only on Frontpage, Popular & All" to "NSFW nur auf Titelseite, Beliebt & Alle verwischen",
+    "Double tap to open NSFW posts" to "NSFW-Beiträge erst bei zweitem Tippen öffnen",
+    "On Frontpage, Popular & All" to "Auf Titelseite, Beliebt & Alle",
+    "NSFW post: tap again to open" to "NSFW-Beitrag: zum Öffnen nochmal tippen",
     "Show NSFW previews unblurred everywhere else" to "NSFW-Vorschauen überall sonst unverwischt zeigen",
     "Blur spoiler previews" to "Spoiler-Vorschauen verwischen",
     "Show post flair" to "Pfosten-Flair zeigen",
@@ -130,6 +133,8 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Say when a new version is out on GitHub" to "Melden, wenn eine neue Version auf GitHub da ist",
     "Support Faden" to "Faden unterstützen",
     "Donate on Ko-fi. Faden stays free either way" to "Auf Ko-fi spenden. Faden bleibt so oder so kostenlos",
+    "Submit feedback" to "Feedback senden",
+    "Report a bug or suggest an idea on GitHub" to "Einen Fehler melden oder eine Idee vorschlagen, auf GitHub",
     "Enjoying Faden?" to "Gefällt dir Faden?",
     "Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going." to
         "Faden ist kostenlos, ohne Werbung und Tracking, und bleibt es auch. Wenn es dir nützt, hilft eine Spende auf Ko-fi, es am Laufen zu halten.",

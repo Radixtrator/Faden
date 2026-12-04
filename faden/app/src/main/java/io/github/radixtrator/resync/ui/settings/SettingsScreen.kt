@@ -3,6 +3,7 @@
 package io.github.radixtrator.resync.ui.settings
 
 import io.github.radixtrator.resync.data.DONATE_URL
+import io.github.radixtrator.resync.data.feedbackUrl
 import io.github.radixtrator.resync.ui.common.Symbols
 import android.Manifest
 import android.content.Context
@@ -443,6 +444,11 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
                     update { it.copy(blurNsfwOnlyFrontpageAndAll = v) }
                 }
             }
+            if (settings.nsfw != NsfwMode.HIDE) {
+                Toggle(t("Double tap to open NSFW posts"), t("On Frontpage, Popular & All"), settings.nsfwDoubleTap) { v ->
+                    update { it.copy(nsfwDoubleTap = v) }
+                }
+            }
             Toggle(t("Blur spoiler previews"), null, settings.blurSpoilers) { v -> update { it.copy(blurSpoilers = v) } }
             Toggle(t("Show post flair"), t("Flair chips on posts in feeds"), settings.showPostFlair) { v -> update { it.copy(showPostFlair = v) } }
             Toggle(t("Show post author"), t("In feeds"), settings.showPostAuthor) { v -> update { it.copy(showPostAuthor = v) } }
@@ -579,6 +585,10 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
                 onClick = { nav.openExternal(DONATE_URL) },
                 supportingContent = { Text(t("Donate on Ko-fi. Faden stays free either way")) },
             ) { Text(t("Support Faden")) }
+            ListItem(
+                onClick = { nav.openExternal(feedbackUrl(BuildConfig.VERSION_NAME, Build.VERSION.RELEASE)) },
+                supportingContent = { Text(t("Report a bug or suggest an idea on GitHub")) },
+            ) { Text(t("Submit feedback")) }
             if (notesOpen) WhatsNewDialog(t("What's new"), container.whatsNew, onDismiss = { notesOpen = false })
         }
     }

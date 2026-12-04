@@ -47,6 +47,7 @@ import io.github.radixtrator.resync.data.SearchScope
 import io.github.radixtrator.resync.data.SortKind
 import io.github.radixtrator.resync.ui.common.AppIcons
 import io.github.radixtrator.resync.ui.common.Format
+import io.github.radixtrator.resync.ui.common.rememberNsfwTapGuard
 import io.github.radixtrator.resync.ui.common.LocalFeedDisplay
 import io.github.radixtrator.resync.ui.common.PostActionsSheet
 import io.github.radixtrator.resync.ui.common.postCallbacks
@@ -165,12 +166,13 @@ private fun SwipeModeScreenContent(subreddit: String?, container: AppContainer) 
                     }
                     else -> HorizontalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1, key = { posts[it].fullname }) { page ->
                         val post = posts[page]
+                        val guard = rememberNsfwTapGuard(post)
                         SwipePage(
                             post = post,
                             iconUrl = icons[post.subreddit.lowercase()],
                             autoplay = autoplay && page == pager.settledPage,
-                            onOpen = { nav.openPost(post) },
-                            onMedia = { nav.openMedia(post) },
+                            onOpen = { guard { nav.openPost(post) } },
+                            onMedia = { guard { nav.openMedia(post) } },
                             onMore = { sheetFor = post.fullname },
                         )
                     }

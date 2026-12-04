@@ -357,6 +357,11 @@ data class Settings(
      * profiles, search and the rest show them as is.
      */
     val blurNsfwOnlyFrontpageAndAll: Boolean = false,
+    /**
+     * In the Frontpage, r/popular and r/all feeds, an NSFW post (or its media) opens only on a second tap within
+     * [NSFW_TAP_WINDOW_MS] of the first, so a stray tap in a mixed feed doesn't open one.
+     */
+    val nsfwDoubleTap: Boolean = false,
     /** Sync's "Hide read": posts you had already opened when a feed loaded are left out of it. */
     val hideRead: Boolean = false,
     val commentSort: CommentSort = CommentSort.BEST,
