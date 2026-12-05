@@ -227,6 +227,9 @@ private fun FeedScreenContent(route: FeedRoute, container: AppContainer) {
             actions = { IconButton(onClick = { sortOpen = true }) { Icon(AppIcons.Sort, t("Sort")) } },
             showSearch = true,
             searchSubreddit = subreddit.takeIf { vm.isCommunity },
+            centerFab = route.random?.let { nsfw ->
+                { modifier -> NextRandomFab(onClick = { scope.launch { nav.nextRandomCommunity(container.api, nsfw) } }, modifier) }
+            },
         ) { padding ->
             val pullState = rememberPullToRefreshState()
             PullToRefreshBox(

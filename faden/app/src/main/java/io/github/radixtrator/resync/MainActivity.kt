@@ -55,6 +55,7 @@ import io.github.radixtrator.resync.notify.Notifications
 import io.github.radixtrator.resync.ui.compose.ComposeScreen
 import io.github.radixtrator.resync.ui.compose.SubmitScreen
 import io.github.radixtrator.resync.ui.feed.FeedScreen
+import io.github.radixtrator.resync.ui.feed.RandomLoadingOverlay
 import io.github.radixtrator.resync.ui.home.DualPaneDetail
 import io.github.radixtrator.resync.ui.home.UpdateNotices
 import io.github.radixtrator.resync.ui.home.DualPaneList
@@ -358,6 +359,8 @@ private fun FadenNavHost(
         )
         // Settings › "View in feed": its frame and back pill stay over every page opened from the peek.
         SettingsPeekOverlay(backStack)
+        // Random / Random nsfw picking a community.
+        RandomLoadingOverlay(navigator.randomLoading)
         }
         }
     }

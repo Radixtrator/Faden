@@ -170,6 +170,8 @@ fun ShellScaffold(
     /** Sync's toolbar search opens Explore in search mode; inside a community it can search just that one. */
     showSearch: Boolean = false,
     searchSubreddit: String? = null,
+    /** A second floating button, bottom centre, that hides on scroll with the ⋯ FAB (Random's "Next random"). */
+    centerFab: (@Composable (Modifier) -> Unit)? = null,
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val nav = LocalNavigator.current
@@ -279,6 +281,15 @@ fun ShellScaffold(
                     .align(Alignment.BottomEnd)
                     // Clear of a right-hand rail.
                     .padding(end = 24.dp + if (railRight) railClearance else 0.dp, bottom = 16.dp + navInset + if (bar) NavBarHeight else 0.dp)
+                    .graphicsLayer {
+                        val travel = 16.dp.toPx() + FabSize.toPx() + if (bar) NavBarHeight.toPx() + navInset.toPx() else navInset.toPx()
+                        translationY = toolbar.collapsedFraction * travel
+                    },
+            )
+            centerFab?.invoke(
+                Modifier
+                    .align(Alignment.BottomCenter)
+                    .padding(bottom = 16.dp + navInset + if (bar) NavBarHeight else 0.dp)
                     .graphicsLayer {
                         val travel = 16.dp.toPx() + FabSize.toPx() + if (bar) NavBarHeight.toPx() + navInset.toPx() else navInset.toPx()
                         translationY = toolbar.collapsedFraction * travel

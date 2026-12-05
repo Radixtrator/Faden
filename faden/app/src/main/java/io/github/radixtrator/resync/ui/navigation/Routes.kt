@@ -39,9 +39,17 @@ data class FilterEditorRoute(val type: FilterType) : NavKey
 @Serializable
 data class InboxRoute(val home: Boolean = false) : NavKey
 
-/** [subreddit] null = front page, unless [domain] asks for a site's posts (Sync's "Explore domain"). See [InboxRoute] for [home]. */
+/**
+ * [subreddit] null = front page, unless [domain] asks for a site's posts (Sync's "Explore domain"). See [InboxRoute] for [home].
+ * [random] marks a community reached through Random (false) or Random nsfw (true): it gets a "Next random" button.
+ */
 @Serializable
-data class FeedRoute(val subreddit: String? = null, val home: Boolean = false, val domain: String? = null) : NavKey
+data class FeedRoute(
+    val subreddit: String? = null,
+    val home: Boolean = false,
+    val domain: String? = null,
+    val random: Boolean? = null,
+) : NavKey
 
 /** [commentId] opens just that comment's thread, with [context] parent comments above it. */
 @Serializable

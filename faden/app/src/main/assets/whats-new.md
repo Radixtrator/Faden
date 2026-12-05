@@ -6,6 +6,10 @@
   what the in-app update notice reads. Add a "## x.y.z" section before tagging vx.y.z.
 -->
 
+## 0.19.0
+- Random and Random nsfw show a loading animation while they pick a community, and the community they open has a floating Next random button for another of the same kind
+- Back from a random community goes straight to the front page
+
 ## 0.18.1
 - Double tap to open NSFW posts no longer shows a message on every first tap. It only reminds you the setting is on when a second tap comes too slowly to open the post
 

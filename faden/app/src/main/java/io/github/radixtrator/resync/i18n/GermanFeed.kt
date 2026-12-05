@@ -206,6 +206,8 @@ internal fun germanFeed(): Map<String, String> = mapOf(
     "No app can open {0}" to "Keine App kann {0} öffnen",
     "Show posts with this flair" to "Pfosten mit diesem Flair zeigen",
     "Couldn't find a random community" to "Konnte keinen zufälligen Sub finden",
+    "Finding a random community…" to "Suche einen zufälligen Sub…",
+    "Next random" to "Nächster Zufall",
     "Nothing here yet" to "Hier ist noch nichts",
     "You've reached the end" to "Du bist am Ende angekommen",
     "Couldn't load this" to "Konnte das nicht laden",

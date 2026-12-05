@@ -42,6 +42,8 @@ class Navigator(
     private val userAgent: () -> String,
     /** This is [listPane]: the navigator the feed sees while a post is open beside it. */
     private val inListPane: Boolean = false,
+    /** Random's loading flag and history, one for this navigator and its [listPane]. */
+    private val random: RandomPicks = RandomPicks(),
 ) : UriHandler {
 
     /**
@@ -50,7 +52,7 @@ class Navigator(
      * post instead of stacking on it, back closes the feed (and its post), and [top] is the feed.
      * Other pages (media, profiles, search...) still open over both panes, keeping the post.
      */
-    val listPane: Navigator by lazy { Navigator(context, backStack, settings, scope, userAgent, inListPane = true) }
+    val listPane: Navigator by lazy { Navigator(context, backStack, settings, scope, userAgent, inListPane = true, random = random) }
 
     val canPop: Boolean get() = backStack.size > 1
 
@@ -177,15 +179,51 @@ class Navigator(
         context.startActivity(Intent.createChooser(send, null).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK))
     }
 
-    /** Sync's Random. Reddit dropped its random-community endpoint (Sync now errors), so this picks one you joined. */
-    /** Opens a random community from all of Reddit (not just yours); [nsfw] picks an NSFW one. */
-    suspend fun openRandomCommunity(api: RedditApi, nsfw: Boolean = false) {
-        val pick = runCatching { api.randomCommunityPool(nsfw) }.getOrNull()?.randomOrNull()
-        if (pick == null) {
-            Toast.makeText(context, t("Couldn't find a random community"), Toast.LENGTH_SHORT).show()
-        } else {
-            push(FeedRoute(pick))
+    /**
+     * True while Random / Random nsfw is picking a community (the first pick of a run fetches the pool, which takes a
+     * few requests); MainActivity draws a loading overlay meanwhile.
+     */
+    val randomLoading: Boolean get() = random.loading.value
+
+    /**
+     * Opens a random community from all of Reddit (not just yours); [nsfw] picks an NSFW one. It opens straight over
+     * the home feed, wherever Random was tapped, so back from it (or from any "Next random") lands on the front page.
+     */
+    suspend fun openRandomCommunity(api: RedditApi, nsfw: Boolean = false) = pickRandom(api, nsfw) {
+        popWhile { true }
+        push(it)
+    }
+
+    /** The floating "Next random": swaps this random community for another of the same kind, keeping back simple. */
+    suspend fun nextRandomCommunity(api: RedditApi, nsfw: Boolean) = pickRandom(api, nsfw) { replaceTop(it) }
+
+    private suspend fun pickRandom(api: RedditApi, nsfw: Boolean, open: (FeedRoute) -> Unit) {
+        if (random.loading.value) return
+        random.loading.value = true
+        try {
+            val pool = runCatching { api.randomCommunityPool(nsfw) }.getOrNull().orEmpty()
+            val pick = choose(pool, random.recent)
+            if (pick == null) {
+                Toast.makeText(context, t("Couldn't find a random community"), Toast.LENGTH_SHORT).show()
+            } else {
+                random.recent.addLast(pick.lowercase())
+                open(FeedRoute(pick, random = nsfw))
+            }
+        } finally {
+            random.loading.value = false
         }
+    }
+
+    /**
+     * Picks the next random community from [pool], or null when it's empty. [recent] holds the lowercase names
+     * Random has already opened this run, oldest first.
+     */
+    private fun choose(pool: List<String>, recent: ArrayDeque<String>): String? {
+        // Skip what this run has already shown, until the whole pool has been seen; then start over.
+        while (recent.size > 100) recent.removeFirst()
+        return pool.filter { it.lowercase() !in recent }.randomOrNull()
+            ?: pool.filter { it.lowercase() != recent.lastOrNull() }.randomOrNull()
+            ?: pool.randomOrNull()
     }
 
     /**
@@ -207,6 +245,12 @@ class Navigator(
             PostMedia.None -> openPost(post)
         }
     }
+}
+
+/** See [Navigator.randomLoading]. */
+class RandomPicks {
+    val loading = mutableStateOf(false)
+    val recent = ArrayDeque<String>()
 }
 
 val LocalNavigator = staticCompositionLocalOf<Navigator> { error("No Navigator provided") }
