@@ -423,6 +423,11 @@ data class Settings(
     val markNewComments: Boolean = true,
     /** Off: hold a comment to collapse it, tap it for its action bar. On: tap collapses, hold opens the bar. */
     val tapToCollapse: Boolean = false,
+    /**
+     * Comment options › "Collapse parent" (Sync's): collapsing a comment with replies folds it to its header too.
+     * Off, it keeps its own text and only the replies go.
+     */
+    val collapseParent: Boolean = false,
     /** Ask GitHub now and then whether a newer release is out, and say so. */
     val checkForUpdates: Boolean = true,
     val messageCheck: MessageCheck = MessageCheck.HOUR,

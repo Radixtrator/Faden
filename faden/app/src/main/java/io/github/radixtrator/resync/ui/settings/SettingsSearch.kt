@@ -116,6 +116,7 @@ object SettingsIndex {
                 row(SettingsCategory.COMMENT_OPTIONS, t("Collapse all threads by default"), t("The first time you open a post"), "fold einklappen falten collapse threads zuklappen"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Initial comment count"), keywords = "load laden anzahl number how many zahl wie viele"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Tap to collapse"), t("Tap a comment to collapse it and hold it for options, instead of the other way round"), "hold long press fold halten lang drücken einklappen"),
+                row(SettingsCategory.COMMENT_OPTIONS, t("Collapse parent"), t("Collapsing a comment hides its own text too, not just its replies"), "fold einklappen falten zuklappen hide verbergen text eltern"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Comment navigation buttons"), t("Jump between top-level comments"), "next previous nächster vorheriger jump arrows springen pfeile"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Volume key navigation"), t("Volume buttons jump between top-level comments"), "volume lautstärke taste button knopf next previous nächster vorheriger"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Remember comment position"), t("Reopen posts where you left off, threads folded as you left them"), "scroll scrollen position resume bookmark fortsetzen merken lesezeichen"),
