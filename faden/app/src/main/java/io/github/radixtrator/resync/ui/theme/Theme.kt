@@ -35,6 +35,7 @@ import androidx.compose.ui.unit.em
 import io.github.radixtrator.resync.R
 import io.github.radixtrator.resync.data.Settings
 import io.github.radixtrator.resync.data.ThemeMode
+import io.github.radixtrator.resync.data.blackInDark
 import io.github.radixtrator.resync.data.ThemePalette
 import io.github.radixtrator.resync.data.Typeface
 
@@ -298,10 +299,12 @@ data class ThemeSpec(
     val colorIntensity: Float = 1.0f,
     val palette: ThemePalette = ThemePalette.FADEN,
     val typeface: Typeface = Typeface.FIGTREE,
+    val pureBlack: Boolean = false,
 ) {
     companion object {
         fun of(settings: Settings) = ThemeSpec(
             settings.theme, settings.dynamicColor, settings.seedColor, settings.extraColorful, settings.colorIntensity, settings.palette, settings.typeface,
+            settings.pureBlack,
         )
     }
 }
@@ -315,7 +318,7 @@ fun FadenTheme(spec: ThemeSpec, content: @Composable () -> Unit) {
         ThemeMode.DARK, ThemeMode.BLACK -> true
     }
     val context = LocalContext.current
-    val black = spec.theme == ThemeMode.BLACK
+    val black = dark && blackInDark(spec.theme, spec.pureBlack)
     // MaterialTheme provides its colors through a static local and ColorScheme has no equals, so a fresh instance
     // on every call would recompose the whole app on any settings write.
     val scheme = remember(dark, black, spec.dynamicColor, spec.seedColor, spec.extraColorful, spec.colorIntensity, spec.palette, context) {

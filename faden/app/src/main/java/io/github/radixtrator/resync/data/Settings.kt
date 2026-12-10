@@ -15,6 +15,9 @@ enum class ThemeMode(private val en: String) {
     val label: String get() = t(en)
 }
 
+/** Whether dark should be pure black: the Black mode itself, or any dark mode with [Settings.pureBlack] on. */
+fun blackInDark(theme: ThemeMode, pureBlack: Boolean): Boolean = theme == ThemeMode.BLACK || pureBlack
+
 /** Sync's six feed layouts, in its Change view order. Names are persisted, so CARD/COMPACT keep theirs. */
 enum class PostLayout(private val en: String) {
     LIST("List"),
@@ -350,6 +353,8 @@ data class Settings(
     val colorIntensity: Float = 1.0f,
     /** Sync's "Dark overlay" (`dark_overlay`): a black layer over the whole app, a night-reading dimmer. */
     val darkOverlay: Boolean = false,
+    /** Pure black (AMOLED) backgrounds whenever the app is dark, including Follow system and the Dark mode quick action. */
+    val pureBlack: Boolean = false,
     /** How dark [darkOverlay] makes the app: the black layer's alpha, [DARK_OVERLAY_MIN]–[DARK_OVERLAY_MAX]. */
     val darkOverlayLevel: Float = 0.4f,
     val layout: PostLayout = PostLayout.CARD,

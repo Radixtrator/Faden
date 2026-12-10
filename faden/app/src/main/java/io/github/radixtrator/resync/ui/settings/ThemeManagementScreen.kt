@@ -69,6 +69,7 @@ import io.github.radixtrator.resync.data.SavedTheme
 import io.github.radixtrator.resync.data.Settings
 import io.github.radixtrator.resync.data.ThemeCode
 import io.github.radixtrator.resync.data.ThemeMode
+import io.github.radixtrator.resync.data.blackInDark
 import io.github.radixtrator.resync.data.ThemePalette
 import io.github.radixtrator.resync.data.withSavedTheme
 import io.github.radixtrator.resync.i18n.t
@@ -121,7 +122,7 @@ fun ThemeManagementScreen(container: AppContainer) {
                     horizontalArrangement = Arrangement.spacedBy(24.dp),
                 ) {
                     MiniPhone(previewScheme(previewSettings, dark = false), t("Light"), Modifier.weight(1f))
-                    MiniPhone(previewScheme(previewSettings, dark = true), if (settings.theme == ThemeMode.BLACK) t("Black") else t("Dark"), Modifier.weight(1f))
+                    MiniPhone(previewScheme(previewSettings, dark = true), if (blackInDark(settings.theme, settings.pureBlack)) t("Black") else t("Dark"), Modifier.weight(1f))
                 }
                 // Sync's Automatic / Manual selection buttons. Automatic is Material You where Android has it, else
                 // Faden's default palette; Manual is a hand-picked accent (the swatches below), with Color intensity.
@@ -184,7 +185,7 @@ fun ThemeManagementScreen(container: AppContainer) {
                         THEME_SEEDS.map { it to ThemePalette.FADEN }
                     choices.forEach { (seed, palette) ->
                         ThemeSwatch(
-                            scheme = fadenColorScheme(swatchDark, black = settings.theme == ThemeMode.BLACK, seed = seed, extra = settings.extraColorful, intensity = previewSettings.colorIntensity, palette = palette),
+                            scheme = fadenColorScheme(swatchDark, black = blackInDark(settings.theme, settings.pureBlack), seed = seed, extra = settings.extraColorful, intensity = previewSettings.colorIntensity, palette = palette),
                             selected = !dynamic && settings.seedColor == seed && (seed != null || settings.palette == palette),
                             description = when {
                                 seed != null -> t("Theme color {0}", hex(seed))
@@ -420,11 +421,15 @@ private fun PaletteRow(name: String, color: Color) {
 }
 
 /**
- * Sync's "Dark overlay" switch, and with it on, how dark it makes the app. Shared by Theme management's Dark tweaks
+ * Pure black (AMOLED) for dark mode, Sync's "Dark overlay" switch, and with it on, how dark it makes the app. Shared by Theme management's Dark tweaks
  * and Settings › Appearance.
  */
 @Composable
 internal fun DarkOverlayRows(settings: Settings, update: ((Settings) -> Settings) -> Unit) {
+    // Black mode is already pure black, and Light never goes dark, so the switch only shows where it changes something.
+    if (settings.theme == ThemeMode.SYSTEM || settings.theme == ThemeMode.DARK) {
+        Toggle(t("Pure black (AMOLED)"), t("Black backgrounds whenever the app is dark"), settings.pureBlack) { v -> update { it.copy(pureBlack = v) } }
+    }
     Toggle(t("Dark overlay"), t("Dim the whole app, for reading at night"), settings.darkOverlay) { v -> update { it.copy(darkOverlay = v) } }
     if (settings.darkOverlay) {
         ThemeValueSlider(
@@ -467,9 +472,9 @@ private fun ThemeValueSlider(
     }
 }
 
-/** The preview for one side: Faden's palette for [settings], black in dark when the mode is Black. */
+/** The preview for one side: Faden's palette for [settings], black in dark when the mode is Black or Pure black is on. */
 private fun previewScheme(settings: Settings, dark: Boolean): ColorScheme =
-    fadenColorScheme(dark, black = settings.theme == ThemeMode.BLACK, seed = settings.seedColor, extra = settings.extraColorful, intensity = settings.colorIntensity, palette = settings.palette)
+    fadenColorScheme(dark, black = blackInDark(settings.theme, settings.pureBlack), seed = settings.seedColor, extra = settings.extraColorful, intensity = settings.colorIntensity, palette = settings.palette)
 
 private fun hex(argb: Int) = "#%06X".format(argb and 0xFFFFFF)
 

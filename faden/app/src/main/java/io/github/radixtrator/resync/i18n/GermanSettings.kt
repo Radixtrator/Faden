@@ -271,6 +271,8 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Color intensity" to "Farbintensität",
     "Dark tweaks" to "Dunkel-Feinschliff",
     "Dark overlay" to "Dunkle Überlagerung",
+    "Pure black (AMOLED)" to "Reines Schwarz (AMOLED)",
+    "Black backgrounds whenever the app is dark" to "Schwarze Hintergründe, wann immer die App dunkel ist",
     "Dim the whole app, for reading at night" to "Die ganze App abdunkeln, zum Lesen bei Nacht",
     "Overlay darkness" to "Stärke der Überlagerung",
     "Save the theme you're using to switch back to it later" to "Speichere dein aktuelles Thema, um später zurückzuwechseln",

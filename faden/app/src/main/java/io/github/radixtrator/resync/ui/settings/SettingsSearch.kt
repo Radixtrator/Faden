@@ -88,6 +88,7 @@ object SettingsIndex {
                 theme(t("Load theme"), t("Paste a shared theme code"), "import importieren"),
 
                 row(SettingsCategory.DARK_MODE, t("Theme"), t("Light, dark, black or follow the system"), "night amoled nacht schwarz dark light auto system dunkel hell automatisch dunkelmodus"),
+                row(SettingsCategory.DARK_MODE, t("Pure black (AMOLED)"), t("Black backgrounds whenever the app is dark"), "amoled oled black schwarz night nacht dunkel battery akku"),
                 row(SettingsCategory.DARK_MODE, t("Dark overlay"), t("Dim the whole app, for reading at night"), "dim brightness abdunkeln helligkeit night filter nachtfilter dunkler"),
                 row(SettingsCategory.DARK_MODE, t("Overlay darkness"), t("With Dark overlay on"), "dim brightness abdunkeln helligkeit"),
 
