@@ -56,6 +56,9 @@ Russian with Mozilla's published en-ru model:
 - arm64-v8a, run under qemu: correct translation.
 - x86_64, run natively: correct translation, about 0.3 s including loading the model.
 
+`./gradlew :app:assembleDebug` builds it into the APK: about 10 MB per 64-bit library (uncompressed, 16 KB-page
+aligned), a 3 KB stub for each 32-bit one. The first native build takes about 10 minutes on 4 cores.
+
 Not yet run on a real phone, and the JNI bridge hasn't been exercised by a test.
 
 ## Updating the engine
