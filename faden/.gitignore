@@ -6,3 +6,7 @@ local.properties
 *.iml
 *.keystore
 *.jks
+
+# The translation engine's source, fetched by :app:fetchTranslationEngine, and native build files
+.deps/
+.cxx/
