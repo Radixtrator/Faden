@@ -9,7 +9,7 @@ plugins {
 }
 
 // Where :app:fetchTranslationEngine puts the translation engine's source (see the task below).
-val translationEngineDir: Provider<Directory> = rootProject.layout.projectDirectory.dir(".deps/translation-engine")
+val translationEngineDir: Directory = rootProject.layout.projectDirectory.dir(".deps/translation-engine")
 
 android {
     namespace = "io.github.radixtrator.resync"
@@ -32,7 +32,7 @@ android {
         externalNativeBuild {
             cmake {
                 arguments += listOf(
-                    "-DFADEN_ENGINE_DIR=${translationEngineDir.get().asFile.absolutePath}",
+                    "-DFADEN_ENGINE_DIR=${translationEngineDir.asFile.absolutePath}",
                     // The engine uses libc functions Android has from 9 on; TranslationEngine checks before loading it.
                     "-DANDROID_PLATFORM=android-28",
                     "-DANDROID_STL=c++_static",
