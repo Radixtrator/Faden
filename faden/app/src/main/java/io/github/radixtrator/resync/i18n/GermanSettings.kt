@@ -76,6 +76,8 @@ internal fun germanSettings(): Map<String, String> = mapOf(
     "Tap to collapse" to "Tippen zum Einklappen",
     "Tap a comment to collapse it; hold it for options" to "Tippe einen Kommentar zum Einklappen an; halte ihn für Optionen",
     "Hold a comment to collapse it; tap it for options" to "Halte einen Kommentar zum Einklappen; tippe ihn für Optionen an",
+    "Hide text when collapsed" to "Text beim Einklappen verbergen",
+    "A collapsed comment shows only who wrote it, with an arrow to expand it" to "Ein eingeklappter Kommentar zeigt nur, wer ihn geschrieben hat, mit einem Pfeil zum Ausklappen",
     "Comment navigation buttons" to "Kommentar-Navigationsknöpfe",
     "Jump between top-level comments" to "Zwischen Kommentaren der obersten Ebene springen",
     "Volume key navigation" to "Navigation mit Lautstärketasten",

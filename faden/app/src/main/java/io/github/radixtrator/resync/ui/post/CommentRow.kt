@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.CornerSize
 import androidx.compose.ui.graphics.RectangleShape
@@ -233,10 +234,12 @@ internal fun CommentRow(
                     .rails(depth, continues, headerY)
                     .padding(start = contentStart(depth), end = 16.dp, top = 12.dp, bottom = 12.dp),
             ) {
-                CommentHeader(comment, avatarUrl, collapsed, hiddenCount, isNew)
+                // Comment options › "Hide text when collapsed": the header alone, with an arrow to expand it.
+                val folded = collapsed && (hiddenCount == 0 || display.collapseHidesText)
+                CommentHeader(comment, avatarUrl, collapsed, hiddenCount, isNew, onExpand = if (folded && display.collapseHidesText) onToggle else null)
                 // Collapsing a reply chain keeps the comment itself readable (Sync's default); a lone
                 // comment folds to its header.
-                if (!collapsed || hiddenCount > 0) {
+                if (!folded) {
                     val split = remember(comment.bodyHtml, comment.gifs, display.commentGifs) {
                         if (display.commentGifs) cachedGifBody(comment.bodyHtml, comment.gifs) else GifBody(comment.bodyHtml, emptyList())
                     }
@@ -274,7 +277,15 @@ internal fun CommentRow(
  * the last visit, "+N" when folded.
  */
 @Composable
-private fun CommentHeader(comment: Comment, avatarUrl: String?, collapsed: Boolean, hiddenCount: Int, isNew: Boolean) {
+private fun CommentHeader(
+    comment: Comment,
+    avatarUrl: String?,
+    collapsed: Boolean,
+    hiddenCount: Int,
+    isNew: Boolean,
+    /** Set when the comment is folded to this header: an expand arrow at its end. */
+    onExpand: (() -> Unit)? = null,
+) {
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     // OP's name sits on its orange pill, so it takes the pill's own content colour.
     val nameColor = when {
@@ -384,6 +395,19 @@ private fun CommentHeader(comment: Comment, avatarUrl: String?, collapsed: Boole
                     .clip(CircleShape)
                     .background(MaterialTheme.colorScheme.secondaryContainer)
                     .padding(horizontal = 8.dp, vertical = 2.dp),
+            )
+        }
+        if (onExpand != null) {
+            Icon(
+                Symbols.KeyboardArrowDown,
+                t("Expand"),
+                tint = muted,
+                modifier = Modifier
+                    .padding(start = 4.dp)
+                    .clip(CircleShape)
+                    .clickable(onClick = onExpand)
+                    .padding(2.dp)
+                    .size(20.dp),
             )
         }
     }
