@@ -35,6 +35,8 @@ import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.draw.alpha
+import io.github.radixtrator.resync.ui.navigation.rememberVisited
 import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Constraints
@@ -219,9 +221,12 @@ internal fun Thumbnail(post: Post, size: Dp, shape: Shape, onClick: () -> Unit, 
     val saving = dataSavingActive()
     val thumb = post.thumbnail()?.takeUnless { saving }
     val widthPx = with(LocalDensity.current) { size.roundToPx() }
+    // Faded with the title once the post is read (thumbnails only show in feeds).
+    val read = rememberVisited(post.id)
     Box(
         modifier
             .size(size)
+            .alpha(if (read) READ_ALPHA else 1f)
             .clip(shape)
             .background(MaterialTheme.colorScheme.surfaceContainerHigh)
             // Holding it peeks at the picture, in feeds.

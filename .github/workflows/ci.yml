@@ -33,8 +33,10 @@ jobs:
 
       - uses: android-actions/setup-android@9fc6c4e9069bf8d3d10b2204b1fb8f6ef7065407 # v3
         with:
-          # The default list includes the long-removed "tools" package, which current sdkmanager rejects.
-          packages: platform-tools
+          # The default list includes the long-removed "tools" package, which current sdkmanager rejects. The NDK
+          # and CMake build the translation engine; their versions match ndkVersion and cmake.version in
+          # app/build.gradle.kts.
+          packages: platform-tools ndk;29.0.14206865 cmake;3.31.6
 
       - uses: gradle/actions/setup-gradle@ed408507eac070d1f99cc633dbcf757c94c7933a # v4
         with:

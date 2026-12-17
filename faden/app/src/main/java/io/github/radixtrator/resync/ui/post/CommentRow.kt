@@ -19,6 +19,7 @@ import androidx.compose.foundation.layout.height
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.clickable
 import androidx.compose.foundation.shape.CircleShape
 import androidx.compose.foundation.shape.CornerSize
 import androidx.compose.ui.graphics.RectangleShape
@@ -68,6 +69,11 @@ import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import io.github.radixtrator.resync.data.Comment
+import io.github.radixtrator.resync.ui.navigation.LocalContainer
+import io.github.radixtrator.resync.translate.Translation
+import io.github.radixtrator.resync.translate.TranslationModels
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.heightIn
 import io.github.radixtrator.resync.data.MoreComments
 import io.github.radixtrator.resync.ui.navigation.ImageRoute
 import io.github.radixtrator.resync.data.SwipeAction
@@ -233,12 +239,18 @@ internal fun CommentRow(
                     .rails(depth, continues, headerY)
                     .padding(start = contentStart(depth), end = 16.dp, top = 12.dp, bottom = 12.dp),
             ) {
-                CommentHeader(comment, avatarUrl, collapsed, hiddenCount, isNew)
+                // Comment options › "Hide text when collapsed": the header alone, with an arrow to expand it.
+                val folded = collapsed && (hiddenCount == 0 || display.collapseHidesText)
+                CommentHeader(comment, avatarUrl, collapsed, hiddenCount, isNew, onExpand = if (folded && display.collapseHidesText) onToggle else null)
                 // Collapsing a reply chain keeps the comment itself readable (Sync's default); a lone
                 // comment folds to its header.
-                if (!collapsed || hiddenCount > 0) {
-                    val split = remember(comment.bodyHtml, comment.gifs, display.commentGifs) {
-                        if (display.commentGifs) cachedGifBody(comment.bodyHtml, comment.gifs) else GifBody(comment.bodyHtml, emptyList())
+                if (!folded) {
+                    // Translate (Comment options): the translation in place of the text, until "Show original".
+                    val translator = LocalContainer.current.translator
+                    val translation = translator.states[comment.fullname]
+                    val shownHtml = (translation as? Translation.Done)?.takeIf { it.showing }?.html ?: comment.bodyHtml
+                    val split = remember(shownHtml, comment.gifs, display.commentGifs) {
+                        if (display.commentGifs) cachedGifBody(shownHtml, comment.gifs) else GifBody(shownHtml, emptyList())
                     }
                     val body = rememberRedditText(split.html, footnotes = display.linkCards)
                     if (body.text.isNotBlank()) {
@@ -251,6 +263,7 @@ internal fun CommentRow(
                         Modifier.padding(top = 8.dp),
                     )
                     LinkCards(body.links, Modifier.padding(top = 10.dp))
+                    if (translation != null) TranslationLine(comment.fullname, translation) { translator.toggle(comment) }
                 }
             }
         }
@@ -274,7 +287,15 @@ internal fun CommentRow(
  * the last visit, "+N" when folded.
  */
 @Composable
-private fun CommentHeader(comment: Comment, avatarUrl: String?, collapsed: Boolean, hiddenCount: Int, isNew: Boolean) {
+private fun CommentHeader(
+    comment: Comment,
+    avatarUrl: String?,
+    collapsed: Boolean,
+    hiddenCount: Int,
+    isNew: Boolean,
+    /** Set when the comment is folded to this header: an expand arrow at its end. */
+    onExpand: (() -> Unit)? = null,
+) {
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
     // OP's name sits on its orange pill, so it takes the pill's own content colour.
     val nameColor = when {
@@ -384,6 +405,19 @@ private fun CommentHeader(comment: Comment, avatarUrl: String?, collapsed: Boole
                     .clip(CircleShape)
                     .background(MaterialTheme.colorScheme.secondaryContainer)
                     .padding(horizontal = 8.dp, vertical = 2.dp),
+            )
+        }
+        if (onExpand != null) {
+            Icon(
+                Symbols.KeyboardArrowDown,
+                t("Expand"),
+                tint = muted,
+                modifier = Modifier
+                    .padding(start = 4.dp)
+                    .clip(CircleShape)
+                    .clickable(onClick = onExpand)
+                    .padding(2.dp)
+                    .size(20.dp),
             )
         }
     }
@@ -527,4 +561,49 @@ private fun UserAvatar(name: String, url: String?, size: Dp) {
         contentColor = MaterialTheme.colorScheme.onSurface,
         replaceLetter = true,
     )
+}
+
+/** Under a translated comment or post: where it's up to, or which language it came from with a way back to the original. */
+@Composable
+internal fun TranslationLine(key: String, state: Translation, onToggle: () -> Unit) {
+    val translator = LocalContainer.current.translator
+    val style = MaterialTheme.typography.labelMedium
+    val muted = MaterialTheme.colorScheme.onSurfaceVariant
+    Row(
+        Modifier.padding(top = 8.dp).heightIn(min = 24.dp),
+        verticalAlignment = Alignment.CenterVertically,
+        horizontalArrangement = Arrangement.spacedBy(6.dp),
+    ) {
+        Icon(Symbols.Translate, contentDescription = null, tint = muted, modifier = Modifier.size(16.dp))
+        when (state) {
+            is Translation.Working -> {
+                val progress = state.progress
+                Text(
+                    if (progress == null) t("Translating...") else t("Downloading language... {0}%", (progress * 100).toInt().toString()),
+                    style = style,
+                    color = muted,
+                )
+                Text(
+                    t("Cancel"),
+                    style = style,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.clickable { translator.cancel(key) }.padding(4.dp),
+                )
+            }
+            is Translation.Done -> {
+                val language = TranslationModels.languageName(state.from)
+                Text(
+                    if (state.showing) t("Translated from {0}", language) else t("Original in {0}", language),
+                    style = style,
+                    color = muted,
+                )
+                Text(
+                    if (state.showing) t("Show original") else t("Show translation"),
+                    style = style,
+                    color = MaterialTheme.colorScheme.primary,
+                    modifier = Modifier.clickable { onToggle() }.padding(4.dp),
+                )
+            }
+        }
+    }
 }

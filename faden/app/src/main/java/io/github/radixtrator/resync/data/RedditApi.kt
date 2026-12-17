@@ -57,7 +57,8 @@ class RedditApi(private val client: RedditClient) {
         }
         val json = client.get(
             "$base/${sort.path}",
-            mapOf("after" to after, "limit" to limit.toString(), "t" to sort.time?.param),
+            // sr_detail adds each post's community (its icon, for Show subreddit icons) at no extra request.
+            mapOf("after" to after, "limit" to limit.toString(), "t" to sort.time?.param, "sr_detail" to "true"),
         )
         return parsed { Parser.postListing(json) }.also { PostCache.putAll(it.items) }
     }
@@ -268,6 +269,7 @@ class RedditApi(private val client: RedditClient) {
                 "restrict_sr" to (subreddit ?: multi)?.let { "on" },
                 "after" to after,
                 "limit" to "25",
+                "sr_detail" to "true",
             ),
         )
         return parsed { Parser.postListing(json) }.also { PostCache.putAll(it.items) }

@@ -67,7 +67,7 @@ internal fun CardPost(post: Post, showSubreddit: Boolean, actions: PostActions, 
             Column(Modifier.padding(start = 12.dp, end = 12.dp, top = 12.dp)) {
                 PostTitle(post, CardTitle.scaledBy(options.titleSize.scale))
                 Spacer(Modifier.height(4.dp))
-                PostMeta(post, showSubreddit, maxLines = 3, style = CardMeta.scaledBy(options.descriptionSize.scale), showAuthor = feedAuthors)
+                PostMeta(post, showSubreddit, maxLines = 3, style = CardMeta.scaledBy(options.descriptionSize.scale), showAuthor = feedAuthors, subredditIcon = options.subredditIcons)
                 if (post.shownFlair() != null) {
                     Spacer(Modifier.height(8.dp))
                     FlairChip(post)
@@ -114,7 +114,7 @@ internal fun SmallCardPost(post: Post, showSubreddit: Boolean, actions: PostActi
                 Column(Modifier.weight(1f)) {
                     PostTitle(post, CardTitle.scaledBy(options.titleSize.scale), maxLines = 5)
                     Spacer(Modifier.height(4.dp))
-                    PostMeta(post, showSubreddit, maxLines = 3, style = RowMeta.scaledBy(options.descriptionSize.scale), showAuthor = feedAuthors)
+                    PostMeta(post, showSubreddit, maxLines = 3, style = RowMeta.scaledBy(options.descriptionSize.scale), showAuthor = feedAuthors, subredditIcon = options.subredditIcons)
                     if (post.shownFlair() != null) {
                         Spacer(Modifier.height(8.dp))
                         FlairChip(post)

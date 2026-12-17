@@ -70,7 +70,7 @@ internal fun RowPost(post: Post, showSubreddit: Boolean, actions: PostActions, o
             Column(Modifier.padding(start = 12.dp, top = 8.dp, bottom = 10.dp, end = 4.dp)) {
                 PostTitle(post, RowTitle.scaledBy(options.titleSize.scale), maxLines = if (options.singleLineTitle) 1 else 4)
                 val description = RowMeta.scaledBy(options.descriptionSize.scale)
-                PostMeta(post, showSubreddit, maxLines = 1, style = description, showAuthor = feedAuthors)
+                PostMeta(post, showSubreddit, maxLines = 1, style = description, showAuthor = feedAuthors, subredditIcon = options.subredditIcons)
                 if (flushThumbnail) {
                     // List: the stats as small chips; Compact and Smaller cards keep the dense text line.
                     Row(Modifier.padding(top = 4.dp, bottom = 2.dp), horizontalArrangement = Arrangement.spacedBy(6.dp)) {

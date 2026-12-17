@@ -112,6 +112,9 @@ import io.github.radixtrator.resync.ui.navigation.LocalNavigator
 import io.github.radixtrator.resync.ui.navigation.LocalFrontpageOrAllFeed
 import io.github.radixtrator.resync.ui.common.MediaPeekHost
 import io.github.radixtrator.resync.ui.navigation.LocalSettings
+import io.github.radixtrator.resync.ui.common.VolumeKeysEffect
+import io.github.radixtrator.resync.ui.common.VOLUME_SCROLL
+import androidx.compose.foundation.gestures.animateScrollBy
 import io.github.radixtrator.resync.ui.navigation.isFrontpageOrAll
 import io.github.radixtrator.resync.ui.navigation.PostRoute
 import io.github.radixtrator.resync.ui.theme.FadenColors
@@ -193,6 +196,13 @@ private fun FeedScreenContent(route: FeedRoute, container: AppContainer) {
             }
         }
     }
+    // Comment options › "Volume key navigation" in feeds too: each press scrolls most of a screen. An open post
+    // takes the buttons over (the newest page to ask gets them).
+    VolumeKeysEffect(
+        enabled = settings.volumeKeyNavigation,
+        onNext = { scope.launch { gridState.animateScrollBy(gridState.layoutInfo.viewportSize.height * VOLUME_SCROLL) } },
+        onPrevious = { scope.launch { gridState.animateScrollBy(-gridState.layoutInfo.viewportSize.height * VOLUME_SCROLL) } },
+    )
     val title = route.domain ?: Format.feedName(subreddit)
     // The toolbar shows the title only once the big header has scrolled away.
     val headerGone by remember { derivedStateOf { gridState.firstVisibleItemIndex > 0 } }
@@ -219,6 +229,7 @@ private fun FeedScreenContent(route: FeedRoute, container: AppContainer) {
                 onChangeView = { viewOpen = true },
                 onScrollToTop = { scope.launch { gridState.scrollToItem(0) } },
             ),
+            onScrollToTop = { scope.launch { gridState.animateScrollToItem(0) } },
             // Tapping Posts while on it: back to the top and a fresh load, as pull-to-refresh does.
             onReselectTab = {
                 scope.launch { gridState.animateScrollToItem(0) }

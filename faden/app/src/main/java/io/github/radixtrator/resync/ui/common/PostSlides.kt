@@ -64,7 +64,7 @@ internal fun SlidePost(post: Post, actions: PostActions, options: ViewOptions) {
             verticalAlignment = Alignment.CenterVertically,
         ) {
             if (options.subredditIcons) {
-                Avatar(null, post.subreddit, 32.dp)
+                Avatar(post.subredditIcon, post.subreddit, 32.dp)
                 Spacer(Modifier.width(12.dp))
             }
             Column {

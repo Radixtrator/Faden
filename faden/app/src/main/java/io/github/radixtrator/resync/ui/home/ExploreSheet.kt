@@ -199,6 +199,7 @@ fun ExploreSheet(
     var feedsVersion by remember { mutableStateOf(0) }
     LaunchedEffect(feedsVersion, me) {
         customFeeds = runCatching { container.api.multis() }
+            .onSuccess(container::rememberMultis)
             .onFailure { if (it is CancellationException) throw it }
             .getOrDefault(if (feedsVersion == 0) emptyList() else customFeeds)
             .distinctBy { it.path.lowercase() }

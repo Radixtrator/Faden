@@ -68,6 +68,8 @@ data class Post(
     val poll: Poll? = null,
     /** A moderator's "ignore reports" on this post (only shown to the community's moderators). */
     val ignoreReports: Boolean = false,
+    /** Its community's icon, when the listing carried it (feeds ask for sr_detail); null otherwise. */
+    val subredditIcon: String? = null,
 )
 
 /** Where a crosspost came from: the original post's [id], community and author. */

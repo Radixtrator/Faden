@@ -1,5 +1,8 @@
 package io.github.radixtrator.resync.ui.common
 
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.setValue
 import io.github.radixtrator.resync.i18n.I18n
 import io.github.radixtrator.resync.i18n.t
 import io.github.radixtrator.resync.i18n.tn
@@ -7,12 +10,21 @@ import java.util.Locale
 import kotlin.math.abs
 
 object Format {
-    /** Sync names feeds plainly: "Frontpage" (null or ""), "Popular", "All", or the subreddit as is. */
-    fun feedName(subreddit: String?): String = when (subreddit?.lowercase()) {
+    /**
+     * Your multireddits' names by their lowercase "a+b+c" feed ([io.github.radixtrator.resync.data.MultiNames]),
+     * set by the app container. Snapshot state, so titles read in composition update when the list loads.
+     */
+    var multiNames: Map<String, String> by mutableStateOf(emptyMap())
+
+    /**
+     * Sync names feeds plainly: "Frontpage" (null or ""), "Popular", "All", a multireddit by its name, or the
+     * subreddit as is.
+     */
+    fun feedName(subreddit: String?): String = when (val key = subreddit?.lowercase()) {
         null, "" -> t("Frontpage")
         "popular" -> t("Popular")
         "all" -> t("All")
-        else -> subreddit
+        else -> multiNames[key] ?: subreddit
     }
 
     fun timeAgo(epochSeconds: Long, nowSeconds: Long = System.currentTimeMillis() / 1000): String {

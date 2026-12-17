@@ -131,6 +131,7 @@ internal fun CommentOptionsSheet(comment: Comment, post: Post, onDismiss: () -> 
     var moderating by remember { mutableStateOf(false) }
     val moderator = rememberModerates(post.subreddit)
     val readAloud = LocalContainer.current.readAloud
+    val translator = LocalContainer.current.translator
     val speaking by readAloud.speaking.collectAsStateWithLifecycle()
 
     fun act(block: () -> Unit) {
@@ -169,6 +170,15 @@ internal fun CommentOptionsSheet(comment: Comment, post: Post, onDismiss: () -> 
                 OptionRow(t("Open in browser"), AppIcons.OpenExternal, onClick = { act { nav.openExternal(permalink) } })
                 OptionRow(t("Select text"), AppIcons.Text, onClick = { selecting = true })
                 OptionRow(t("Copy..."), AppIcons.Copy, onClick = { copying = true })
+                if (translator.available) {
+                    val translated = translator.states[comment.fullname] as? io.github.radixtrator.resync.translate.Translation.Done
+                    val label = when {
+                        translated == null -> t("Translate")
+                        translated.showing -> t("Show original")
+                        else -> t("Show translation")
+                    }
+                    OptionRow(label, Symbols.Translate, onClick = { act { translator.toggle(comment) } })
+                }
                 if (!isOwn) OptionRow(t("Report"), AppIcons.Report, onClick = { reporting = true })
                 if (moderator) OptionRow(t("Moderate..."), AppIcons.Shield, onClick = { moderating = true })
                 OptionRow(t("Tag user"), AppIcons.TagUser, onClick = { tagging = true })

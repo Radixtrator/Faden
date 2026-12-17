@@ -1,5 +1,8 @@
 package io.github.radixtrator.resync.ui.media
 
+import androidx.compose.animation.core.Animatable
+import androidx.compose.animation.core.LinearEasing
+import androidx.compose.animation.core.tween
 import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.foundation.gestures.awaitFirstDown
 import androidx.compose.foundation.gestures.calculatePan
@@ -14,14 +17,20 @@ import androidx.compose.runtime.withFrameNanos
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.geometry.Offset
 import androidx.compose.ui.geometry.Size
+import androidx.compose.ui.draw.drawWithContent
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.Stroke
 import androidx.compose.ui.graphics.graphicsLayer
 import androidx.compose.ui.input.pointer.pointerInput
 import androidx.compose.ui.input.pointer.positionChanged
 import androidx.compose.ui.input.pointer.util.VelocityTracker
 import androidx.compose.ui.layout.onSizeChanged
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.unit.toSize
 import kotlinx.coroutines.Job
 import kotlinx.coroutines.coroutineScope
+import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch
 import kotlin.math.abs
 import kotlin.math.exp
@@ -61,6 +70,10 @@ internal class ZoomState(private val onZoomChange: (Boolean) -> Unit = {}) {
 
     /** A touch that stopped a glide is only a stop, not a tap. */
     internal var stoppedFling = false
+
+    /** Where a hold that will open the bar is, while it's counting down; drawn as a ring filling by [holdProgress]. */
+    internal var holdAt by mutableStateOf<Offset?>(null)
+    internal val holdProgress = Animatable(0f)
 
     fun zoomTo(value: Float) {
         val wasZoomed = zoomed
@@ -113,10 +126,55 @@ internal class ZoomState(private val onZoomChange: (Boolean) -> Unit = {}) {
 internal fun Modifier.zoomGestures(state: ZoomState, onTap: () -> Unit, onLongPress: (() -> Unit)? = null): Modifier = this
     .onSizeChanged { state.bounds = it.toSize() }
     .pointerInput(state, onLongPress != null) {
-        detectTapGestures(
-            onTap = { if (state.stoppedFling) state.stoppedFling = false else onTap() },
-            onDoubleTap = { state.toggle() },
-            onLongPress = onLongPress?.let { press -> { press() } },
+        coroutineScope {
+            // A hold shows a ring under the finger that fills until the long press fires, so it's clear something
+            // is coming. It waits a moment first, so taps and swipes don't flash it.
+            val holdMillis = viewConfiguration.longPressTimeoutMillis
+            var cue: Job? = null
+            fun endCue() {
+                cue?.cancel()
+                cue = null
+                state.holdAt = null
+            }
+            detectTapGestures(
+                onPress = { at ->
+                    if (onLongPress != null) {
+                        endCue()
+                        val job = launch {
+                            delay(HOLD_CUE_DELAY_MS)
+                            state.holdProgress.snapTo(0f)
+                            state.holdAt = at
+                            val rest = (holdMillis - HOLD_CUE_DELAY_MS).coerceAtLeast(1L).toInt()
+                            state.holdProgress.animateTo(1f, tween(rest, easing = LinearEasing))
+                        }
+                        cue = job
+                        tryAwaitRelease()
+                        if (cue === job) endCue()
+                    }
+                },
+                onTap = { if (state.stoppedFling) state.stoppedFling = false else onTap() },
+                onDoubleTap = { state.toggle() },
+                onLongPress = onLongPress?.let { press ->
+                    {
+                        endCue()
+                        press()
+                    }
+                },
+            )
+        }
+    }
+    .drawWithContent {
+        drawContent()
+        val at = state.holdAt ?: return@drawWithContent
+        val radius = HOLD_CUE_RADIUS.dp.toPx()
+        val width = 4.dp.toPx()
+        val topLeft = Offset(at.x - radius, at.y - radius)
+        val size = Size(radius * 2, radius * 2)
+        drawCircle(Color.Black.copy(alpha = 0.35f), radius + width, at)
+        drawCircle(Color.White.copy(alpha = 0.3f), radius, at, style = Stroke(width))
+        drawArc(
+            Color.White, -90f, 360f * state.holdProgress.value, useCenter = false, topLeft = topLeft, size = size,
+            style = Stroke(width, cap = StrokeCap.Round),
         )
     }
     .pointerInput(state) {
@@ -173,6 +231,10 @@ private suspend fun glide(state: ZoomState, velocity: Offset, density: Float) {
         if (t >= 1f || (moved.x == 0f && moved.y == 0f && target > 0f)) return
     }
 }
+
+/** How long a press lasts before the hold ring shows, and the ring's radius in dp. */
+private const val HOLD_CUE_DELAY_MS = 120L
+private const val HOLD_CUE_RADIUS = 28
 
 /** Slower than this (dp/s) and a pan just stops where it was let go. */
 private const val MIN_FLING_SPEED = 50f

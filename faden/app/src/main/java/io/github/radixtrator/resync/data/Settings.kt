@@ -70,7 +70,7 @@ data class ViewOptions(
     val imagePreviews: Boolean = true,
     /** Slides and Cards: `slide_selftext_previews` / `card_selftext_previews`, a text post's first paragraph. */
     val selftextPreviews: Boolean = true,
-    /** Slides: `slide_subreddit_thumbnail`, the community icon before "r/sub". */
+    /** Slides: `slide_subreddit_thumbnail`, the community icon before "r/sub"; the other layouts put a small one before the name. */
     val subredditIcons: Boolean = true,
     /** Slides: `slide_selftext_border`, the outline around the text preview. */
     val selftextBorder: Boolean = true,
@@ -201,7 +201,10 @@ fun ViewOptions.columnsFor(coverScreen: Boolean): PostColumns = if (coverScreen)
 enum class TitleSize(private val en: String, val scale: Float) {
     SMALL("Small", 0.875f),
     NORMAL("Normal", 1f),
-    LARGE("Large", 1.15f);
+    // Medium (between Normal and Large) and Extra large were added later; settings store the names, so order is free.
+    MEDIUM("Medium", 1.075f),
+    LARGE("Large", 1.15f),
+    EXTRA_LARGE("Extra large", 1.3f);
 
     val label: String get() = t(en)
 }
@@ -423,6 +426,10 @@ data class Settings(
     val markNewComments: Boolean = true,
     /** Off: hold a comment to collapse it, tap it for its action bar. On: tap collapses, hold opens the bar. */
     val tapToCollapse: Boolean = false,
+    /** Comment options › "Hide text when collapsed": a collapsed comment folds to its header, replies or not. */
+    val collapseHidesText: Boolean = false,
+    /** The language comments are translated into, as Mozilla codes it; empty follows the app's language. */
+    val translateInto: String = "",
     /** Ask GitHub now and then whether a newer release is out, and say so. */
     val checkForUpdates: Boolean = true,
     val messageCheck: MessageCheck = MessageCheck.HOUR,

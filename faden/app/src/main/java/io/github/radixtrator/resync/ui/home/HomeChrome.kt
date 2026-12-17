@@ -114,6 +114,9 @@ import androidx.compose.foundation.gestures.detectVerticalDragGestures
 import androidx.compose.runtime.rememberUpdatedState
 import androidx.compose.ui.hapticfeedback.HapticFeedbackType
 import androidx.compose.ui.input.pointer.pointerInput
+import androidx.compose.ui.input.pointer.PointerEventPass
+import androidx.compose.foundation.gestures.awaitFirstDown
+import androidx.compose.foundation.gestures.awaitEachGesture
 import androidx.compose.ui.platform.LocalHapticFeedback
 import androidx.compose.ui.semantics.CustomAccessibilityAction
 import androidx.compose.ui.semantics.customActions
@@ -172,6 +175,8 @@ fun ShellScaffold(
     searchSubreddit: String? = null,
     /** A second floating button, bottom centre, that hides on scroll with the ⋯ FAB (Random's "Next random"). */
     centerFab: (@Composable (Modifier) -> Unit)? = null,
+    /** Long-pressing the Posts item scrolls the current list to the top, without refreshing. */
+    onScrollToTop: () -> Unit = {},
     content: @Composable (PaddingValues) -> Unit,
 ) {
     val nav = LocalNavigator.current
@@ -295,6 +300,11 @@ fun ShellScaffold(
                         translationY = toolbar.collapsedFraction * travel
                     },
             )
+            // Holding a tab, as in Sync: Posts scrolls to the top, Explore shows what you viewed recently, Inbox
+            // opens the account card to switch accounts.
+            val onPostsLong = onScrollToTop
+            val onExploreLong = { recentsOpen = true }
+            val onInboxLong = { accountOpen = true }
             if (rail) {
                 // Collapsed Expressive rail; its items sit in the vertical middle as the old rail's did.
                 WideNavigationRail(
@@ -307,14 +317,17 @@ fun ShellScaffold(
                         selected = tab == HomeTab.POSTS, onClick = { if (tab == HomeTab.POSTS) onReselectTab() else nav.popWhile { it is InboxRoute } },
                         icon = { Icon(if (tab == HomeTab.POSTS) Symbols.HomeFilled else Symbols.Home, null) }, label = { Text(t("Posts")) },
                         railExpanded = false,
+                        modifier = Modifier.onLongPress(onPostsLong),
                     )
                     WideNavigationRailItem(
                         selected = false, onClick = { explore = ExploreMode.BROWSE },
                         icon = { Icon(AppIcons.Compass, null) }, label = { Text(t("Explore")) },
                         railExpanded = false,
+                        modifier = Modifier.onLongPress(onExploreLong),
                     )
                     WideNavigationRailItem(
                         selected = tab == HomeTab.INBOX, onClick = { if (tab == HomeTab.INBOX) onReselectTab() else nav.push(InboxRoute(home = true)) },
+                        modifier = Modifier.onLongPress(onInboxLong),
                         icon = {
                             BadgedBox(badge = { if (inboxCount > 0) Badge { Text("$inboxCount") } }) {
                                 Icon(if (tab == HomeTab.INBOX) Symbols.MailFilled else Symbols.Mail, null)
@@ -332,6 +345,9 @@ fun ShellScaffold(
                     onPosts = { if (tab == HomeTab.POSTS) onReselectTab() else nav.popWhile { it is InboxRoute } },
                     onExplore = { explore = ExploreMode.BROWSE },
                     onInbox = { if (tab == HomeTab.INBOX) onReselectTab() else nav.push(InboxRoute(home = true)) },
+                    onPostsLong = onPostsLong,
+                    onExploreLong = onExploreLong,
+                    onInboxLong = onInboxLong,
                     modifier = Modifier
                         .align(Alignment.BottomCenter)
                         .graphicsLayer { translationY = toolbar.collapsedFraction * size.height },
@@ -575,6 +591,9 @@ private fun HomeNavigationBar(
     onPosts: () -> Unit,
     onExplore: () -> Unit,
     onInbox: () -> Unit,
+    onPostsLong: () -> Unit,
+    onExploreLong: () -> Unit,
+    onInboxLong: () -> Unit,
     modifier: Modifier = Modifier,
 ) {
     // M3's own item colors and label type; the theme's indicator marks the current tab.
@@ -582,18 +601,21 @@ private fun HomeNavigationBar(
         ShortNavigationBarItem(
             selected = tab == HomeTab.POSTS,
             onClick = onPosts,
+            modifier = Modifier.onLongPress(onPostsLong),
             icon = { Icon(if (tab == HomeTab.POSTS) Symbols.HomeFilled else Symbols.Home, null) },
             label = { Text(t("Posts")) },
         )
         ShortNavigationBarItem(
             selected = false,
             onClick = onExplore,
+            modifier = Modifier.onLongPress(onExploreLong),
             icon = { Icon(AppIcons.Compass, null) },
             label = { Text(t("Explore")) },
         )
         ShortNavigationBarItem(
             selected = tab == HomeTab.INBOX,
             onClick = onInbox,
+            modifier = Modifier.onLongPress(onInboxLong),
             label = { Text(t("Inbox")) },
             icon = {
                 BadgedBox(badge = { if (inboxCount > 0) Badge { Text("$inboxCount") } }) {
@@ -890,5 +912,38 @@ private fun CardRow(label: String, icon: ImageVector, onClick: () -> Unit) {
         Icon(icon, null)
         Spacer(Modifier.width(20.dp))
         Text(label, style = MaterialTheme.typography.bodyLarge)
+    }
+}
+
+/**
+ * A long press on a navigation item, which M3's items lack. Watches on the Initial pass, before the item's own click:
+ * a press held past the long-press timeout (without moving) calls [action] with a haptic tick, and the rest of the
+ * gesture is consumed so the item doesn't also count it as a tap. Shorter presses go to the item untouched.
+ */
+@Composable
+private fun Modifier.onLongPress(action: () -> Unit): Modifier {
+    val current by rememberUpdatedState(action)
+    val haptics = LocalHapticFeedback.current
+    return pointerInput(Unit) {
+        awaitEachGesture {
+            val down = awaitFirstDown(requireUnconsumed = false, pass = PointerEventPass.Initial)
+            val ended = withTimeoutOrNull(viewConfiguration.longPressTimeoutMillis) {
+                while (true) {
+                    val change = awaitPointerEvent(PointerEventPass.Initial).changes.firstOrNull { it.id == down.id }
+                    if (change == null || !change.pressed || change.isConsumed ||
+                        (change.position - down.position).getDistance() > viewConfiguration.touchSlop
+                    ) break
+                }
+                true
+            }
+            if (ended == null) {
+                haptics.performHapticFeedback(HapticFeedbackType.LongPress)
+                current()
+                do {
+                    val event = awaitPointerEvent(PointerEventPass.Initial)
+                    event.changes.forEach { it.consume() }
+                } while (event.changes.any { it.pressed })
+            }
+        }
     }
 }
