@@ -231,6 +231,7 @@ object Parser {
             flairColor = flairColor(d.string("link_flair_background_color")),
             locked = d.bool("locked"),
             ignoreReports = d.bool("ignore_reports"),
+            subredditIcon = d.obj("sr_detail")?.firstUrl("community_icon", "icon_img"),
             authorFlair = flair(d, "author"),
             upvoteRatio = (d["upvote_ratio"] as? JsonPrimitive)?.content?.toFloatOrNull(),
             distinguished = d.string("distinguished"),

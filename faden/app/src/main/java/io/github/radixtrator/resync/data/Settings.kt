@@ -70,7 +70,7 @@ data class ViewOptions(
     val imagePreviews: Boolean = true,
     /** Slides and Cards: `slide_selftext_previews` / `card_selftext_previews`, a text post's first paragraph. */
     val selftextPreviews: Boolean = true,
-    /** Slides: `slide_subreddit_thumbnail`, the community icon before "r/sub". */
+    /** Slides: `slide_subreddit_thumbnail`, the community icon before "r/sub"; the other layouts put a small one before the name. */
     val subredditIcons: Boolean = true,
     /** Slides: `slide_selftext_border`, the outline around the text preview. */
     val selftextBorder: Boolean = true,
@@ -201,7 +201,10 @@ fun ViewOptions.columnsFor(coverScreen: Boolean): PostColumns = if (coverScreen)
 enum class TitleSize(private val en: String, val scale: Float) {
     SMALL("Small", 0.875f),
     NORMAL("Normal", 1f),
-    LARGE("Large", 1.15f);
+    // Medium (between Normal and Large) and Extra large were added later; settings store the names, so order is free.
+    MEDIUM("Medium", 1.075f),
+    LARGE("Large", 1.15f),
+    EXTRA_LARGE("Extra large", 1.3f);
 
     val label: String get() = t(en)
 }

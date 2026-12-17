@@ -20,6 +20,7 @@ import androidx.compose.ui.text.Placeholder
 import androidx.compose.ui.text.PlaceholderVerticalAlign
 import androidx.compose.ui.text.SpanStyle
 import androidx.compose.ui.text.TextStyle
+import androidx.compose.ui.platform.LocalDensity
 import androidx.compose.ui.text.buildAnnotatedString
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.text.style.TextOverflow
@@ -54,6 +55,9 @@ internal val RowMeta: TextStyle
 internal fun TextStyle.scaledBy(scale: Float): TextStyle =
     if (scale == 1f) this else copy(fontSize = fontSize * scale, lineHeight = if (lineHeight.isSp) lineHeight * scale else lineHeight)
 
+/** How strongly read posts' titles and thumbnails show in feeds. */
+internal const val READ_ALPHA = 0.5f
+
 /** The title, dimmed once read (in feeds), with Sync's pin and lock marks inline. */
 @Composable
 fun PostTitle(
@@ -87,8 +91,10 @@ fun PostTitle(
     ) }
     Text(
         text,
-        style = style,
-        color = if (read) MaterialTheme.colorScheme.onSurfaceVariant else MaterialTheme.colorScheme.onSurface,
+        // Read titles fade to half strength and lose their bold, so they stand apart at a glance in light and dark
+        // themes alike (the plain variant colour was barely different in dark ones).
+        style = if (read) style.copy(fontWeight = FontWeight.Normal) else style,
+        color = if (read) MaterialTheme.colorScheme.onSurface.copy(alpha = READ_ALPHA) else MaterialTheme.colorScheme.onSurface,
         maxLines = maxLines,
         overflow = TextOverflow.Ellipsis,
         inlineContent = marks,
@@ -109,15 +115,22 @@ fun PostMeta(
     style: TextStyle = CardMeta,
     suffix: String? = null,
     showAuthor: Boolean = true,
+    /** Customize view's "Show subreddit icons": the community's icon before its name. */
+    subredditIcon: Boolean = false,
 ) {
     val accent = MaterialTheme.colorScheme.primary
+    val withIcon = showSubreddit && subredditIcon
     val flairBg = MaterialTheme.colorScheme.surfaceVariant
     val tag = LocalUserTags.current[post.author.lowercase()]
     val tagStyle = userTagStyle(post.author)
     val me = LocalAccount.current
     // The age ("4h") is part of the text, so it is rebuilt when the shared clock moves on a minute.
     val minute = LocalMinuteClock.current.value
-    val text = remember(post, showSubreddit, showAuthor, suffix, me, tag, tagStyle, accent, flairBg, minute) { buildAnnotatedString {
+    val text = remember(post, showSubreddit, withIcon, showAuthor, suffix, me, tag, tagStyle, accent, flairBg, minute) { buildAnnotatedString {
+        if (withIcon) {
+            appendInlineContent("subreddit", "")
+            append(" ")
+        }
         if (showSubreddit) {
             withStyle(SpanStyle(color = accent)) { append(post.subreddit) }
         }
@@ -157,9 +170,18 @@ fun PostMeta(
         color = MaterialTheme.colorScheme.onSurfaceVariant,
         maxLines = maxLines,
         overflow = TextOverflow.Ellipsis,
-        inlineContent = distinguishedMarks(),
+        inlineContent = if (withIcon) distinguishedMarks() + subredditIconMark(post, style) else distinguishedMarks(),
         modifier = modifier,
     )
+}
+
+/** The community's icon (or its initial, when the listing had none) sized to sit in a line of [style]. */
+@Composable
+private fun subredditIconMark(post: Post, style: TextStyle): Pair<String, InlineTextContent> {
+    val size = with(LocalDensity.current) { (style.fontSize.value * 1.4f).sp.toDp() }
+    return "subreddit" to InlineTextContent(Placeholder(1.4.em, 1.4.em, PlaceholderVerticalAlign.TextCenter)) {
+        Avatar(post.subredditIcon, post.subreddit, size, letterStyle = MaterialTheme.typography.labelSmall)
+    }
 }
 
 private val DISTINGUISHED = setOf("moderator", "admin")

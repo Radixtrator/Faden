@@ -4,6 +4,9 @@ import io.github.radixtrator.resync.notify.InboxWorker
 import android.content.Context
 import android.widget.Toast
 import io.github.radixtrator.resync.data.Account
+import io.github.radixtrator.resync.data.Multi
+import io.github.radixtrator.resync.data.MultiNames
+import io.github.radixtrator.resync.ui.common.Format
 import io.github.radixtrator.resync.data.ModAction
 import io.github.radixtrator.resync.data.AccountStore
 import io.github.radixtrator.resync.data.ApiConfig
@@ -98,6 +101,12 @@ class AppContainer(context: Context) {
         runCatching { appContext.assets.open("whats-new.md").bufferedReader().use { WhatsNew.parse(it.readText()) } }.getOrDefault(emptyList())
     }
     val explore = ExploreStore(history, historyWrites)
+    private val multiNames = MultiNames(prefs).also { Format.multiNames = it.load() }
+
+    /** Records your multireddits' names (see [MultiNames]); called wherever the list is loaded. */
+    fun rememberMultis(multis: List<Multi>) {
+        Format.multiNames = multiNames.save(multis)
+    }
     val downloads by lazy { MediaDownloads(appContext) }
     val watch = WatchStore(prefs)
     val notifiedMessages by lazy { NotifiedMessages(prefs) }
@@ -365,6 +374,7 @@ class AppContainer(context: Context) {
             subscriptionsLoadedFor = user
             _subscriptions.value = subs.map { it.name }
             _subredditIcons.value += subs.iconsByName()
+            runCatching { api.multis() }.onSuccess(::rememberMultis)
         }
         // Also what decides where posts and comments offer moderator actions.
         if (force || moderatedLoadedFor != user) runCatching { api.moderated() }.onSuccess { subs ->

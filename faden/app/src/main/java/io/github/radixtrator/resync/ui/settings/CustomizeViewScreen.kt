@@ -254,23 +254,23 @@ private fun sectionsFor(layout: PostLayout): List<Pair<String, List<ViewRow>>> =
         t("Experimental options") to switches(ViewOption.THICK_DIVIDER, ViewOption.SELFTEXT_BORDER),
     )
     PostLayout.CARD -> listOf(
-        t("Image options") to switches(ViewOption.IMAGE_ABOVE_TITLE, ViewOption.CARD_FULL_HEIGHT) + ViewRow.Autoplay,
+        t("Image options") to switches(ViewOption.IMAGE_ABOVE_TITLE, ViewOption.CARD_FULL_HEIGHT, ViewOption.SUBREDDIT_ICONS) + ViewRow.Autoplay,
         t("Selftext options") to switches(ViewOption.SELFTEXT_PREVIEWS),
         t("Card options") to listOf(ViewRow.Switch(ViewOption.CARD_FULL_WIDTH), ViewRow.Columns),
         t("Fonts and sizing") to fontSizes(ViewFontSize.TITLE, ViewFontSize.DESCRIPTION, ViewFontSize.SELFTEXT),
         t("Buttons") to switches(ViewOption.CARD_SAVE_BUTTON, ViewOption.HIDE_BUTTON, ViewOption.SHARE_BUTTON, ViewOption.MOD_BUTTON),
     )
     PostLayout.SMALL_CARDS -> listOf(
-        t("Image options") to switches(ViewOption.THUMBNAIL_LEFT),
+        t("Image options") to switches(ViewOption.THUMBNAIL_LEFT, ViewOption.SUBREDDIT_ICONS),
         t("Card options") to listOf(ViewRow.Columns),
         t("Fonts and sizing") to fontSizes(ViewFontSize.TITLE, ViewFontSize.DESCRIPTION),
         t("Buttons") to switches(ViewOption.CARD_SAVE_BUTTON, ViewOption.HIDE_BUTTON, ViewOption.SHARE_BUTTON, ViewOption.MOD_BUTTON),
     )
     PostLayout.SMALLER_CARDS, PostLayout.COMPACT, PostLayout.LIST -> listOf(
         t("Image options") to if (layout == PostLayout.SMALLER_CARDS) {
-            switches(ViewOption.TYPE_INDICATORS, ViewOption.THUMBNAIL_RIGHT)
+            switches(ViewOption.TYPE_INDICATORS, ViewOption.THUMBNAIL_RIGHT, ViewOption.SUBREDDIT_ICONS)
         } else {
-            switches(ViewOption.THUMBNAILS, ViewOption.TYPE_INDICATORS, ViewOption.THUMBNAIL_RIGHT)
+            switches(ViewOption.THUMBNAILS, ViewOption.TYPE_INDICATORS, ViewOption.THUMBNAIL_RIGHT, ViewOption.SUBREDDIT_ICONS)
         },
         // Sync's order: Title font, the one-line switch, then Description font.
         t("Fonts and sizing") to listOf(

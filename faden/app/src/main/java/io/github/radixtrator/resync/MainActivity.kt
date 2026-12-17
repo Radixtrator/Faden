@@ -10,6 +10,7 @@ import android.app.Activity
 import androidx.activity.ComponentActivity
 import androidx.activity.compose.BackHandler
 import androidx.activity.compose.setContent
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.compose.animation.ContentTransform
 import androidx.compose.animation.EnterTransition
@@ -115,6 +116,8 @@ import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.draw.drawWithContent
 import androidx.compose.ui.graphics.Color
+import io.github.radixtrator.resync.ui.theme.LocalDarkTheme
+import android.graphics.Color as AndroidColor
 import io.github.radixtrator.resync.data.ApiConfig
 import io.github.radixtrator.resync.data.Settings
 import io.github.radixtrator.resync.data.savedBaseFontScale
@@ -125,6 +128,10 @@ import io.github.radixtrator.resync.ui.theme.FadenTheme
 import io.github.radixtrator.resync.ui.common.VolumeKeys
 import io.github.radixtrator.resync.ui.theme.ThemeSpec
 import io.github.radixtrator.resync.i18n.t
+
+// enableEdgeToEdge's own scrims behind a three-button navigation bar (gesture navigation draws none).
+private val LIGHT_NAV_SCRIM = AndroidColor.argb(0xe6, 0xFF, 0xFF, 0xFF)
+private val DARK_NAV_SCRIM = AndroidColor.argb(0x80, 0x1b, 0x1b, 0x1b)
 
 class MainActivity : ComponentActivity() {
     override fun attachBaseContext(newBase: Context) {
@@ -177,6 +184,15 @@ class MainActivity : ComponentActivity() {
             }
             CompositionLocalProvider(LocalBaseFontScale provides baseFontScale) {
                 FadenTheme(themeSpec) {
+                    // The status and navigation bar icons follow Faden's theme, not the phone's: with Faden dark and
+                    // the phone light, enableEdgeToEdge's default would leave them dark on a dark app.
+                    val dark = LocalDarkTheme.current
+                    LaunchedEffect(dark) {
+                        enableEdgeToEdge(
+                            statusBarStyle = SystemBarStyle.auto(AndroidColor.TRANSPARENT, AndroidColor.TRANSPARENT) { dark },
+                            navigationBarStyle = SystemBarStyle.auto(LIGHT_NAV_SCRIM, DARK_NAV_SCRIM) { dark },
+                        )
+                    }
                     // Sync's "Dark overlay": a black layer drawn over everything after it, so it dims without
                     // taking touches. Dialogs and sheets are their own windows and stay undimmed.
                     Box(

@@ -101,6 +101,8 @@ import io.github.radixtrator.resync.ui.common.StateToggle
 import io.github.radixtrator.resync.ui.common.SheetTitle
 import io.github.radixtrator.resync.ui.common.SwipeBack
 import io.github.radixtrator.resync.ui.common.VolumeKeysEffect
+import io.github.radixtrator.resync.ui.common.VOLUME_SCROLL
+import androidx.compose.foundation.gestures.animateScrollBy
 import io.github.radixtrator.resync.ui.common.TopSheet
 import io.github.radixtrator.resync.ui.common.hasCardPreview
 import io.github.radixtrator.resync.ui.common.rememberRedditText
@@ -226,11 +228,19 @@ fun PostScreen(route: PostRoute, container: AppContainer) {
         topLevelRows.firstOrNull { it > listState.firstVisibleItemIndex }
             ?.let { scope.launch { listState.animateScrollToItem(it) } }
     }
-    // Comment options › "Volume key navigation"; reading aloud keeps the buttons for its volume.
+    // Comment options › "Volume key navigation"; reading aloud keeps the buttons for its volume. Past the last
+    // top-level comment (or in a long post or thread with none below), they scroll a screen instead, so a press
+    // always moves the page.
     VolumeKeysEffect(
-        enabled = settings.volumeKeyNavigation && showComments && topLevelRows.size > 1 && !readerState.active,
-        onNext = ::nextComment,
-        onPrevious = ::previousComment,
+        enabled = settings.volumeKeyNavigation && showComments && !readerState.active,
+        onNext = {
+            if (topLevelRows.any { it > listState.firstVisibleItemIndex }) nextComment()
+            else scope.launch { listState.animateScrollBy(listState.layoutInfo.viewportSize.height * VOLUME_SCROLL) }
+        },
+        onPrevious = {
+            if (topLevelRows.any { it < listState.firstVisibleItemIndex }) previousComment()
+            else scope.launch { listState.animateScrollBy(-listState.layoutInfo.viewportSize.height * VOLUME_SCROLL) }
+        },
     )
 
     SwipeBack(enabled = LocalSettings.current.swipeBack, onBack = nav::pop) {

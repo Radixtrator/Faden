@@ -50,6 +50,9 @@ object VolumeKeys {
     }
 }
 
+/** How much of the screen a volume press scrolls where there's nothing to jump to: most of it, keeping some context. */
+const val VOLUME_SCROLL = 0.8f
+
 /** Holds the volume buttons for [onNext] / [onPrevious] while this is composed and [enabled]. */
 @Composable
 fun VolumeKeysEffect(enabled: Boolean, onNext: () -> Unit, onPrevious: () -> Unit) {
