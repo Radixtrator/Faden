@@ -1,0 +1,3418 @@
+> Drag handle
+Maniglia di trascinamento
+
+> Seek bar
+Barra di avanzamento
+
+## Composer
+
+> Couldn't send
+Invio non riuscito
+
+> Reply to "{0}"
+Rispondi a "{0}"
+
+> Reply
+Rispondi
+
+> Edit in "{0}"
+Modifica in "{0}"
+
+> Edit
+Modifica
+
+> Message
+Messaggio
+
+> Message to {0}
+Messaggio a {0}
+
+> Message to u/{0}
+Messaggio a u/{0}
+
+> Discard
+Scarta
+
+> New message
+Nuovo messaggio
+
+> Send
+Invia
+
+> To
+A
+
+> Subject
+Oggetto
+
+> Write something (markdown)
+Scrivi qualcosa (markdown)
+
+## Markdown toolbar
+
+> text
+testo
+
+> image
+immagine
+
+> Couldn't read that image
+Impossibile leggere l'immagine
+
+> Couldn't upload the image: {0}
+Impossibile caricare l'immagine: {0}
+
+> unknown error
+errore sconosciuto
+
+> Preview
+Anteprima
+
+> Drafts
+Bozze
+
+> Image
+Immagine
+
+> Link
+Link
+
+> Quote
+Citazione
+
+> Code
+Codice
+
+> Spoiler
+Spoiler
+
+> List
+Elenco
+
+> Sup
+Apice
+
+> Block
+Blocco
+
+> Rule
+Linea
+
+> Info
+Info
+
+> bold
+grassetto
+
+> italic
+corsivo
+
+> strikethrough
+barrato
+
+> spoiler
+spoiler
+
+> superscript
+apice
+
+> inline code
+codice in linea
+
+> link
+link
+
+> quote
+citazione
+
+> bulleted list
+elenco puntato
+
+> numbered list
+elenco numerato
+
+> heading
+titolo
+
+> code block (4 spaces)
+blocco di codice (4 spazi)
+
+> horizontal rule
+linea orizzontale
+
+> community and user links
+link a community e utenti
+
+> table
+tabella
+
+> two spaces at line end
+due spazi a fine riga
+
+> line break; a blank line starts a paragraph
+a capo; una riga vuota inizia un paragrafo
+
+> Formatting help
+Guida alla formattazione
+
+> Close
+Chiudi
+
+> Nothing to preview
+Niente da mostrare in anteprima
+
+> No saved drafts
+Nessuna bozza salvata
+
+> Draft
+Bozza
+
+> Delete draft
+Elimina bozza
+
+## Submit
+
+> Log in to post
+Accedi per pubblicare
+
+> Couldn't post
+Pubblicazione non riuscita
+
+> Posted. Reddit is still processing the photo; check your profile
+Pubblicato. Reddit sta ancora elaborando la foto; controlla il tuo profilo
+
+> Create post
+Crea post
+
+> Community
+Community
+
+> Flair: {0}
+Flair: {0}
+
+> Add flair
+Aggiungi flair
+
+> Community rules
+Regole della community
+
+> Text
+Testo
+
+> Photo
+Foto
+
+> Title
+Titolo
+
+> Choose photos
+Scegli foto
+
+> Add more photos ({0}/{1})
+Aggiungi altre foto ({0}/{1})
+
+> Picture {0}
+Immagine {0}
+
+> Remove picture {0}
+Rimuovi immagine {0}
+
+> {0} pictures make a gallery post
+{0} immagini formano un post galleria
+
+> Choose a video
+Scegli un video
+
+> Choose another video
+Scegli un altro video
+
+> Remove video
+Rimuovi video
+
+> Up to 15 minutes and 1 GB
+Fino a 15 minuti e 1 GB
+
+> Couldn't read that video
+Impossibile leggere il video
+
+> Videos can be at most 15 minutes long
+I video possono durare al massimo 15 minuti
+
+> Videos can be at most 1 GB
+I video possono pesare al massimo 1 GB
+
+> That doesn't look like a playable video
+Non sembra un video riproducibile
+
+> Uploading video… {0}%
+Caricamento video… {0}%
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+Pubblicato. Reddit sta ancora elaborando il video; apparirà tra i tuoi post quando sarà pronto
+
+> Body (optional, markdown)
+Testo (facoltativo, markdown)
+
+> NSFW
+NSFW
+
+> Post
+Pubblica
+
+> Send replies to my inbox
+Invia le risposte alla mia posta
+
+> Flair
+Flair
+
+> r/{0} has no flairs you can pick
+r/{0} non ha flair che puoi scegliere
+
+> No flair
+Nessun flair
+
+> Couldn't load flairs: {0}
+Impossibile caricare i flair: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+Impossibile segnare tutto come letto: {0}
+
+> Inbox
+Posta
+
+> Mark all as read
+Segna tutto come letto
+
+> Log in to see your inbox
+Accedi per vedere la tua posta
+
+> Log in
+Accedi
+
+> No messages
+Nessun messaggio
+
+> Messages
+Messaggi
+
+> {0} in r/{1}
+{0} in r/{1}
+
+> to u/{0}
+a u/{0}
+
+> from u/{0}
+da u/{0}
+
+> Context
+Contesto
+
+## Mod mail
+
+> Couldn't load this conversation
+Impossibile caricare questa conversazione
+
+> Couldn't send the reply
+Impossibile inviare la risposta
+
+> Archived
+Archiviata
+
+> Unarchived
+Ripristinata dall'archivio
+
+> Couldn't do that
+Operazione non riuscita
+
+> Back
+Indietro
+
+> Mod mail
+Modmail
+
+> Unarchive
+Togli dall'archivio
+
+> Archive
+Archivia
+
+> Retry
+Riprova
+
+> mod
+mod
+
+> as subreddit
+come subreddit
+
+> private note
+nota privata
+
+> All communities
+Tutte le community
+
+> All
+Tutti
+
+> No mod mail in {0}
+Nessuna modmail in {0}
+
+> (no subject)
+(nessun oggetto)
+
+> archived
+archiviata
+
+## Profile
+
+> Blocked u/{0}
+u/{0} bloccato
+
+> Log in again to let Faden block users
+Accedi di nuovo per permettere a Faden di bloccare utenti
+
+> Couldn't block u/{0}: {1}
+Impossibile bloccare u/{0}: {1}
+
+> Nothing to show
+Niente da mostrare
+
+> {0} karma
+{0} karma
+
+> About
+Info
+
+> Trophies
+Trofei
+
+> Tag user
+Aggiungi etichetta
+
+> Share
+Condividi
+
+> Block u/{0}?
+Bloccare u/{0}?
+
+> You won't see their posts and comments, and they can't message you.
+Non vedrai più i suoi post e commenti, e non potrà mandarti messaggi.
+
+> Cancel
+Annulla
+
+> Sort
+Ordina
+
+> This user has no public description
+Questo utente non ha una descrizione pubblica
+
+> Couldn't load trophies: {0}
+Impossibile caricare i trofei: {0}
+
+> No trophies yet
+Ancora nessun trofeo
+
+## Login
+
+> Login failed: state mismatch. Try again.
+Accesso non riuscito: stato non corrispondente. Riprova.
+
+> Reddit said: {0}
+Reddit dice: {0}
+
+> Reddit didn't return a login code.
+Reddit non ha restituito un codice di accesso.
+
+> Login failed
+Accesso non riuscito
+
+> Log in to Reddit
+Accedi a Reddit
+
+## Setup
+
+> Reddit API
+API di Reddit
+
+> Connect to Reddit
+Connetti a Reddit
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+Il 31 ottobre 2026 Reddit ha bloccato tutte le app API non registrate sulla sua Developer Platform ufficiale. Le app create in proprio non funzionano più e non puoi crearne di nuove. Faden usa un client ID fornito da te, salvato solo su questo dispositivo.
+
+> Where to get one
+Dove trovarne uno
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+Il client ID di RedReader è ancora supportato da Reddit, quindi puoi usarlo.
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Segui la guida alla configurazione API di Boost for Reddit (link qui sotto).
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. Accedi una volta a RedReader. Reddit ti manda un'email con "App ID: …".
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. Incolla qui sotto l'intera riga. Lascia redirect URI e user agent predefiniti.
+
+> Open the API setup guide
+Apri la guida alla configurazione API
+
+> Client ID
+Client ID
+
+> That doesn't look like a client ID
+Non sembra un client ID
+
+> Will use: {0}
+Verrà usato: {0}
+
+> Redirect URI
+Redirect URI
+
+> Must match the app the client ID belongs to exactly
+Deve corrispondere esattamente all'app a cui appartiene il client ID
+
+> User agent
+User agent
+
+> Save
+Salva
+
+> Debug: browse bundled demo data instead
+Debug: sfoglia invece i dati demo inclusi
+
+## Media
+
+> Image resolution: {0}x{1}
+Risoluzione immagine: {0}x{1}
+
+> File size: {0}
+Dimensione file: {0}
+
+> Download
+Scarica
+
+> Couldn't load image
+Impossibile caricare l'immagine
+
+> Comments
+Commenti
+
+> Open in browser
+Apri nel browser
+
+> Link copied
+Link copiato
+
+> Share image file
+Condividi file immagine
+
+> Share video file
+Condividi file video
+
+> Share link
+Condividi link
+
+> Copy link
+Copia link
+
+> Saving needs storage access
+Per salvare serve l'accesso alla memoria
+
+> Couldn't reach {0}
+Impossibile raggiungere {0}
+
+> This Streamable clip was removed
+Questa clip di Streamable è stata rimossa
+
+> Streamable sent no video
+Streamable non ha inviato nessun video
+
+> Streamable is still processing this clip
+Streamable sta ancora elaborando questa clip
+
+> Can't play this video ({0})
+Impossibile riprodurre questo video ({0})
+
+> Restart
+Ricomincia
+
+> Pause
+Pausa
+
+> Play
+Riproduci
+
+> Unmute
+Attiva audio
+
+> Mute
+Disattiva audio
+
+> More
+Altro
+
+> Slower
+Più lento
+
+> Faster
+Più veloce
+
+>> {0} messages
+{0} messaggio
+{0} messaggi
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+Nessun rapporto di arresto anomalo salvato.
+
+> Faden crashed
+Faden si è arrestato
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+Invia questo rapporto allo sviluppatore (Condividi o Copia qui sotto). Spiega cosa è andato storto.
+
+> Copied
+Copiato
+
+> Faden crash report
+Rapporto di arresto anomalo di Faden
+
+> Share crash report
+Condividi rapporto di arresto anomalo
+
+> Reopen
+Riapri
+
+> Best
+Migliori
+
+> Hot
+Di tendenza
+
+> New
+Nuovi
+
+> Rising
+In crescita
+
+> Top
+Top
+
+> Controversial
+Controversi
+
+> Hour
+Ora
+
+> Day
+Giorno
+
+> Week
+Settimana
+
+> Month
+Mese
+
+> Year
+Anno
+
+> Overview
+Panoramica
+
+> Submitted
+Pubblicati
+
+> Upvoted
+Con upvote
+
+> Downvoted
+Con downvote
+
+> Saved
+Salvati
+
+> Hidden
+Nascosti
+
+> Top: this week
+Top: questa settimana
+
+> Top: all time
+Top: di sempre
+
+> Unread
+Non letti
+
+> DMs
+Messaggi privati
+
+> Sent
+Inviati
+
+> Comment replies
+Risposte ai commenti
+
+> Post replies
+Risposte ai post
+
+> Mentions
+Menzioni
+
+> Mod
+Mod
+
+> Mod unread
+Mod non letti
+
+> Relevance
+Pertinenza
+
+> Search
+Cerca
+
+> Subreddit
+Subreddit
+
+> Community, e.g. pics
+Community, es. pics
+
+> Custom feed
+Feed personalizzato
+
+> Multireddit, e.g. username/feedname
+Multireddit, es. nomeutente/nomefeed
+
+> Profile
+Profilo
+
+> Username
+Nome utente
+
+> Domain
+Dominio
+
+> Domain, e.g. imgur.com
+Dominio, es. imgur.com
+
+> Old
+Vecchi
+
+> Q&A
+Domande e risposte
+
+> Modqueue
+Coda mod
+
+> Reports
+Segnalazioni
+
+> Spam
+Spam
+
+> Edited
+Modificati
+
+> Unmoderated
+Non moderati
+
+> In progress
+In corso
+
+> Favorites
+Preferiti
+
+> Feeds
+Feed
+
+> Custom feeds
+Feed personalizzati
+
+> Subscriptions
+Iscrizioni
+
+> Follows
+Profili seguiti
+
+> Moderated
+Moderate
+
+> Most visited
+Più visitate
+
+> Downloading…
+Download in corso…
+
+> Saved to {0}
+Salvato in {0}
+
+> Download failed: {0}
+Download non riuscito: {0}
+
+> Getting the file ready…
+Preparazione del file…
+
+> Couldn't share the file: {0}
+Impossibile condividere il file: {0}
+
+> no video in the DASH playlist
+nessun video nella playlist DASH
+
+> couldn't create the file
+impossibile creare il file
+
+> couldn't open the file
+impossibile aprire il file
+
+> This RedGifs clip was removed
+Questa clip di RedGifs è stata rimossa
+
+> RedGifs sent no video
+RedGifs non ha inviato nessun video
+
+> RedGifs sent no token
+RedGifs non ha inviato nessun token
+
+> Reddit API isn't set up yet
+L'API di Reddit non è ancora configurata
+
+> Reddit didn't return a refresh token
+Reddit non ha restituito un refresh token
+
+> Couldn't read the account name
+Impossibile leggere il nome dell'account
+
+> Reddit didn't offer an upload
+Reddit non ha offerto un caricamento
+
+> Reddit's upload form had no key
+Il modulo di caricamento di Reddit non conteneva la chiave
+
+> Image upload failed ({0})
+Caricamento immagine non riuscito ({0})
+
+> Reddit didn't return an access token
+Reddit non ha restituito un access token
+
+> u/{0} isn't signed in any more
+u/{0} non ha più l'accesso
+
+> Demo data is only bundled in debug builds
+I dati demo sono inclusi solo nelle build di debug
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit ha rifiutato l'accesso (401). Prova ad accedere di nuovo.
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit ha rifiutato la richiesta (403). Potrebbe essere privato, in quarantena o bloccato per questo client ID.
+
+> Not found (404).
+Non trovato (404).
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Limite di richieste di Reddit raggiunto (429). Aspetta un minuto.
+
+> Reddit is having trouble ({0}).
+Reddit ha qualche problema ({0}).
+
+> Request failed ({0}).
+Richiesta non riuscita ({0}).
+
+> Login expired or was revoked. Log in again.
+Accesso scaduto o revocato. Accedi di nuovo.
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit ha rifiutato il client ID. Controllalo nelle Impostazioni.
+
+> Couldn't get a Reddit token ({0}).
+Impossibile ottenere un token di Reddit ({0}).
+
+> No user data
+Nessun dato utente
+
+> Reddit didn't return the new post
+Reddit non ha restituito il nuovo post
+
+> Reddit didn't return the conversation
+Reddit non ha restituito la conversazione
+
+> Comment page has no post
+La pagina dei commenti non ha un post
+
+> r/{0} has no wiki page "{1}"
+r/{0} non ha una pagina wiki "{1}"
+
+> No info for r/{0}
+Nessuna info per r/{0}
+
+> New messages and replies in your inbox
+Nuovi messaggi e risposte nella tua posta
+> Reply to u/{0}
+Rispondi a u/{0}
+
+> Mark read
+Segna come letto
+
+> Reply sent
+Risposta inviata
+
+> Marked read
+Segnato come letto
+
+> Couldn't reach Reddit: {0}
+Impossibile raggiungere Reddit: {0}
+
+> Watched posts
+Post seguiti
+
+> New comments on posts you watch
+Nuovi commenti nei post che segui
+
+> Watched communities
+Community seguite
+
+> New posts in communities you watch
+Nuovi post nelle community che segui
+
+> Stop watching
+Smetti di seguire
+
+> Stopped watching r/{0}
+Non segui più r/{0}
+
+> Stopped watching the post
+Non segui più il post
+
+> Reported
+Segnalato
+
+> Couldn't report: {0}
+Impossibile segnalare: {0}
+
+> couldn't save a copy of the current data
+impossibile salvare una copia dei dati attuali
+
+> Text-to-speech isn't available
+La sintesi vocale non è disponibile
+
+>> {0} new comments
+{0} nuovo commento
+{0} nuovi commenti
+
+> Offline – showing saved copy
+Offline – copia salvata
+
+> Add r/{0} to a multi
+Aggiungi r/{0} a un multi
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+Non hai ancora feed personalizzati. Creane uno in Esplora › Feed personalizzati, poi aggiungi qui le community.
+
+> Removed from {0}
+Rimosso da {0}
+
+> Added to {0}
+Aggiunto a {0}
+
+> Couldn't change the feed
+Impossibile modificare il feed
+
+> Couldn't load your custom feeds: {0}
+Impossibile caricare i tuoi feed personalizzati: {0}
+
+> Flair cleared
+Flair rimosso
+
+> Flair set
+Flair impostato
+
+> Couldn't set the flair
+Impossibile impostare il flair
+
+> Edit flair
+Modifica flair
+
+> Log in to edit your flair
+Accedi per modificare il tuo flair
+
+> r/{0} doesn't let you pick a flair
+r/{0} non ti permette di scegliere un flair
+
+> Watching r/{0}: you'll get a notification for each new post
+Segui r/{0}: riceverai una notifica per ogni nuovo post
+
+> Allow notifications to watch communities
+Consenti le notifiche per seguire le community
+
+> Back to {0}
+Torna a {0}
+
+> Pages
+Pagine
+
+> Contents
+Indice
+
+> Couldn't load the wiki: {0}
+Impossibile caricare la wiki: {0}
+
+> Post flairs
+Flair dei post
+
+> r/{0} has no post flairs
+r/{0} non ha flair per i post
+
+> Couldn't load post flairs: {0}
+Impossibile caricare i flair dei post: {0}
+
+> Rules
+Regole
+
+> r/{0} has no rules listed
+r/{0} non ha regole elencate
+
+> Couldn't load the rules: {0}
+Impossibile caricare le regole: {0}
+
+> Moderators
+Moderatori
+
+> Couldn't load the moderators: {0}
+Impossibile caricare i moderatori: {0}
+
+> No comments here
+Nessun commento qui
+
+> No posts here
+Nessun post qui
+
+> Settings
+Impostazioni
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+Per ora ordinato per {0}. Per mantenere gli ordinamenti, attiva "Chiedi se mantenere un nuovo ordinamento".
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+Non te lo chiederò più. Puoi riattivarlo in Impostazioni › Opzioni post › "Chiedi se mantenere un nuovo ordinamento".
+
+> Always use {0}?
+Usare sempre {0}?
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+D'ora in poi apri {0} ordinato per {1}. Te lo chiedo solo una volta; puoi riattivare la domanda in Impostazioni › Opzioni post.
+
+> Always
+Sempre
+
+> Just this time
+Solo questa volta
+
+> Joined
+Iscritto
+
+> Join
+Unisciti
+
+> Wiki
+Wiki
+
+> Flairs
+Flair
+
+> Watching
+Seguito
+
+> Watch
+Segui
+
+> Change view
+Cambia vista
+
+> Random
+Casuale
+
+> [score hidden]
+[punteggio nascosto]
+
+> Subreddit sort
+Ordinamento subreddit
+
+> Customize view
+Personalizza vista
+
+> Couldn't load community info: {0}
+Impossibile caricare le info della community: {0}
+
+> Couldn't update subscription: {0}
+Impossibile aggiornare l'iscrizione: {0}
+
+> Moderator
+Moderatore
+
+> Nothing in {0}
+Niente in {0}
+
+> Approve
+Approva
+
+> Remove
+Rimuovi
+
+> Name
+Nome
+
+> Delete {0}?
+Eliminare {0}?
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+Il feed personalizzato verrà eliminato dal tuo account Reddit. Resterai iscritto alle sue community.
+
+> Delete
+Elimina
+
+> Couldn't add r/{0}: {1}
+Impossibile aggiungere r/{0}: {1}
+
+> Couldn't remove r/{0}: {1}
+Impossibile rimuovere r/{0}: {1}
+
+> Add a community
+Aggiungi una community
+
+> Add
+Aggiungi
+
+> No communities yet
+Ancora nessuna community
+
+> Remove r/{0}
+Rimuovi r/{0}
+
+> View wiki
+Vedi wiki
+
+> Filter by flair
+Filtra per flair
+
+> View rules
+Vedi regole
+
+> Add to multi
+Aggiungi a multi
+
+> Message mods
+Scrivi ai mod
+
+> View mods
+Vedi mod
+
+> Mod tools
+Strumenti mod
+
+> Favorite
+Preferito
+
+> Switch feed
+Cambia feed
+
+> This sub has no posts
+Questo sub non ha post
+
+> Gallery
+Galleria
+
+> Play video
+Riproduci video
+
+> Open link
+Apri link
+
+> Upvote
+Upvote
+
+> Downvote
+Downvote
+
+> Unsave
+Rimuovi dai salvati
+
+> Post options
+Opzioni post
+
+> Hide read
+Nascondi letti
+
+> Submit
+Pubblica
+
+> YouTube video
+Video YouTube
+
+> Dark mode
+Tema scuro
+
+> Swipe mode
+Modalità swipe
+
+> Refresh
+Aggiorna
+
+> Dark overlay
+Velo scuro
+
+> Data saving
+Risparmio dati
+
+> Explore
+Esplora
+
+> Filters
+Filtri
+
+> Random nsfw
+NSFW casuale
+
+> Recently viewed
+Visti di recente
+
+> Scroll to top
+Torna su
+
+> Toggle account
+Cambia account
+
+> Watched
+Seguiti
+
+> Switched to u/{0}
+Passato a u/{0}
+
+> Switch to u/{0}
+Passa a u/{0}
+
+> More actions
+Altre azioni
+
+> Posts
+Post
+
+> More actions options
+Opzioni per altre azioni
+
+> Action visibility
+Azioni visibili
+
+> Show all actions
+Mostra tutte le azioni
+
+> Anonymous
+Anonimo
+
+> Accounts
+Account
+
+> Account
+Account
+
+> Log out
+Esci
+
+> Add account
+Aggiungi account
+
+> Log out u/{0}?
+Disconnettere u/{0}?
+
+> Faden forgets this account on this device.
+Faden dimenticherà questo account su questo dispositivo.
+
+> that name is taken
+quel nome è già in uso
+
+> Recently searched & visited
+Cercati e visitati di recente
+
+> New custom feed
+Nuovo feed personalizzato
+
+> Create
+Crea
+
+> Couldn't create {0}
+Impossibile creare {0}
+
+> Rename custom feed
+Rinomina feed personalizzato
+
+> Rename
+Rinomina
+
+> Couldn't rename {0}
+Impossibile rinominare {0}
+
+> Couldn't delete {0}
+Impossibile eliminare {0}
+
+> Deleted {0}
+{0} eliminato
+
+> Search all
+Cerca ovunque
+
+> Search r/{0}
+Cerca in r/{0}
+
+> Subscribed
+Iscritto
+
+> Suggested subreddit results
+Subreddit suggeriti
+
+> Search all subs
+Cerca in tutti i sub
+
+> {0} subs
+{0} iscritti
+
+> Actions
+Azioni
+
+> Open u/{0}
+Apri u/{0}
+
+> Open r/{0}
+Apri r/{0}
+
+> Collapse {0}
+Comprimi {0}
+
+> Expand {0}
+Espandi {0}
+
+> Default
+Predefinito
+
+> Empty
+Vuoto
+
+> Options for {0}
+Opzioni per {0}
+
+> Unfavorite
+Rimuovi dai preferiti
+
+> Set as default
+Imposta come predefinito
+
+> Manage communities
+Gestisci community
+
+> Move up
+Sposta su
+
+> Move down
+Sposta giù
+
+> Unsubscribe
+Annulla iscrizione
+
+> Reset viewed
+Azzera visitati
+
+> "{0}"
+"{0}"
+
+> "{0}" in /r/{1}
+"{0}" in /r/{1}
+
+> Explore options
+Opzioni Esplora
+
+> Show {0}
+Mostra {0}
+
+> Duplicate favorites
+Preferiti anche nelle iscrizioni
+
+> Reload subscriptions
+Ricarica iscrizioni
+
+> Clear search history
+Cancella cronologia ricerche
+
+> Clear most visited
+Cancella più visitate
+
+> Search...
+Cerca...
+
+> Clear
+Cancella
+
+> Faden was updated
+Faden è stato aggiornato
+
+> Nothing listed for this version.
+Nessuna novità elencata per questa versione.
+
+> Version {0}
+Versione {0}
+
+> OK
+OK
+
+> View release
+Vedi release
+
+> Faden {0} is out
+È uscito Faden {0}
+
+> A new version is available on GitHub.
+Una nuova versione è disponibile su GitHub.
+
+> What's new:
+Novità:
+
+> Later
+Più tardi
+
+> Search Reddit
+Cerca su Reddit
+
+> Communities
+Community
+
+> Search for posts
+Cerca post
+
+> No posts found
+Nessun post trovato
+
+> Options
+Opzioni
+
+> Only in r/{0}
+Solo in r/{0}
+
+> Search for communities
+Cerca community
+
+> No communities found
+Nessuna community trovata
+
+> Subreddit name
+Nome del subreddit
+
+> username/feedname
+nomeutente/nomefeed
+
+> Search subs
+Cerca sub
+
+> Search communities
+Cerca nelle community
+
+> example.com
+example.com
+
+> Edit current
+Modifica ricerca
+
+> Change
+Cambia
+
+> No app can open {0}
+Nessuna app può aprire {0}
+
+> Show posts with this flair
+Mostra post con questo flair
+
+> Couldn't find a random community
+Impossibile trovare una community casuale
+
+> Finding a random community…
+Cerco una community casuale…
+
+> Next random
+Prossima casuale
+
+> Nothing here yet
+Ancora niente qui
+
+> You've reached the end
+Sei arrivato alla fine
+
+> Couldn't load this
+Impossibile caricare
+
+> Something went wrong
+Qualcosa è andato storto
+
+> Log in first
+Prima accedi
+
+> Vote failed: {0}
+Voto non riuscito: {0}
+
+> Save failed: {0}
+Salvataggio non riuscito: {0}
+
+> Post hidden
+Post nascosto
+
+> Hide failed: {0}
+Impossibile nascondere: {0}
+
+> Delete failed: {0}
+Eliminazione non riuscita: {0}
+
+> Exit Faden?
+Uscire da Faden?
+
+> Don't ask again
+Non chiedere più
+
+> Exit
+Esci
+
+>> {0} points
+{0} punto
+{0} punti
+
+>> {0} comments
+{0} commento
+{0} commenti
+
+>> {0} members
+{0} membro
+{0} membri
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+Post
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · Live
+
+> Search comments
+Cerca nei commenti
+
+> Sort comments
+Ordina commenti
+
+> Comment actions
+Azioni commenti
+
+> Previous comment
+Commento precedente
+
+> Next comment
+Commento successivo
+
+> Reply to post
+Rispondi al post
+
+> Viewing a single thread
+Stai vedendo un singolo thread
+
+> View all comments
+Vedi tutti i commenti
+
+> No comments yet
+Ancora nessun commento
+
+> Comments ({0})
+Commenti ({0})
+
+## Comment actions sheet
+
+> Collapse all
+Comprimi tutto
+
+> Recents
+Recenti
+
+> Sports mode
+Modalità sport
+
+> Read aloud
+Leggi ad alta voce
+
+> Other discussions
+Altre discussioni
+
+> View images
+Vedi immagini
+
+> Translate
+Traduci
+
+> Couldn't load r/{0}: {1}
+Impossibile caricare r/{0}: {1}
+
+## Post header
+
+> {0}% upvoted
+{0}% di upvote
+
+## Comments
+
+> [pinned]
+[fissato]
+
+> Pinned
+Fissato
+
+> Go to parent
+Vai al commento superiore
+
+> Comment options
+Opzioni commento
+
+> Continue this thread
+Continua questo thread
+
+> View more ({0})
+Vedi altri ({0})
+
+> Comment sort
+Ordinamento commenti
+
+> Copy
+Copia
+
+> Copy text
+Copia testo
+
+> Copy permalink
+Copia permalink
+
+> Copy username
+Copia nome utente
+
+> Select text
+Seleziona testo
+
+> Copy...
+Copia...
+
+> Report
+Segnala
+
+> Stop reading
+Interrompi lettura
+
+> Done
+Fatto
+
+> Delete comment?
+Eliminare il commento?
+
+> No matching comments
+Nessun commento corrispondente
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+Modalità sport · nuovi commenti ogni {0} s
+
+> Refresh now
+Aggiorna ora
+
+> Stop sports mode
+Esci dalla modalità sport
+
+> Reading {0} of {1}
+Lettura {0} di {1}
+
+> Previous
+Precedente
+
+> Next
+Successivo
+
+> Reader options
+Opzioni lettura
+
+> Read replies
+Leggi le risposte
+
+> Speed
+Velocità
+
+> No recently viewed posts
+Nessun post visto di recente
+
+> u/{0} · reply
+u/{0} · risposta
+
+> {0} replies.
+{0} risponde.
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+Impossibile caricare le risposte: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+Lo segui: riceverai una notifica quando arrivano nuovi commenti
+
+> Allow notifications to watch posts
+Consenti le notifiche per seguire i post
+
+> Include title
+Includi titolo
+
+> Post preview
+Anteprima post
+
+> Image file
+File immagine
+
+> Video file
+File video
+
+> Post comments
+Commenti del post
+
+> Copy title
+Copia titolo
+
+> Filter
+Filtra
+
+> Filter /r/{0}
+Filtra /r/{0}
+
+> Filtered r/{0}
+r/{0} filtrato
+
+> Filter /u/{0}
+Filtra /u/{0}
+
+> Filtered u/{0}
+u/{0} filtrato
+
+> Filter flair ({0})
+Filtra flair ({0})
+
+> Filtered flair {0}
+Flair {0} filtrato
+> Filter domain ({0})
+Filtra dominio ({0})
+
+> Filtered {0}
+{0} filtrato
+
+> Hide
+Nascondi
+
+> Mark as read
+Segna come letto
+
+> Share as…
+Condividi come…
+
+> Stopped watching
+Non lo segui più
+
+> Explore domain ({0})
+Esplora dominio ({0})
+
+> Filter...
+Filtra...
+
+> Add r/{0} to multi...
+Aggiungi r/{0} a multi...
+
+> Delete post?
+Eliminare il post?
+
+> This can't be undone.
+Questa azione non si può annullare.
+
+## Post layouts
+
+> Collapse
+Comprimi
+
+> Expand
+Espandi
+
+> [locked]
+[bloccato]
+
+> Locked
+Bloccato
+
+> [you]
+[tu]
+
+> * (last edited {0})
+* (ultima modifica {0})
+
+> Admin
+Admin
+
+> You
+Tu
+
+> Video
+Video
+
+> [spoiler]
+[spoiler]
+
+## Format: feed names and relative times
+
+> Frontpage
+Home
+
+> Popular
+Popolari
+
+> just now
+adesso
+
+> {0}m
+{0} min
+
+> {0}h
+{0} h
+
+> {0}d
+{0} g
+
+> {0}mo
+{0} mes.
+
+> {0}y
+{0} a
+
+## Reporting and user tags
+
+> Report reasons
+Motivi della segnalazione
+
+> Couldn't load r/{0}'s rules: {1}
+Impossibile caricare le regole di r/{0}: {1}
+
+> Other
+Altro
+
+> Report this comment?
+Segnalare questo commento?
+
+> Report this post?
+Segnalare questo post?
+
+> Reason
+Motivo
+
+> Tag u/{0}
+Etichetta u/{0}
+
+> Tag
+Etichetta
+
+> Tag name must not be empty.
+L'etichetta non può essere vuota.
+
+> Tag color {0}
+Colore etichetta {0}
+
+> Default tag color
+Colore etichetta predefinito
+
+> Tag added: {0}
+Etichetta aggiunta: {0}
+
+> Tag removed
+Etichetta rimossa
+
+> Remove tag
+Rimuovi etichetta
+
+## Crossposts
+
+> crossposted from r/{0}
+crosspost da r/{0}
+
+> Crossposted from r/{0}
+Crosspost da r/{0}
+
+> by u/{0} · see the original comments
+di u/{0} · vedi i commenti originali
+
+> Open the original post
+Apri il post originale
+
+## Polls
+
+> Poll
+Sondaggio
+
+> Voting closed
+Votazione chiusa
+
+> Voting ends in {0}
+La votazione termina tra {0}
+
+> Vote on reddit.com
+Vota su reddit.com
+
+> Your vote
+Il tuo voto
+
+## Reminders
+
+> Remind me
+Ricordamelo
+
+> Remind me...
+Ricordamelo...
+
+> Reminder
+Promemoria
+
+> Reminders
+Promemoria
+
+> Posts you asked to be reminded of
+Post di cui hai chiesto un promemoria
+
+> Cancel reminder
+Annulla promemoria
+
+> Reminder canceled
+Promemoria annullato
+
+> Reminder in {0}
+Promemoria tra {0}
+
+> Reminder set: {0}
+Promemoria impostato: {0}
+
+> In 1 hour
+Tra 1 ora
+
+> In 3 hours
+Tra 3 ore
+
+> Tomorrow
+Domani
+
+> In 3 days
+Tra 3 giorni
+
+> In a week
+Tra una settimana
+
+## Labels on saved posts and comments
+
+> Labels
+Etichette
+
+> Labels...
+Etichette...
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+Le etichette organizzano i post e commenti salvati, come cartelle. Restano su questo telefono.
+
+> New label
+Nuova etichetta
+
+> Add label
+Aggiungi etichetta
+
+> All labels
+Tutte le etichette
+
+> Nothing saved with this label
+Niente salvato con questa etichetta
+
+## Launcher shortcuts
+
+> New post
+Nuovo post
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+Modera...
+
+> Moderate r/{0}
+Modera r/{0}
+
+> Remove as spam
+Rimuovi come spam
+
+> Lock
+Blocca
+
+> Unlock
+Sblocca
+
+> Sticky
+Fissa in alto
+
+> Unsticky
+Togli dall'alto
+
+> Sticky (slot 1)
+Fissa in alto (posto 1)
+
+> Sticky (slot 2)
+Fissa in alto (posto 2)
+
+> Distinguish as mod
+Contrassegna come mod
+
+> Undistinguish
+Togli contrassegno mod
+
+> Mark NSFW
+Segna come NSFW
+
+> Unmark NSFW
+Togli NSFW
+
+> Mark as spoiler
+Segna come spoiler
+
+> Unmark spoiler
+Togli spoiler
+
+> Ignore reports
+Ignora segnalazioni
+
+> Unignore reports
+Non ignorare più le segnalazioni
+
+> Ban u/{0}...
+Banna u/{0}...
+
+> Mute u/{0}
+Silenzia u/{0}
+
+> Mute u/{0}?
+Silenziare u/{0}?
+
+> They won't be able to message r/{0}'s moderators for a while.
+Per un po' non potrà scrivere ai moderatori di r/{0}.
+
+> Ban u/{0} from r/{1}
+Banna u/{0} da r/{1}
+
+> Length
+Durata
+
+> Permanent
+Permanente
+
+> 1 day
+1 giorno
+
+> {0} days
+{0} giorni
+
+> Reason (seen by mods)
+Motivo (visibile ai mod)
+
+> Message to u/{0} (optional)
+Messaggio a u/{0} (facoltativo)
+
+> Ban
+Banna
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+Approvato
+
+> Removed
+Rimosso
+
+> Removed as spam
+Rimosso come spam
+
+> Unlocked
+Sbloccato
+
+> Marked NSFW
+Segnato come NSFW
+
+> Unmarked NSFW
+NSFW rimosso
+
+> Marked as spoiler
+Segnato come spoiler
+
+> Unmarked spoiler
+Spoiler rimosso
+
+> Ignoring reports
+Segnalazioni ignorate
+
+> Reports back on
+Segnalazioni riattivate
+
+> Stickied
+Fissato in alto
+
+> Unstickied
+Tolto dall'alto
+
+> Distinguished
+Contrassegnato come mod
+
+> Undistinguished
+Contrassegno mod rimosso
+
+> Moderation failed: {0}
+Moderazione non riuscita: {0}
+
+> Banned u/{0}
+u/{0} bannato
+
+> Couldn't ban: {0}
+Impossibile bannare: {0}
+
+> Muted u/{0}
+u/{0} silenziato
+
+> Couldn't mute: {0}
+Impossibile silenziare: {0}
+
+>> {0} votes
+{0} voto
+{0} voti
+
+> Language
+Lingua
+
+> System default
+Predefinita di sistema
+
+> AI-translated
+Tradotto con IA
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+Questa traduzione è stata fatta da un'IA e non è stata controllata da una persona, quindi alcune parti potrebbero essere sbagliate o suonare strane.
+
+## Settings screen and search
+
+> Search settings
+Cerca nelle impostazioni
+
+> Recent searches
+Ricerche recenti
+
+> No settings match "{0}"
+Nessuna impostazione corrisponde a "{0}"
+
+> Navigation
+Navigazione
+
+> Drawer navigation
+Navigazione con menu laterale
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+Un menu laterale, aperto dal tuo avatar, sostituisce la barra in basso
+
+> Confirm exit
+Conferma uscita
+
+> Ask before back closes the app
+Chiedi prima che Indietro chiuda l'app
+
+> Gestures
+Gesti
+
+> Slide to go back
+Scorri per tornare indietro
+
+> Drag a page to the right to close it
+Trascina una pagina verso destra per chiuderla
+
+> Fonts
+Caratteri
+
+> Default search scope
+Ambito di ricerca predefinito
+
+> All of Reddit
+Tutto Reddit
+
+> Current community
+Community attuale
+
+> Typeface
+Carattere
+
+> Base font size
+Dimensione testo di base
+
+> Tablet mode
+Modalità tablet
+
+> On wide screens, a navigation rail replaces the bottom bar
+Sugli schermi larghi, una barra laterale sostituisce la barra in basso
+
+> Navigation on the right
+Navigazione a destra
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+Sugli schermi larghi, come quello interno di un pieghevole, sposta la barra in basso sul bordo destro per l'uso con una mano
+
+> Dual pane (landscape)
+Doppio riquadro (orizzontale)
+
+> Show comments next to posts in landscape
+Mostra i commenti accanto ai post in orizzontale
+
+> Dual pane (portrait)
+Doppio riquadro (verticale)
+
+> The same in portrait, on wide screens
+Lo stesso in verticale, sugli schermi larghi
+
+> Tabbed comments
+Commenti in schede
+
+> Show a post and its comments as tabs
+Mostra un post e i suoi commenti come schede
+
+> Material You colors
+Colori Material You
+
+> Use your wallpaper's colors
+Usa i colori del tuo sfondo
+
+> Theme color
+Colore del tema
+
+> Extra colorful
+Extra colorato
+
+> Tint backgrounds and cards with the accent too
+Colora anche sfondi e card con il colore d'accento
+
+> Saved themes
+Temi salvati
+
+> Preview, save, share and load themes
+Visualizza, salva, condividi e carica temi
+
+> Theme
+Tema
+
+> Default post layout
+Layout post predefinito
+
+> All layouts
+Tutti i layout
+
+> Post media preview size
+Dimensione anteprima media nel post
+
+> Show user flair
+Mostra flair utente
+
+> Show profile pictures
+Mostra immagini profilo
+
+> Authors' avatars in comment headers
+Avatar degli autori nelle intestazioni dei commenti
+
+> Mark new comments
+Evidenzia nuovi commenti
+
+> Label comments posted since you last opened the thread
+Segna i commenti pubblicati dall'ultima volta che hai aperto il thread
+
+> Hide AutoMod comments
+Nascondi commenti di AutoMod
+
+> And the replies to them
+E le risposte a essi
+
+> Live comments refresh rate
+Frequenza aggiornamento commenti live
+
+> NSFW posts
+Post NSFW
+
+> Blur NSFW only on Frontpage, Popular & All
+Sfoca NSFW solo in Home, Popolari e Tutti
+
+> Double tap to open NSFW posts
+Doppio tocco per aprire i post NSFW
+
+> On Frontpage, Popular & All
+In Home, Popolari e Tutti
+
+> Double tap to open NSFW posts is on: tap twice quickly
+Doppio tocco per i post NSFW attivo: tocca due volte rapidamente
+
+> Show NSFW previews unblurred everywhere else
+Mostra anteprime NSFW senza sfocatura in tutto il resto dell'app
+
+> Blur spoiler previews
+Sfoca anteprime spoiler
+
+> Show post flair
+Mostra flair dei post
+
+> Flair chips on posts in feeds
+Chip flair sui post nei feed
+
+> Show post author
+Mostra autore del post
+
+> In feeds
+Nei feed
+
+> Display short scores
+Punteggi abbreviati
+
+> 10.6k instead of 10,600
+10,6k invece di 10.600
+
+> Ask to keep a new sort
+Chiedi se mantenere un nuovo ordinamento
+
+> When you change a feed's sort, ask whether to always open it that way
+Quando cambi l'ordinamento di un feed, chiedi se aprirlo sempre così
+
+> Swipe actions
+Azioni di swipe
+
+> Swipe posts
+Swipe sui post
+
+> Drag a post left; drag further for the next action
+Trascina un post a sinistra; trascina di più per l'azione successiva
+
+> Default comment sort
+Ordinamento commenti predefinito
+
+> Collapse all threads by default
+Comprimi tutti i thread per impostazione predefinita
+
+> The first time you open a post
+La prima volta che apri un post
+
+> Initial comment count
+Numero iniziale di commenti
+
+> Tap to collapse
+Tocca per comprimere
+
+> Tap a comment to collapse it; hold it for options
+Tocca un commento per comprimerlo; tienilo premuto per le opzioni
+
+> Hold a comment to collapse it; tap it for options
+Tieni premuto un commento per comprimerlo; toccalo per le opzioni
+
+> Comment navigation buttons
+Pulsanti di navigazione commenti
+
+> Jump between top-level comments
+Salta tra i commenti principali
+
+> Volume key navigation
+Navigazione con tasti volume
+
+> Volume buttons jump between top-level comments
+I tasti del volume saltano tra i commenti principali
+
+> Remember comment position
+Ricorda posizione nei commenti
+
+> Reopen posts where you left off, threads folded as you left them
+Riapri i post dove eri rimasto, con i thread compressi come li hai lasciati
+
+> Swipe comments
+Swipe sui commenti
+
+> Drag a comment left; drag further for the next action
+Trascina un commento a sinistra; trascina di più per l'azione successiva
+
+> Close images by
+Chiudi le immagini con
+
+> Single tap
+Tocco singolo
+
+> Single tap, hold for the bar
+Tocco singolo, tieni premuto per la barra
+
+> Swiping up or down
+Swipe in alto o in basso
+
+> Swipe to close
+Swipe per chiudere
+
+> Always show download button
+Mostra sempre il pulsante download
+
+> Keep a download button on screen while viewing an image
+Mantieni un pulsante download sullo schermo mentre guardi un'immagine
+
+> View in feed
+Vedi nel feed
+
+> Back to settings
+Torna alle impostazioni
+
+> Fling videos up or down, and images down, to close them
+Lancia i video in alto o in basso, e le immagini in basso, per chiuderli
+
+> Fling videos up or down to close them
+Lancia i video in alto o in basso per chiuderli
+
+> Fling images and videos up or down to close them
+Lancia immagini e video in alto o in basso per chiuderli
+
+> Close videos by
+Chiudi i video con
+
+> Swiping up or down, or a single tap
+Swipe in alto o in basso, o tocco singolo
+
+> Hold to preview
+Tieni premuto per l'anteprima
+
+> Hold a picture in a feed to see it full screen until you let go
+Tieni premuta un'immagine nel feed per vederla a schermo intero finché non la rilasci
+
+> Unblur NSFW previews
+Togli sfocatura anteprime NSFW
+
+> Holding a blurred NSFW picture shows it unblurred
+Tenere premuta un'immagine NSFW sfocata la mostra senza sfocatura
+
+> Start videos muted
+Avvia i video senza audio
+
+> Display seek bar
+Mostra barra di avanzamento
+
+> Display speed controls
+Mostra controlli velocità
+
+> Open links in the app
+Apri i link nell'app
+
+> Custom Tabs instead of your browser app
+Custom Tabs invece della tua app browser
+
+> Link cards
+Card dei link
+
+> Number links and list them under posts and comments
+Numera i link ed elencali sotto post e commenti
+
+> Pictures in comments
+Immagini nei commenti
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+Mostra GIF e immagini sotto i commenti che le pubblicano o le linkano, invece dei link
+
+> Open Reddit links in Faden
+Apri i link di Reddit in Faden
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+In "Apri per impostazione predefinita", aggiungi reddit.com e redd.it, così i link da altre app si aprono qui
+
+> Couldn't open the app's link settings
+Impossibile aprire le impostazioni dei link dell'app
+
+> Mark posts as read on scroll
+Segna i post come letti scorrendo
+
+> Posts you scroll past in a feed count as read
+I post che superi scorrendo un feed contano come letti
+
+> Hide read posts
+Nascondi post letti
+
+> Leave out posts you have already opened when a feed loads
+Escludi i post già aperti quando si carica un feed
+
+> Data saving mode
+Modalità risparmio dati
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+Il risparmio dati non carica miniature e anteprime nel feed e apre i video di Reddit in SD
+
+> HD Reddit video quality
+Qualità HD per i video di Reddit
+
+> Autoplay
+Riproduzione automatica
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+Video e GIF partono senza audio in Card, Slide e Modalità swipe, uno alla volta, a meno che il risparmio dati sia attivo. Personalizza vista può cambiarlo per ogni vista
+
+> As in Data options
+Come nelle opzioni dati
+
+> Per view: Cards, Slides and Swipe mode
+Per vista: Card, Slide e Modalità swipe
+
+> Client ID, redirect URI, user agent
+Client ID, redirect URI, user agent
+
+> Version
+Versione
+
+> What's new
+Novità
+
+> What changed in each version
+Cosa è cambiato in ogni versione
+
+> Check for updates
+Controlla aggiornamenti
+
+> Say when a new version is out on GitHub
+Avvisa quando esce una nuova versione su GitHub
+
+> Support Faden
+Sostieni Faden
+
+> Donate on Ko-fi. Faden stays free either way
+Dona su Ko-fi. Faden resta comunque gratuito
+
+> Submit feedback
+Invia feedback
+
+> Report a bug or suggest an idea on GitHub
+Segnala un bug o proponi un'idea su GitHub
+
+> Enjoying Faden?
+Ti piace Faden?
+
+> Don't show this again
+Non mostrare più
+
+> Donate
+Dona
+
+> Not now
+Non ora
+
+> Allow notifications to hear about new messages
+Consenti le notifiche per sapere dei nuovi messaggi
+
+> Periodically check for new messages
+Controlla periodicamente nuovi messaggi
+
+> Check now
+Controlla ora
+
+> Look for new messages without waiting for the next check
+Cerca nuovi messaggi senza aspettare il prossimo controllo
+
+> None yet
+Ancora nessuno
+
+> Tap Watch on a community to get a notification for each new post
+Tocca Segui in una community per ricevere una notifica per ogni nuovo post
+
+> Look for new posts and comments without waiting for the hourly check
+Cerca nuovi post e commenti senza aspettare il controllo orario
+
+> Checked every hour
+Controllato ogni ora
+
+> Stop watching r/{0}
+Smetti di seguire r/{0}
+
+> r/{0} · new comments are checked every hour
+r/{0} · i nuovi commenti vengono controllati ogni ora
+
+> First swipe action
+Prima azione di swipe
+
+> Second swipe action
+Seconda azione di swipe
+
+> Third swipe action
+Terza azione di swipe
+
+## Settings categories
+
+> Appearance
+Aspetto
+
+> General
+Generale
+
+> Navigation, gestures, fonts & quick actions
+Navigazione, gesti, caratteri e azioni rapide
+
+> Tablet
+Tablet
+> Theme management
+Gestione temi
+
+> Colors, saved themes & sharing
+Colori, temi salvati e condivisione
+
+> Light, dark or auto, and the dark overlay
+Chiaro, scuro o automatico, e il velo scuro
+
+> View type
+Tipo di vista
+
+> Customize how posts look
+Personalizza l'aspetto dei post
+
+> Customize how comments look
+Personalizza l'aspetto dei commenti
+
+> Content
+Contenuti
+
+> NSFW, flair, scores, swipe actions & more
+NSFW, flair, punteggi, azioni di swipe e altro
+
+> Sorting, navigation, swipe actions & more
+Ordinamento, navigazione, azioni di swipe e altro
+
+> Messaging
+Messaggi
+
+> Message checks, watched communities & posts
+Controllo messaggi, community e post seguiti
+
+> Media
+Media
+
+> Closing the viewer & video playback
+Chiusura del visualizzatore e riproduzione video
+
+> Link handling
+Gestione link
+
+> In-app browser & link cards
+Browser in-app e card dei link
+
+> History
+Cronologia
+
+> Marking as read & hiding read posts
+Segnare come letti e nascondere i post letti
+
+> Data options
+Opzioni dati
+
+> Data saving & video quality
+Risparmio dati e qualità video
+
+> Post filters
+Filtri dei post
+
+> Backup
+Backup
+
+> Backup & restore
+Backup e ripristino
+
+> Everything else
+Tutto il resto
+
+> Reddit API setup & app info
+Configurazione API di Reddit e info sull'app
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+Sposta la barra in basso sul bordo destro, per l'uso con una mano
+
+> With Tablet mode on: comments next to posts in landscape
+Con la modalità tablet: commenti accanto ai post in orizzontale
+
+> With Tablet mode on: the same in portrait, on wide screens
+Con la modalità tablet: lo stesso in verticale, sugli schermi larghi
+
+> With Tablet mode on: a post and its comments as tabs
+Con la modalità tablet: un post e i suoi commenti come schede
+
+> Light, dark, black or follow the system
+Chiaro, scuro, nero o come il sistema
+
+> With Dark overlay on
+Con il velo scuro attivo
+
+> With NSFW posts set to blur
+Con i post NSFW sfocati
+
+> Post swipe actions
+Azioni di swipe sui post
+
+> First, second and third swipe action
+Prima, seconda e terza azione di swipe
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+Tocca un commento per comprimerlo e tienilo premuto per le opzioni, invece del contrario
+
+> Comment swipe actions
+Azioni di swipe sui commenti
+
+> Look for new messages, posts and comments now
+Cerca ora nuovi messaggi, post e commenti
+
+> A notification for each new post
+Una notifica per ogni nuovo post
+
+> New comments are checked every hour
+I nuovi commenti vengono controllati ogni ora
+
+> Single tap, with or without holding for the bar, or swiping up or down
+Tocco singolo, con o senza tenere premuto per la barra, o swipe in alto o in basso
+
+> Fling videos and images to close them
+Lancia video e immagini per chiuderli
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+Con "Tieni premuto per l'anteprima" attivo: tenere premuta un'immagine NSFW sfocata la mostra senza sfocatura
+
+> Links to reddit.com and redd.it from other apps open here
+I link a reddit.com e redd.it da altre app si aprono qui
+
+## Customize view
+
+> Columns on main screen
+Colonne sullo schermo principale
+
+> Columns on cover screen
+Colonne sullo schermo esterno
+
+> Reset {0} to defaults
+Ripristina {0} ai valori predefiniti
+
+> {0} (this screen)
+{0} (questo schermo)
+
+> Preview options
+Opzioni anteprima
+
+> Image options
+Opzioni immagine
+
+> Fonts and sizing
+Caratteri e dimensioni
+
+> Buttons
+Pulsanti
+
+> Experimental options
+Opzioni sperimentali
+
+> Selftext options
+Opzioni testo
+
+> Card options
+Opzioni card
+
+> Example post
+Post di esempio
+
+> Example
+Esempio
+
+> Example text post
+Post di testo di esempio
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+Ecco come appare l'anteprima di un post di testo in questa vista.\n\nIl resto del post rimane nel thread.
+
+> Show image previews
+Mostra anteprime immagini
+
+> Show selftext previews
+Mostra anteprime testo
+
+> Show subreddit icons
+Mostra icone dei subreddit
+
+> Shown on Frontpage, All, search etc
+Mostrate in Home, Tutti, ricerca ecc.
+
+> Show a border around selftext
+Mostra un bordo attorno al testo
+
+> Image above title
+Immagine sopra il titolo
+
+> Align thumbnail left
+Miniatura a sinistra
+
+> Thumbnails
+Miniature
+
+> Type indicators
+Indicatori di tipo
+
+> Limit title to a single line
+Titolo su una sola riga
+
+> Align thumbnail right
+Miniatura a destra
+
+> Preview full height
+Anteprima ad altezza piena
+
+> Preview full width
+Anteprima a larghezza piena
+
+> Preview before title
+Anteprima prima del titolo
+
+> Full width cards
+Card a larghezza piena
+
+> Single column only
+Solo con una colonna
+
+> Full height
+Altezza piena
+
+> This is only shown for subs you moderate
+Visibile solo nei sub che moderi
+
+> Right aligned voting
+Voti allineati a destra
+
+> Hide all buttons
+Nascondi tutti i pulsanti
+
+> Title font size
+Dimensione testo titolo
+
+> Description font size
+Dimensione testo descrizione
+
+> Selftext font size
+Dimensione testo del post
+
+> Show a thick divider between posts
+Mostra un divisore spesso tra i post
+
+> Recommended as this improves post viewability
+Consigliato, rende i post più leggibili
+
+## Theme management
+
+> Light
+Chiaro
+
+> Black
+Nero
+
+> Dark
+Scuro
+
+> Automatic
+Automatico
+
+> Manual selection
+Selezione manuale
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+Segue i colori del tuo sfondo (Material You). Scegli un colore qui sotto per usarlo al suo posto.
+
+> Using the color you picked below.
+Usa il colore che hai scelto qui sotto.
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Usa la palette predefinita di Faden. Automatico segue invece i colori del tuo sfondo.
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Usa la palette predefinita di Faden: questa versione di Android non ha i colori dello sfondo.
+
+> Mode
+Modalità
+
+> Theme color {0}
+Colore del tema {0}
+
+> Default theme color
+Colore del tema predefinito
+
+> Classic
+Classico
+
+> Using the Classic palette, Sync's own colors.
+Usa la palette Classica, i colori originali di Sync.
+
+> Color intensity
+Intensità del colore
+
+> Dark tweaks
+Ritocchi tema scuro
+
+> Pure black (AMOLED)
+Nero puro (AMOLED)
+
+> Black backgrounds whenever the app is dark
+Sfondi neri ogni volta che l'app è scura
+
+> Dim the whole app, for reading at night
+Scurisci tutta l'app, per leggere di notte
+
+> Overlay darkness
+Intensità del velo
+
+> Save the theme you're using to switch back to it later
+Salva il tema in uso per tornarci più tardi
+
+> {0} · In use
+{0} · In uso
+
+> Share {0}
+Condividi {0}
+
+> Delete {0}
+Elimina {0}
+
+> Save current theme
+Salva tema attuale
+
+> Extra
+Extra
+
+> View palette
+Vedi palette
+
+> The colors the theme in use is built from
+I colori su cui si basa il tema in uso
+
+> Share theme
+Condividi tema
+
+> Send the theme you're using as a code to paste
+Invia il tema in uso come codice da incollare
+
+> Faden theme
+Tema Faden
+
+> Load theme
+Carica tema
+
+> Paste a shared theme code
+Incolla un codice tema condiviso
+
+> Theme {0}
+Tema {0}
+
+> Save theme
+Salva tema
+
+> Replaces the saved theme with this name
+Sostituisce il tema salvato con questo nome
+
+> Theme code
+Codice tema
+
+> That isn't a theme code
+Questo non è un codice tema
+
+> Unnamed theme
+Tema senza nome
+
+> Loaded theme
+Tema caricato
+
+> Apply and save
+Applica e salva
+
+> The theme you're using stays as it is.
+Il tema in uso resta com'è.
+
+> Palette
+Palette
+
+> Primary
+Primario
+
+> On primary
+Su primario
+
+> Primary container
+Contenitore primario
+
+> On primary container
+Su contenitore primario
+
+> Secondary
+Secondario
+
+> Secondary container
+Contenitore secondario
+
+> Tertiary
+Terziario
+
+> Tertiary container
+Contenitore terziario
+
+> Background
+Sfondo
+
+> Surface
+Superficie
+
+> Surface container low
+Contenitore superficie basso
+
+> Surface container
+Contenitore superficie
+
+> Surface container high
+Contenitore superficie alto
+
+> Surface container highest
+Contenitore superficie massimo
+
+> Surface variant
+Variante superficie
+
+> On surface
+Su superficie
+
+> On surface variant
+Su variante superficie
+
+> Outline
+Contorno
+
+> Outline variant
+Variante contorno
+
+> Default color
+Colore predefinito
+
+## Backup
+
+> the saved file doesn't match
+il file salvato non corrisponde
+
+> Backup saved
+Backup salvato
+
+> Couldn't save the backup: {0}
+Impossibile salvare il backup: {0}
+
+> Couldn't read the backup: {0}
+Impossibile leggere il backup: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+I backup contengono impostazioni, filtri, etichette, preferiti, elementi seguiti, bozze e configurazione API di Reddit di questo dispositivo. Puoi includere anche gli account connessi, protetti da una password.
+
+> Backup now
+Esegui backup ora
+
+> Clear offline cache
+Svuota cache offline
+
+> Feeds and threads you've opened, kept so they load offline
+Feed e thread che hai aperto, conservati per caricarli offline
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+Feed e thread che hai aperto, conservati per caricarli offline · {0}
+
+> Save a backup file wherever you choose
+Salva un file di backup dove preferisci
+
+> Restore from backup
+Ripristina da backup
+
+> Replace this device's data with a backup file
+Sostituisci i dati di questo dispositivo con un file di backup
+
+> Undo last restore
+Annulla ultimo ripristino
+
+> Put back everything as it was before restoring on {0}
+Riporta tutto com'era prima del ripristino del {0}
+
+> Put back everything as it was before restoring
+Riporta tutto com'era prima del ripristino
+
+> Wrong password
+Password errata
+
+> Couldn't restore: {0}
+Impossibile ripristinare: {0}
+
+> Undo last restore?
+Annullare l'ultimo ripristino?
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+Tutto, account compresi, torna com'era subito prima dell'ultimo ripristino. Poi Faden si riavvia.
+
+> Couldn't undo: {0}
+Impossibile annullare: {0}
+
+> Undo
+Annulla
+
+> Your data is back as it was before the restore.
+I tuoi dati sono tornati com'erano prima del ripristino.
+
+> The backup was restored.
+Il backup è stato ripristinato.
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+La configurazione API ripristinata usa un client ID diverso, quindi gli account presenti sono stati disconnessi.
+
+> You can undo this from Settings › Backup.
+Puoi annullare da Impostazioni › Backup.
+
+> Restore undone
+Ripristino annullato
+
+> Backup restored
+Backup ripristinato
+
+> {0} Faden restarts to load it.
+{0} Faden si riavvia per caricarlo.
+
+> At least {0} characters
+Almeno {0} caratteri
+
+> The passwords don't match
+Le password non corrispondono
+
+> Include signed-in accounts
+Includi gli account connessi
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+Con il ripristino rientri subito negli account. Gli accessi sono cifrati con una password che ti servirà per ripristinarli; se la dimentichi non si può recuperare.
+
+> Password
+Password
+
+> Confirm password
+Conferma password
+
+> Choose location
+Scegli posizione
+
+> Restore from backup?
+Ripristinare da backup?
+
+> Backup from {0}
+Backup del {0}
+
+> Replace on this device:
+Sostituisci su questo dispositivo:
+
+> Reddit API setup
+Configurazione API di Reddit
+
+> Needed for the backed-up accounts' sign-ins
+Necessaria per gli accessi degli account nel backup
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+Client ID, redirect URI e user agent. Un client ID diverso disconnette gli account su questo dispositivo.
+
+> Signed-in accounts
+Account connessi
+
+> Signs in as {0}
+Accede come {0}
+
+> Signs in to the backed-up accounts
+Accede agli account nel backup
+
+> Backup password
+Password del backup
+
+> Accounts on this device stay signed in.
+Gli account su questo dispositivo restano connessi.
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+Quello che c'è ora viene salvato prima, così puoi annullare il ripristino. Faden si riavvia per caricare il backup.
+
+> Restore
+Ripristina
+
+> Wrong password, or the backup is damaged
+Password errata, o il backup è danneggiato
+
+> That file isn't a Faden backup
+Questo file non è un backup di Faden
+
+> That backup has no version
+Questo backup non ha una versione
+
+> That backup's version ({0}) isn't valid
+La versione di questo backup ({0}) non è valida
+
+> That backup is from a newer Faden; update the app to restore it
+Questo backup viene da una versione più recente di Faden; aggiorna l'app per ripristinarlo
+
+> That backup has no data
+Questo backup non contiene dati
+
+> couldn't write the restored data
+impossibile scrivere i dati ripristinati
+
+> The saved copy is damaged
+La copia salvata è danneggiata
+
+> couldn't write the saved copy
+impossibile scrivere la copia salvata
+
+> Favorites, defaults and recently visited
+Preferiti, predefiniti e visitati di recente
+
+> User tags
+Etichette utente
+
+> Labels on saved posts
+Etichette sui post salvati
+
+> Watched communities and posts
+Community e post seguiti
+
+> Read posts
+Post letti
+
+> Comment positions
+Posizioni nei commenti
+
+> Recently viewed posts
+Post visti di recente
+
+> Messages already notified about
+Messaggi già notificati
+
+## Filters
+
+> Remove all
+Rimuovi tutto
+
+> Stop filtering {0}
+Non filtrare più {0}
+
+> Remove all?
+Rimuovere tutto?
+
+> Every entry in {0} will be removed.
+Tutte le voci in {0} verranno rimosse.
+
+> Keyword filters
+Filtri per parole chiave
+
+> Hide posts by title keywords
+Nascondi post in base a parole nel titolo
+
+> Word or phrase in the title
+Parola o frase nel titolo
+
+> No keyword filters
+Nessun filtro per parole chiave
+
+> Domain filters
+Filtri per dominio
+
+> Hide posts by domain
+Nascondi post in base al dominio
+
+> Domain, like example.com
+Dominio, es. example.com
+
+> No domain filters
+Nessun filtro per dominio
+
+> Subreddit filters
+Filtri per subreddit
+
+> Hide posts by subreddit
+Nascondi post in base al subreddit
+
+> Community name
+Nome della community
+
+> No subreddit filters
+Nessun filtro per subreddit
+
+> User filters
+Filtri per utente
+
+> Hide posts by users
+Nascondi post in base all'utente
+
+> No user filters
+Nessun filtro per utente
+
+> Flair filters
+Filtri per flair
+
+> Hide posts by flair (user and link)
+Nascondi post in base al flair (utente e post)
+
+> Flair text, exactly
+Testo del flair, esatto
+
+> No flair filters
+Nessun filtro per flair
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+Come il sistema
+
+> Black (AMOLED)
+Nero (AMOLED)
+
+> Compact
+Compatta
+
+> Smaller cards
+Card più piccole
+
+> Small cards
+Card piccole
+
+> Cards
+Card
+
+> Slides
+Slide
+
+> Smallest
+Minima
+
+> Smaller
+Più piccola
+
+> Normal
+Normale
+
+> Larger
+Più grande
+
+> Largest
+Massima
+
+> Sans serif (system)
+Sans serif (sistema)
+
+> Serif
+Serif
+
+> Auto
+Auto
+
+> Small
+Piccola
+
+> Large
+Grande
+
+> Hide NSFW posts
+Nascondi post NSFW
+
+> Blur previews
+Sfoca anteprime
+
+> Show
+Mostra
+
+> Off
+Disattivato
+
+> Every 15 minutes
+Ogni 15 minuti
+
+> Every 30 minutes
+Ogni 30 minuti
+
+> Every 60 minutes
+Ogni 60 minuti
+
+> Every 3 hours
+Ogni 3 ore
+
+> Every 6 hours
+Ogni 6 ore
+
+> Every 12 hours
+Ogni 12 ore
+
+> Every 24 hours
+Ogni 24 ore
+
+> On launch
+All'avvio
+
+> WiFi only
+Solo Wi-Fi
+
+> Never
+Mai
+
+> On mobile data
+Con dati mobili
+
+> All (up to 500)
+Tutti (fino a 500)
+
+> Every 2 seconds
+Ogni 2 secondi
+
+> Every 5 seconds
+Ogni 5 secondi
+
+> Every 10 seconds
+Ogni 10 secondi
+
+> Every 15 seconds
+Ogni 15 secondi
+
+> Every 20 seconds
+Ogni 20 secondi
+
+> Every 25 seconds
+Ogni 25 secondi
+
+> Every 30 seconds
+Ogni 30 secondi
+
+> Every 45 seconds
+Ogni 45 secondi
+
+> Every 60 seconds
+Ogni 60 secondi
+
+> Cropped height
+Altezza ritagliata
+
+>> Backup saved, with {0} accounts
+Backup salvato, con {0} account
+Backup salvato, con {0} account
+
+>> Signed in to {0} accounts from the backup.
+Accesso effettuato a {0} account dal backup.
+Accesso effettuato a {0} account dal backup.
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden è gratuito, senza pubblicità né tracciamento, e resterà così. Se ti è utile, una mancia su Ko-fi aiuta a mandarlo avanti.

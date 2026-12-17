@@ -63,7 +63,7 @@ object SettingsIndex {
         get() =
             // The categories themselves, so "theme" or "backup" finds the page too.
             SettingsCategory.entries.map { category -> SettingsEntry(category.title, category.summary, t("Settings"), { layout -> category.route(layout) }, category.keywords) } + listOf(
-                row(SettingsCategory.GENERAL, t("Language"), keywords = "language deutsch german english sprache locale translation übersetzung"),
+                row(SettingsCategory.GENERAL, t("Language"), keywords = "language deutsch german english sprache locale translation übersetzung español français italiano português nederlands polski svenska türkçe русский 日本語 idioma langue lingua taal język språk dil язык 言語"),
                 row(SettingsCategory.GENERAL, t("Drawer navigation"), t("A side drawer, opened from your avatar, replaces the bottom bar"), "menu sidebar menü seitenleiste hamburger bottom bar navigation leiste unten"),
                 row(SettingsCategory.GENERAL, t("Confirm exit"), t("Ask before back closes the app"), "quit close beenden schließen exit leave verlassen bestätigen nachfragen"),
                 row(SettingsCategory.GENERAL, t("Slide to go back"), t("Drag a page to the right to close it"), "gesture swipe back geste wischen fingerfegen zurück back zurückwischen"),

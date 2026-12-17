@@ -1,0 +1,3413 @@
+> Drag handle
+ドラッグハンドル
+
+> Seek bar
+シークバー
+
+## Composer
+
+> Couldn't send
+送信できませんでした
+
+> Reply to "{0}"
+「{0}」への返信
+
+> Reply
+返信
+
+> Edit in "{0}"
+「{0}」で編集
+
+> Edit
+編集
+
+> Message
+メッセージ
+
+> Message to {0}
+{0} へのメッセージ
+
+> Message to u/{0}
+u/{0} へのメッセージ
+
+> Discard
+破棄
+
+> New message
+新規メッセージ
+
+> Send
+送信
+
+> To
+宛先
+
+> Subject
+件名
+
+> Write something (markdown)
+何か書いてください（Markdown）
+
+## Markdown toolbar
+
+> text
+テキスト
+
+> image
+画像
+
+> Couldn't read that image
+画像を読み込めませんでした
+
+> Couldn't upload the image: {0}
+画像をアップロードできませんでした: {0}
+
+> unknown error
+不明なエラー
+
+> Preview
+プレビュー
+
+> Drafts
+下書き
+
+> Image
+画像
+
+> Link
+リンク
+
+> Quote
+引用
+
+> Code
+コード
+
+> Spoiler
+ネタバレ
+
+> List
+リスト
+
+> Sup
+上付き
+
+> Block
+ブロック
+
+> Rule
+罫線
+
+> Info
+情報
+
+> bold
+太字
+
+> italic
+斜体
+
+> strikethrough
+取り消し線
+
+> spoiler
+ネタバレ
+
+> superscript
+上付き文字
+
+> inline code
+インラインコード
+
+> link
+リンク
+
+> quote
+引用
+
+> bulleted list
+箇条書き
+
+> numbered list
+番号付きリスト
+
+> heading
+見出し
+
+> code block (4 spaces)
+コードブロック（スペース4つ）
+
+> horizontal rule
+水平線
+
+> community and user links
+コミュニティとユーザーへのリンク
+
+> table
+表
+
+> two spaces at line end
+行末にスペース2つ
+
+> line break; a blank line starts a paragraph
+改行。空行で新しい段落になります
+
+> Formatting help
+書式のヘルプ
+
+> Close
+閉じる
+
+> Nothing to preview
+プレビューする内容がありません
+
+> No saved drafts
+保存された下書きはありません
+
+> Draft
+下書き
+
+> Delete draft
+下書きを削除
+
+## Submit
+
+> Log in to post
+投稿するにはログインしてください
+
+> Couldn't post
+投稿できませんでした
+
+> Posted. Reddit is still processing the photo; check your profile
+投稿しました。Reddit が写真を処理中です。プロフィールで確認してください
+
+> Create post
+投稿を作成
+
+> Community
+コミュニティ
+
+> Flair: {0}
+フレアー: {0}
+
+> Add flair
+フレアーを追加
+
+> Community rules
+コミュニティのルール
+
+> Text
+テキスト
+
+> Photo
+写真
+
+> Title
+タイトル
+
+> Choose photos
+写真を選択
+
+> Add more photos ({0}/{1})
+写真を追加（{0}/{1}）
+
+> Picture {0}
+画像 {0}
+
+> Remove picture {0}
+画像 {0} を削除
+
+> {0} pictures make a gallery post
+{0} 枚の画像でギャラリー投稿になります
+
+> Choose a video
+動画を選択
+
+> Choose another video
+別の動画を選択
+
+> Remove video
+動画を削除
+
+> Up to 15 minutes and 1 GB
+最大15分・1 GB まで
+
+> Couldn't read that video
+動画を読み込めませんでした
+
+> Videos can be at most 15 minutes long
+動画は最大15分までです
+
+> Videos can be at most 1 GB
+動画は最大1 GB までです
+
+> That doesn't look like a playable video
+再生可能な動画ではないようです
+
+> Uploading video… {0}%
+動画をアップロード中… {0}%
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+投稿しました。Reddit が動画を処理中です。完了するとあなたの投稿に表示されます
+
+> Body (optional, markdown)
+本文（任意、Markdown）
+
+> NSFW
+NSFW
+
+> Post
+投稿
+
+> Send replies to my inbox
+返信を受信箱に送る
+
+> Flair
+フレアー
+
+> r/{0} has no flairs you can pick
+r/{0} には選択できるフレアーがありません
+
+> No flair
+フレアーなし
+
+> Couldn't load flairs: {0}
+フレアーを読み込めませんでした: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+すべて既読にできませんでした: {0}
+
+> Inbox
+受信箱
+
+> Mark all as read
+すべて既読にする
+
+> Log in to see your inbox
+受信箱を見るにはログインしてください
+
+> Log in
+ログイン
+
+> No messages
+メッセージはありません
+
+> Messages
+メッセージ
+
+> {0} in r/{1}
+r/{1} の {0}
+
+> to u/{0}
+u/{0} 宛て
+
+> from u/{0}
+u/{0} から
+
+> Context
+前後の文脈
+
+## Mod mail
+
+> Couldn't load this conversation
+この会話を読み込めませんでした
+
+> Couldn't send the reply
+返信を送信できませんでした
+
+> Archived
+アーカイブしました
+
+> Unarchived
+アーカイブを解除しました
+
+> Couldn't do that
+実行できませんでした
+
+> Back
+戻る
+
+> Mod mail
+モッドメール
+
+> Unarchive
+アーカイブ解除
+
+> Archive
+アーカイブ
+
+> Retry
+再試行
+
+> mod
+モデレーター
+
+> as subreddit
+サブレディットとして
+
+> private note
+非公開メモ
+
+> All communities
+すべてのコミュニティ
+
+> All
+すべて
+
+> No mod mail in {0}
+{0} にモッドメールはありません
+
+> (no subject)
+（件名なし）
+
+> archived
+アーカイブ済み
+
+## Profile
+
+> Blocked u/{0}
+u/{0} をブロックしました
+
+> Log in again to let Faden block users
+ユーザーをブロックするには、もう一度ログインしてください
+
+> Couldn't block u/{0}: {1}
+u/{0} をブロックできませんでした: {1}
+
+> Nothing to show
+表示する内容がありません
+
+> {0} karma
+{0} カルマ
+
+> About
+概要
+
+> Trophies
+トロフィー
+
+> Tag user
+ユーザーにタグを付ける
+
+> Share
+共有
+
+> Block u/{0}?
+u/{0} をブロックしますか？
+
+> You won't see their posts and comments, and they can't message you.
+このユーザーの投稿やコメントが表示されなくなり、相手はあなたにメッセージを送れなくなります。
+
+> Cancel
+キャンセル
+
+> Sort
+並べ替え
+
+> This user has no public description
+このユーザーには公開プロフィール文がありません
+
+> Couldn't load trophies: {0}
+トロフィーを読み込めませんでした: {0}
+
+> No trophies yet
+トロフィーはまだありません
+
+## Login
+
+> Login failed: state mismatch. Try again.
+ログインに失敗しました: state が一致しません。もう一度お試しください。
+
+> Reddit said: {0}
+Reddit からの応答: {0}
+
+> Reddit didn't return a login code.
+Reddit からログインコードが返されませんでした。
+
+> Login failed
+ログインに失敗しました
+
+> Log in to Reddit
+Reddit にログイン
+
+## Setup
+
+> Reddit API
+Reddit API
+
+> Connect to Reddit
+Reddit に接続
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+2026年10月31日、Reddit は公式の Developer Platform に登録されていない API アプリをすべて遮断しました。個人で作成したアプリはもう動作せず、新しく作成することもできません。Faden はあなたが入力したクライアント ID を使用します。ID はこの端末にのみ保存されます。
+
+> Where to get one
+入手方法
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+RedReader のクライアント ID は現在も Reddit でサポートされているため、利用できます。
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Boost for Reddit の API 設定ガイド（下のリンク）に従ってください。
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. RedReader に一度ログインします。Reddit から「App ID: …」というメールが届きます。
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. その行全体を下に貼り付けます。リダイレクト URI とユーザーエージェントはデフォルトのままにしてください。
+
+> Open the API setup guide
+API 設定ガイドを開く
+
+> Client ID
+クライアント ID
+
+> That doesn't look like a client ID
+クライアント ID ではないようです
+
+> Will use: {0}
+使用する値: {0}
+
+> Redirect URI
+リダイレクト URI
+
+> Must match the app the client ID belongs to exactly
+クライアント ID のアプリと完全に一致する必要があります
+
+> User agent
+ユーザーエージェント
+
+> Save
+保存
+
+> Debug: browse bundled demo data instead
+デバッグ: 代わりに同梱のデモデータを閲覧
+
+## Media
+
+> Image resolution: {0}x{1}
+画像の解像度: {0}x{1}
+
+> File size: {0}
+ファイルサイズ: {0}
+
+> Download
+ダウンロード
+
+> Couldn't load image
+画像を読み込めませんでした
+
+> Comments
+コメント
+
+> Open in browser
+ブラウザで開く
+
+> Link copied
+リンクをコピーしました
+
+> Share image file
+画像ファイルを共有
+
+> Share video file
+動画ファイルを共有
+
+> Share link
+リンクを共有
+
+> Copy link
+リンクをコピー
+
+> Saving needs storage access
+保存するにはストレージへのアクセスが必要です
+
+> Couldn't reach {0}
+{0} に接続できませんでした
+
+> This Streamable clip was removed
+この Streamable クリップは削除されました
+
+> Streamable sent no video
+Streamable から動画が返されませんでした
+
+> Streamable is still processing this clip
+Streamable がこのクリップを処理中です
+
+> Can't play this video ({0})
+この動画を再生できません（{0}）
+
+> Restart
+最初から再生
+
+> Pause
+一時停止
+
+> Play
+再生
+
+> Unmute
+ミュート解除
+
+> Mute
+ミュート
+
+> More
+その他
+
+> Slower
+遅く
+
+> Faster
+速く
+
+>> {0} messages
+{0} 件のメッセージ
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+クラッシュレポートは保存されていません。
+
+> Faden crashed
+Faden がクラッシュしました
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+このレポートを開発者に送ってください（下の「共有」または「コピー」から）。何が起きたのかが記録されています。
+
+> Copied
+コピーしました
+
+> Faden crash report
+Faden クラッシュレポート
+
+> Share crash report
+クラッシュレポートを共有
+
+> Reopen
+再起動
+
+> Best
+ベスト
+
+> Hot
+ホット
+
+> New
+新着
+
+> Rising
+急上昇
+
+> Top
+トップ
+
+> Controversial
+物議
+
+> Hour
+1時間
+
+> Day
+1日
+
+> Week
+1週間
+
+> Month
+1か月
+
+> Year
+1年
+
+> Overview
+概要
+
+> Submitted
+投稿
+
+> Upvoted
+賛成票
+
+> Downvoted
+反対票
+
+> Saved
+保存済み
+
+> Hidden
+非表示
+
+> Top: this week
+トップ: 今週
+
+> Top: all time
+トップ: 全期間
+
+> Unread
+未読
+
+> DMs
+DM
+
+> Sent
+送信済み
+
+> Comment replies
+コメントへの返信
+
+> Post replies
+投稿への返信
+
+> Mentions
+メンション
+
+> Mod
+モデレーター
+
+> Mod unread
+モデレーター未読
+
+> Relevance
+関連度
+
+> Search
+検索
+
+> Subreddit
+サブレディット
+
+> Community, e.g. pics
+コミュニティ（例: pics）
+
+> Custom feed
+カスタムフィード
+
+> Multireddit, e.g. username/feedname
+マルチレディット（例: username/feedname）
+
+> Profile
+プロフィール
+
+> Username
+ユーザー名
+
+> Domain
+ドメイン
+
+> Domain, e.g. imgur.com
+ドメイン（例: imgur.com）
+
+> Old
+古い順
+
+> Q&A
+Q&A
+
+> Modqueue
+モッドキュー
+
+> Reports
+報告
+
+> Spam
+スパム
+
+> Edited
+編集済み
+
+> Unmoderated
+未モデレート
+
+> In progress
+対応中
+
+> Favorites
+お気に入り
+
+> Feeds
+フィード
+
+> Custom feeds
+カスタムフィード
+
+> Subscriptions
+参加中
+
+> Follows
+フォロー中
+
+> Moderated
+モデレート中
+
+> Most visited
+よく見る
+
+> Downloading…
+ダウンロード中…
+
+> Saved to {0}
+{0} に保存しました
+
+> Download failed: {0}
+ダウンロードに失敗しました: {0}
+
+> Getting the file ready…
+ファイルを準備中…
+
+> Couldn't share the file: {0}
+ファイルを共有できませんでした: {0}
+
+> no video in the DASH playlist
+DASH プレイリストに動画がありません
+
+> couldn't create the file
+ファイルを作成できませんでした
+
+> couldn't open the file
+ファイルを開けませんでした
+
+> This RedGifs clip was removed
+この RedGifs クリップは削除されました
+
+> RedGifs sent no video
+RedGifs から動画が返されませんでした
+
+> RedGifs sent no token
+RedGifs からトークンが返されませんでした
+
+> Reddit API isn't set up yet
+Reddit API がまだ設定されていません
+
+> Reddit didn't return a refresh token
+Reddit からリフレッシュトークンが返されませんでした
+
+> Couldn't read the account name
+アカウント名を読み取れませんでした
+
+> Reddit didn't offer an upload
+Reddit がアップロード先を提供しませんでした
+
+> Reddit's upload form had no key
+Reddit のアップロードフォームにキーがありませんでした
+
+> Image upload failed ({0})
+画像のアップロードに失敗しました（{0}）
+
+> Reddit didn't return an access token
+Reddit からアクセストークンが返されませんでした
+
+> u/{0} isn't signed in any more
+u/{0} はログアウトされています
+
+> Demo data is only bundled in debug builds
+デモデータはデバッグビルドにのみ同梱されています
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit がログインを拒否しました（401）。もう一度ログインしてください。
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit がリクエストを拒否しました（403）。非公開、隔離中、またはこのクライアント ID ではブロックされている可能性があります。
+
+> Not found (404).
+見つかりません（404）。
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Reddit のレート制限を受けました（429）。1分ほど待ってください。
+
+> Reddit is having trouble ({0}).
+Reddit で問題が発生しています（{0}）。
+
+> Request failed ({0}).
+リクエストに失敗しました（{0}）。
+
+> Login expired or was revoked. Log in again.
+ログインの期限が切れたか、取り消されました。もう一度ログインしてください。
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit がクライアント ID を拒否しました。設定で確認してください。
+
+> Couldn't get a Reddit token ({0}).
+Reddit のトークンを取得できませんでした（{0}）。
+
+> No user data
+ユーザーデータがありません
+
+> Reddit didn't return the new post
+Reddit から新しい投稿が返されませんでした
+
+> Reddit didn't return the conversation
+Reddit から会話が返されませんでした
+
+> Comment page has no post
+コメントページに投稿がありません
+
+> r/{0} has no wiki page "{1}"
+r/{0} に Wiki ページ「{1}」はありません
+
+> No info for r/{0}
+r/{0} の情報がありません
+
+> New messages and replies in your inbox
+受信箱の新しいメッセージと返信
+
+> Reply to u/{0}
+u/{0} に返信
+
+> Mark read
+既読にする
+
+> Reply sent
+返信を送信しました
+
+> Marked read
+既読にしました
+
+> Couldn't reach Reddit: {0}
+Reddit に接続できませんでした: {0}
+
+> Watched posts
+ウォッチ中の投稿
+
+> New comments on posts you watch
+ウォッチ中の投稿への新しいコメント
+
+> Watched communities
+ウォッチ中のコミュニティ
+
+> New posts in communities you watch
+ウォッチ中のコミュニティの新しい投稿
+
+> Stop watching
+ウォッチをやめる
+
+> Stopped watching r/{0}
+r/{0} のウォッチをやめました
+
+> Stopped watching the post
+投稿のウォッチをやめました
+
+> Reported
+報告しました
+
+> Couldn't report: {0}
+報告できませんでした: {0}
+
+> couldn't save a copy of the current data
+現在のデータのコピーを保存できませんでした
+
+> Text-to-speech isn't available
+音声読み上げを利用できません
+
+>> {0} new comments
+{0} 件の新しいコメント
+
+> Offline – showing saved copy
+オフライン – 保存済みのコピーを表示中
+
+> Add r/{0} to a multi
+r/{0} をマルチに追加
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+カスタムフィードがまだありません。「探索 › カスタムフィード」で作成してから、ここでコミュニティを追加してください。
+
+> Removed from {0}
+{0} から削除しました
+
+> Added to {0}
+{0} に追加しました
+
+> Couldn't change the feed
+フィードを変更できませんでした
+
+> Couldn't load your custom feeds: {0}
+カスタムフィードを読み込めませんでした: {0}
+
+> Flair cleared
+フレアーを解除しました
+
+> Flair set
+フレアーを設定しました
+
+> Couldn't set the flair
+フレアーを設定できませんでした
+
+> Edit flair
+フレアーを編集
+
+> Log in to edit your flair
+フレアーを編集するにはログインしてください
+
+> r/{0} doesn't let you pick a flair
+r/{0} ではフレアーを選択できません
+
+> Watching r/{0}: you'll get a notification for each new post
+r/{0} をウォッチ中: 新しい投稿があるたびに通知が届きます
+
+> Allow notifications to watch communities
+コミュニティをウォッチするには通知を許可してください
+
+> Back to {0}
+{0} に戻る
+
+> Pages
+ページ
+
+> Contents
+目次
+
+> Couldn't load the wiki: {0}
+Wiki を読み込めませんでした: {0}
+
+> Post flairs
+投稿フレアー
+
+> r/{0} has no post flairs
+r/{0} には投稿フレアーがありません
+
+> Couldn't load post flairs: {0}
+投稿フレアーを読み込めませんでした: {0}
+
+> Rules
+ルール
+
+> r/{0} has no rules listed
+r/{0} にはルールが記載されていません
+
+> Couldn't load the rules: {0}
+ルールを読み込めませんでした: {0}
+
+> Moderators
+モデレーター
+
+> Couldn't load the moderators: {0}
+モデレーターを読み込めませんでした: {0}
+
+> No comments here
+コメントはありません
+
+> No posts here
+投稿はありません
+
+> Settings
+設定
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+今回は{0}で並べ替えています。並べ替えを保持するには「新しい並べ替えを保持するか確認」をオンにしてください。
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+今後は確認しません。「設定 › 投稿オプション › 新しい並べ替えを保持するか確認」で再度オンにできます。
+
+> Always use {0}?
+常に{0}を使いますか？
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+今後 {0} を{1}順で開きますか？この確認は一度だけです。「設定 › 投稿オプション」で再度オンにできます。
+
+> Always
+常に
+
+> Just this time
+今回のみ
+
+> Joined
+参加済み
+
+> Join
+参加
+
+> Wiki
+Wiki
+
+> Flairs
+フレアー
+
+> Watching
+ウォッチ中
+
+> Watch
+ウォッチ
+
+> Change view
+表示を切り替え
+
+> Random
+ランダム
+
+> [score hidden]
+[スコア非表示]
+
+> Subreddit sort
+サブレディットの並べ替え
+
+> Customize view
+表示をカスタマイズ
+
+> Couldn't load community info: {0}
+コミュニティ情報を読み込めませんでした: {0}
+
+> Couldn't update subscription: {0}
+参加状態を更新できませんでした: {0}
+
+> Moderator
+モデレーター
+
+> Nothing in {0}
+{0} には何もありません
+
+> Approve
+承認
+
+> Remove
+削除
+
+> Name
+名前
+
+> Delete {0}?
+{0} を削除しますか？
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+カスタムフィードは Reddit アカウントから削除されます。含まれるコミュニティへの参加はそのままです。
+
+> Delete
+削除
+
+> Couldn't add r/{0}: {1}
+r/{0} を追加できませんでした: {1}
+
+> Couldn't remove r/{0}: {1}
+r/{0} を削除できませんでした: {1}
+
+> Add a community
+コミュニティを追加
+
+> Add
+追加
+
+> No communities yet
+コミュニティはまだありません
+
+> Remove r/{0}
+r/{0} を削除
+
+> View wiki
+Wiki を見る
+
+> Filter by flair
+フレアーで絞り込む
+
+> View rules
+ルールを見る
+
+> Add to multi
+マルチに追加
+
+> Message mods
+モデレーターにメッセージ
+
+> View mods
+モデレーターを見る
+
+> Mod tools
+モデレーターツール
+
+> Favorite
+お気に入りに追加
+
+> Switch feed
+フィードを切り替え
+
+> This sub has no posts
+このサブレディットには投稿がありません
+
+> Gallery
+ギャラリー
+
+> Play video
+動画を再生
+
+> Open link
+リンクを開く
+
+> Upvote
+賛成票
+
+> Downvote
+反対票
+
+> Unsave
+保存を取り消す
+
+> Post options
+投稿オプション
+
+> Hide read
+既読を非表示
+
+> Submit
+投稿
+
+> YouTube video
+YouTube 動画
+
+> Dark mode
+ダークモード
+
+> Swipe mode
+スワイプモード
+
+> Refresh
+更新
+
+> Dark overlay
+暗いオーバーレイ
+
+> Data saving
+データ節約
+
+> Explore
+探索
+
+> Filters
+フィルター
+
+> Random nsfw
+ランダム NSFW
+
+> Recently viewed
+最近見た投稿
+
+> Scroll to top
+トップへスクロール
+
+> Toggle account
+アカウント切り替え
+
+> Watched
+ウォッチ中
+
+> Switched to u/{0}
+u/{0} に切り替えました
+
+> Switch to u/{0}
+u/{0} に切り替え
+
+> More actions
+その他の操作
+
+> Posts
+投稿
+
+> More actions options
+その他の操作のオプション
+
+> Action visibility
+表示する操作
+
+> Show all actions
+すべての操作を表示
+
+> Anonymous
+匿名
+
+> Accounts
+アカウント
+
+> Account
+アカウント
+
+> Log out
+ログアウト
+
+> Add account
+アカウントを追加
+
+> Log out u/{0}?
+u/{0} をログアウトしますか？
+
+> Faden forgets this account on this device.
+この端末の Faden からこのアカウントの情報が削除されます。
+
+> that name is taken
+その名前は使用されています
+
+> Recently searched & visited
+最近の検索と閲覧
+
+> New custom feed
+新しいカスタムフィード
+
+> Create
+作成
+
+> Couldn't create {0}
+{0} を作成できませんでした
+
+> Rename custom feed
+カスタムフィードの名前を変更
+
+> Rename
+名前を変更
+
+> Couldn't rename {0}
+{0} の名前を変更できませんでした
+
+> Couldn't delete {0}
+{0} を削除できませんでした
+
+> Deleted {0}
+{0} を削除しました
+
+> Search all
+すべてを検索
+
+> Search r/{0}
+r/{0} を検索
+
+> Subscribed
+参加中
+
+> Suggested subreddit results
+おすすめのサブレディット
+
+> Search all subs
+すべてのサブレディットを検索
+
+> {0} subs
+{0} 件のサブレディット
+
+> Actions
+操作
+
+> Open u/{0}
+u/{0} を開く
+
+> Open r/{0}
+r/{0} を開く
+
+> Collapse {0}
+{0} を折りたたむ
+
+> Expand {0}
+{0} を展開
+
+> Default
+デフォルト
+
+> Empty
+空
+
+> Options for {0}
+{0} のオプション
+
+> Unfavorite
+お気に入りから削除
+
+> Set as default
+デフォルトに設定
+
+> Manage communities
+コミュニティを管理
+
+> Move up
+上へ移動
+
+> Move down
+下へ移動
+
+> Unsubscribe
+参加をやめる
+
+> Reset viewed
+閲覧履歴をリセット
+
+> "{0}"
+「{0}」
+
+> "{0}" in /r/{1}
+/r/{1} 内の「{0}」
+
+> Explore options
+探索のオプション
+
+> Show {0}
+{0} を表示
+
+> Duplicate favorites
+お気に入りを参加中にも表示
+
+> Reload subscriptions
+参加中のコミュニティを再読み込み
+
+> Clear search history
+検索履歴を消去
+
+> Clear most visited
+よく見るを消去
+
+> Search...
+検索…
+
+> Clear
+消去
+
+> Faden was updated
+Faden が更新されました
+
+> Nothing listed for this version.
+このバージョンの記載はありません。
+
+> Version {0}
+バージョン {0}
+
+> OK
+OK
+
+> View release
+リリースを見る
+
+> Faden {0} is out
+Faden {0} が公開されました
+
+> A new version is available on GitHub.
+GitHub で新しいバージョンが利用できます。
+
+> What's new:
+新機能:
+
+> Later
+後で
+
+> Search Reddit
+Reddit を検索
+
+> Communities
+コミュニティ
+
+> Search for posts
+投稿を検索
+
+> No posts found
+投稿が見つかりません
+
+> Options
+オプション
+
+> Only in r/{0}
+r/{0} 内のみ
+
+> Search for communities
+コミュニティを検索
+
+> No communities found
+コミュニティが見つかりません
+
+> Subreddit name
+サブレディット名
+
+> username/feedname
+ユーザー名/フィード名
+
+> Search subs
+サブレディットを検索
+
+> Search communities
+コミュニティを検索
+
+> example.com
+example.com
+
+> Edit current
+現在の検索を編集
+
+> Change
+変更
+
+> No app can open {0}
+{0} を開けるアプリがありません
+
+> Show posts with this flair
+このフレアーの投稿を表示
+
+> Couldn't find a random community
+ランダムなコミュニティが見つかりませんでした
+
+> Finding a random community…
+ランダムなコミュニティを探しています…
+
+> Next random
+次のランダム
+
+> Nothing here yet
+まだ何もありません
+
+> You've reached the end
+最後まで表示しました
+
+> Couldn't load this
+読み込めませんでした
+
+> Something went wrong
+問題が発生しました
+
+> Log in first
+先にログインしてください
+
+> Vote failed: {0}
+投票に失敗しました: {0}
+
+> Save failed: {0}
+保存に失敗しました: {0}
+
+> Post hidden
+投稿を非表示にしました
+
+> Hide failed: {0}
+非表示にできませんでした: {0}
+
+> Delete failed: {0}
+削除に失敗しました: {0}
+
+> Exit Faden?
+Faden を終了しますか？
+
+> Don't ask again
+今後確認しない
+
+> Exit
+終了
+
+>> {0} points
+{0} ポイント
+
+>> {0} comments
+{0} 件のコメント
+
+>> {0} members
+{0} 人のメンバー
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+投稿
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · ライブ
+
+> Search comments
+コメントを検索
+
+> Sort comments
+コメントを並べ替え
+
+> Comment actions
+コメントの操作
+
+> Previous comment
+前のコメント
+
+> Next comment
+次のコメント
+
+> Reply to post
+投稿に返信
+
+> Viewing a single thread
+単一のスレッドを表示中
+
+> View all comments
+すべてのコメントを表示
+
+> No comments yet
+コメントはまだありません
+
+> Comments ({0})
+コメント（{0}）
+
+## Comment actions sheet
+
+> Collapse all
+すべて折りたたむ
+
+> Recents
+最近
+
+> Sports mode
+スポーツモード
+
+> Read aloud
+読み上げ
+
+> Other discussions
+他のディスカッション
+
+> View images
+画像を見る
+
+> Translate
+翻訳
+
+> Couldn't load r/{0}: {1}
+r/{0} を読み込めませんでした: {1}
+
+## Post header
+
+> {0}% upvoted
+賛成率 {0}%
+
+## Comments
+
+> [pinned]
+[固定]
+
+> Pinned
+固定
+
+> Go to parent
+親コメントへ
+
+> Comment options
+コメントのオプション
+
+> Continue this thread
+このスレッドの続き
+
+> View more ({0})
+さらに表示（{0}）
+
+> Comment sort
+コメントの並べ替え
+
+> Copy
+コピー
+
+> Copy text
+テキストをコピー
+
+> Copy permalink
+パーマリンクをコピー
+
+> Copy username
+ユーザー名をコピー
+
+> Select text
+テキストを選択
+
+> Copy...
+コピー…
+
+> Report
+報告
+
+> Stop reading
+読み上げを停止
+
+> Done
+完了
+
+> Delete comment?
+コメントを削除しますか？
+
+> No matching comments
+一致するコメントはありません
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+スポーツモード · {0}秒ごとに新しいコメント
+
+> Refresh now
+今すぐ更新
+
+> Stop sports mode
+スポーツモードを終了
+
+> Reading {0} of {1}
+{1} 件中 {0} 件目を読み上げ中
+
+> Previous
+前へ
+
+> Next
+次へ
+
+> Reader options
+読み上げのオプション
+
+> Read replies
+返信も読み上げる
+
+> Speed
+速度
+
+> No recently viewed posts
+最近見た投稿はありません
+
+> u/{0} · reply
+u/{0} · 返信
+
+> {0} replies.
+{0} が返信。
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+返信を読み込めませんでした: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+ウォッチ中: 新しいコメントが届くと通知されます
+
+> Allow notifications to watch posts
+投稿をウォッチするには通知を許可してください
+
+> Include title
+タイトルを含める
+
+> Post preview
+投稿のプレビュー
+
+> Image file
+画像ファイル
+
+> Video file
+動画ファイル
+
+> Post comments
+投稿のコメント
+
+> Copy title
+タイトルをコピー
+
+> Filter
+フィルター
+
+> Filter /r/{0}
+/r/{0} をフィルター
+
+> Filtered r/{0}
+r/{0} をフィルターしました
+
+> Filter /u/{0}
+/u/{0} をフィルター
+
+> Filtered u/{0}
+u/{0} をフィルターしました
+
+> Filter flair ({0})
+フレアーをフィルター（{0}）
+
+> Filtered flair {0}
+フレアー {0} をフィルターしました
+
+> Filter domain ({0})
+ドメインをフィルター（{0}）
+
+> Filtered {0}
+{0} をフィルターしました
+
+> Hide
+非表示
+
+> Mark as read
+既読にする
+
+> Share as…
+形式を選んで共有…
+
+> Stopped watching
+ウォッチをやめました
+
+> Explore domain ({0})
+ドメインを探索（{0}）
+
+> Filter...
+フィルター…
+
+> Add r/{0} to multi...
+r/{0} をマルチに追加…
+
+> Delete post?
+投稿を削除しますか？
+
+> This can't be undone.
+この操作は元に戻せません。
+
+## Post layouts
+
+> Collapse
+折りたたむ
+
+> Expand
+展開
+
+> [locked]
+[ロック]
+
+> Locked
+ロック済み
+
+> [you]
+[あなた]
+
+> * (last edited {0})
+*（最終編集 {0}）
+
+> Admin
+管理者
+
+> You
+あなた
+
+> Video
+動画
+
+> [spoiler]
+[ネタバレ]
+
+## Format: feed names and relative times
+
+> Frontpage
+ホーム
+
+> Popular
+人気
+
+> just now
+たった今
+
+> {0}m
+{0}分
+
+> {0}h
+{0}時間
+
+> {0}d
+{0}日
+
+> {0}mo
+{0}か月
+
+> {0}y
+{0}年
+
+## Reporting and user tags
+
+> Report reasons
+報告の理由
+
+> Couldn't load r/{0}'s rules: {1}
+r/{0} のルールを読み込めませんでした: {1}
+
+> Other
+その他
+
+> Report this comment?
+このコメントを報告しますか？
+
+> Report this post?
+この投稿を報告しますか？
+
+> Reason
+理由
+
+> Tag u/{0}
+u/{0} にタグを付ける
+
+> Tag
+タグ
+
+> Tag name must not be empty.
+タグ名を入力してください。
+
+> Tag color {0}
+タグの色 {0}
+
+> Default tag color
+タグのデフォルト色
+
+> Tag added: {0}
+タグを追加しました: {0}
+
+> Tag removed
+タグを削除しました
+
+> Remove tag
+タグを削除
+
+## Crossposts
+
+> crossposted from r/{0}
+r/{0} からクロスポスト
+
+> Crossposted from r/{0}
+r/{0} からクロスポスト
+
+> by u/{0} · see the original comments
+u/{0} の投稿 · 元のコメントを見る
+
+> Open the original post
+元の投稿を開く
+
+## Polls
+
+> Poll
+投票
+
+> Voting closed
+投票は終了しました
+
+> Voting ends in {0}
+投票終了まで {0}
+
+> Vote on reddit.com
+reddit.com で投票
+
+> Your vote
+あなたの投票
+
+## Reminders
+
+> Remind me
+リマインド
+
+> Remind me...
+リマインド…
+
+> Reminder
+リマインダー
+
+> Reminders
+リマインダー
+
+> Posts you asked to be reminded of
+リマインドを設定した投稿
+
+> Cancel reminder
+リマインダーを取り消す
+
+> Reminder canceled
+リマインダーを取り消しました
+
+> Reminder in {0}
+{0} 後にリマインド
+
+> Reminder set: {0}
+リマインダーを設定しました: {0}
+
+> In 1 hour
+1時間後
+
+> In 3 hours
+3時間後
+
+> Tomorrow
+明日
+
+> In 3 days
+3日後
+
+> In a week
+1週間後
+
+## Labels on saved posts and comments
+
+> Labels
+ラベル
+
+> Labels...
+ラベル…
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+ラベルを使うと、保存した投稿やコメントをフォルダのように整理できます。ラベルはこの端末にのみ保存されます。
+
+> New label
+新しいラベル
+
+> Add label
+ラベルを追加
+
+> All labels
+すべてのラベル
+
+> Nothing saved with this label
+このラベルで保存された項目はありません
+
+## Launcher shortcuts
+
+> New post
+新規投稿
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+モデレート…
+
+> Moderate r/{0}
+r/{0} をモデレート
+
+> Remove as spam
+スパムとして削除
+
+> Lock
+ロック
+
+> Unlock
+ロック解除
+
+> Sticky
+固定
+
+> Unsticky
+固定を解除
+
+> Sticky (slot 1)
+固定（枠 1）
+
+> Sticky (slot 2)
+固定（枠 2）
+
+> Distinguish as mod
+モデレーターとして区別
+
+> Undistinguish
+区別を解除
+
+> Mark NSFW
+NSFW に設定
+
+> Unmark NSFW
+NSFW を解除
+
+> Mark as spoiler
+ネタバレに設定
+
+> Unmark spoiler
+ネタバレを解除
+
+> Ignore reports
+報告を無視
+
+> Unignore reports
+報告の無視を解除
+
+> Ban u/{0}...
+u/{0} をBAN…
+
+> Mute u/{0}
+u/{0} をミュート
+
+> Mute u/{0}?
+u/{0} をミュートしますか？
+
+> They won't be able to message r/{0}'s moderators for a while.
+このユーザーはしばらくの間 r/{0} のモデレーターにメッセージを送れなくなります。
+
+> Ban u/{0} from r/{1}
+r/{1} から u/{0} をBAN
+
+> Length
+期間
+
+> Permanent
+無期限
+
+> 1 day
+1日
+
+> {0} days
+{0}日
+
+> Reason (seen by mods)
+理由（モデレーターのみ表示）
+
+> Message to u/{0} (optional)
+u/{0} へのメッセージ（任意）
+
+> Ban
+BAN
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+承認しました
+
+> Removed
+削除しました
+
+> Removed as spam
+スパムとして削除しました
+
+> Unlocked
+ロックを解除しました
+
+> Marked NSFW
+NSFW に設定しました
+
+> Unmarked NSFW
+NSFW を解除しました
+
+> Marked as spoiler
+ネタバレに設定しました
+
+> Unmarked spoiler
+ネタバレを解除しました
+
+> Ignoring reports
+報告を無視しています
+
+> Reports back on
+報告の無視を解除しました
+
+> Stickied
+固定しました
+
+> Unstickied
+固定を解除しました
+
+> Distinguished
+モデレーターとして区別しました
+
+> Undistinguished
+区別を解除しました
+
+> Moderation failed: {0}
+モデレートに失敗しました: {0}
+
+> Banned u/{0}
+u/{0} をBANしました
+
+> Couldn't ban: {0}
+BANできませんでした: {0}
+
+> Muted u/{0}
+u/{0} をミュートしました
+
+> Couldn't mute: {0}
+ミュートできませんでした: {0}
+
+>> {0} votes
+{0} 票
+
+> Language
+言語
+
+> System default
+システムのデフォルト
+
+> AI-translated
+AI 翻訳
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+この翻訳は AI によるもので、人による確認は行われていません。誤りや不自然な表現が含まれる場合があります。
+
+## Settings screen and search
+
+> Search settings
+設定を検索
+
+> Recent searches
+最近の検索
+
+> No settings match "{0}"
+「{0}」に一致する設定はありません
+
+> Navigation
+ナビゲーション
+
+> Drawer navigation
+ドロワーナビゲーション
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+アバターから開くサイドドロワーが下部バーの代わりになります
+
+> Confirm exit
+終了の確認
+
+> Ask before back closes the app
+戻る操作でアプリを閉じる前に確認します
+
+> Gestures
+ジェスチャー
+
+> Slide to go back
+スライドで戻る
+
+> Drag a page to the right to close it
+ページを右にドラッグして閉じます
+
+> Fonts
+フォント
+
+> Default search scope
+デフォルトの検索範囲
+
+> All of Reddit
+Reddit 全体
+
+> Current community
+現在のコミュニティ
+
+> Typeface
+書体
+
+> Base font size
+基本の文字サイズ
+
+> Tablet mode
+タブレットモード
+
+> On wide screens, a navigation rail replaces the bottom bar
+幅の広い画面では、下部バーの代わりにナビゲーションレールを表示します
+
+> Navigation on the right
+ナビゲーションを右側に
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+折りたたみ端末の内側画面など幅の広い画面で、片手で操作しやすいよう下部バーを右端のレールに移動します
+
+> Dual pane (landscape)
+2ペイン（横向き）
+
+> Show comments next to posts in landscape
+横向きのとき、投稿の隣にコメントを表示します
+
+> Dual pane (portrait)
+2ペイン（縦向き）
+
+> The same in portrait, on wide screens
+幅の広い画面では縦向きでも同様に表示します
+
+> Tabbed comments
+タブ形式のコメント
+
+> Show a post and its comments as tabs
+投稿とコメントをタブで表示します
+
+> Material You colors
+Material You の色
+
+> Use your wallpaper's colors
+壁紙の色を使用します
+
+> Theme color
+テーマカラー
+
+> Extra colorful
+よりカラフルに
+
+> Tint backgrounds and cards with the accent too
+背景とカードにもアクセントカラーを付けます
+
+> Saved themes
+保存したテーマ
+
+> Preview, save, share and load themes
+テーマのプレビュー、保存、共有、読み込み
+
+> Theme
+テーマ
+
+> Default post layout
+デフォルトの投稿レイアウト
+
+> All layouts
+すべてのレイアウト
+
+> Post media preview size
+投稿内メディアのプレビューサイズ
+
+> Show user flair
+ユーザーフレアーを表示
+
+> Show profile pictures
+プロフィール画像を表示
+
+> Authors' avatars in comment headers
+コメントのヘッダーに投稿者のアバターを表示します
+
+> Mark new comments
+新しいコメントに印を付ける
+
+> Label comments posted since you last opened the thread
+前回スレッドを開いた後に投稿されたコメントに印を付けます
+
+> Hide AutoMod comments
+AutoMod のコメントを非表示
+
+> And the replies to them
+それらへの返信も非表示にします
+
+> Live comments refresh rate
+ライブコメントの更新間隔
+
+> NSFW posts
+NSFW 投稿
+
+> Blur NSFW only on Frontpage, Popular & All
+ホーム、人気、すべてでのみ NSFW をぼかす
+
+> Double tap to open NSFW posts
+NSFW 投稿はダブルタップで開く
+
+> On Frontpage, Popular & All
+ホーム、人気、すべてで適用
+
+> Double tap to open NSFW posts is on: tap twice quickly
+「NSFW 投稿はダブルタップで開く」がオンです: すばやく2回タップしてください
+
+> Show NSFW previews unblurred everywhere else
+それ以外の場所では NSFW のプレビューをぼかさずに表示します
+
+> Blur spoiler previews
+ネタバレのプレビューをぼかす
+
+> Show post flair
+投稿フレアーを表示
+
+> Flair chips on posts in feeds
+フィード内の投稿にフレアーを表示します
+
+> Show post author
+投稿者を表示
+
+> In feeds
+フィード内
+
+> Display short scores
+スコアを短く表示
+
+> 10.6k instead of 10,600
+10,600 ではなく 10.6k と表示します
+
+> Ask to keep a new sort
+新しい並べ替えを保持するか確認
+
+> When you change a feed's sort, ask whether to always open it that way
+フィードの並べ替えを変更したとき、常にその順で開くか確認します
+
+> Swipe actions
+スワイプ操作
+
+> Swipe posts
+投稿をスワイプ
+
+> Drag a post left; drag further for the next action
+投稿を左にドラッグします。さらにドラッグすると次の操作になります
+
+> Default comment sort
+デフォルトのコメントの並べ替え
+
+> Collapse all threads by default
+すべてのスレッドをデフォルトで折りたたむ
+
+> The first time you open a post
+投稿を初めて開いたとき
+
+> Initial comment count
+最初に表示するコメント数
+
+> Tap to collapse
+タップで折りたたむ
+
+> Tap a comment to collapse it; hold it for options
+コメントをタップで折りたたみ、長押しでオプションを表示します
+
+> Hold a comment to collapse it; tap it for options
+コメントを長押しで折りたたみ、タップでオプションを表示します
+
+> Comment navigation buttons
+コメントのナビゲーションボタン
+
+> Jump between top-level comments
+トップレベルのコメント間を移動します
+
+> Volume key navigation
+音量キーでナビゲーション
+
+> Volume buttons jump between top-level comments
+音量ボタンでトップレベルのコメント間を移動します
+
+> Remember comment position
+コメントの位置を記憶
+
+> Reopen posts where you left off, threads folded as you left them
+投稿を前回の位置から、スレッドの折りたたみ状態もそのままで再表示します
+
+> Swipe comments
+コメントをスワイプ
+
+> Drag a comment left; drag further for the next action
+コメントを左にドラッグします。さらにドラッグすると次の操作になります
+
+> Close images by
+画像を閉じる操作
+
+> Single tap
+シングルタップ
+
+> Single tap, hold for the bar
+シングルタップ（長押しでバーを表示）
+
+> Swiping up or down
+上下にスワイプ
+
+> Swipe to close
+スワイプで閉じる
+
+> Always show download button
+ダウンロードボタンを常に表示
+
+> Keep a download button on screen while viewing an image
+画像の表示中、ダウンロードボタンを画面に表示したままにします
+
+> View in feed
+フィードで見る
+
+> Back to settings
+設定に戻る
+
+> Fling videos up or down, and images down, to close them
+動画は上下に、画像は下にフリックして閉じます
+
+> Fling videos up or down to close them
+動画を上下にフリックして閉じます
+
+> Fling images and videos up or down to close them
+画像と動画を上下にフリックして閉じます
+
+> Close videos by
+動画を閉じる操作
+
+> Swiping up or down, or a single tap
+上下にスワイプ、またはシングルタップ
+
+> Hold to preview
+長押しでプレビュー
+
+> Hold a picture in a feed to see it full screen until you let go
+フィード内の画像を長押しすると、指を離すまで全画面で表示します
+
+> Unblur NSFW previews
+NSFW プレビューのぼかしを解除
+
+> Holding a blurred NSFW picture shows it unblurred
+ぼかされた NSFW 画像を長押しすると、ぼかしなしで表示します
+
+> Start videos muted
+動画をミュートで開始
+
+> Display seek bar
+シークバーを表示
+
+> Display speed controls
+再生速度の操作を表示
+
+> Open links in the app
+アプリ内でリンクを開く
+
+> Custom Tabs instead of your browser app
+ブラウザアプリの代わりに Custom Tabs を使用します
+
+> Link cards
+リンクカード
+
+> Number links and list them under posts and comments
+リンクに番号を付け、投稿やコメントの下に一覧表示します
+
+> Pictures in comments
+コメント内の画像
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+コメント内の GIF や画像を、リンクの代わりにコメントの下に表示します
+
+> Open Reddit links in Faden
+Reddit のリンクを Faden で開く
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+「デフォルトで開く」に reddit.com と redd.it を追加すると、他のアプリからのリンクがここで開きます
+
+> Couldn't open the app's link settings
+アプリのリンク設定を開けませんでした
+
+> Mark posts as read on scroll
+スクロールで投稿を既読にする
+
+> Posts you scroll past in a feed count as read
+フィードでスクロールして通過した投稿を既読にします
+
+> Hide read posts
+既読の投稿を非表示
+
+> Leave out posts you have already opened when a feed loads
+フィードを読み込むとき、開いたことのある投稿を除外します
+
+> Data saving mode
+データ節約モード
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+データ節約ではフィードのサムネイルとプレビューを読み込まず、Reddit の動画を SD 画質で開きます
+
+> HD Reddit video quality
+Reddit 動画を HD 画質で再生
+
+> Autoplay
+自動再生
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+データ節約がオフのとき、カード、スライド、スワイプモードで動画と GIF をミュートで1つずつ再生します。「表示をカスタマイズ」で表示ごとに変更できます
+
+> As in Data options
+データオプションに従う
+
+> Per view: Cards, Slides and Swipe mode
+表示ごと: カード、スライド、スワイプモード
+
+> Client ID, redirect URI, user agent
+クライアント ID、リダイレクト URI、ユーザーエージェント
+
+> Version
+バージョン
+
+> What's new
+新機能
+
+> What changed in each version
+各バージョンの変更点
+
+> Check for updates
+アップデートを確認
+
+> Say when a new version is out on GitHub
+GitHub で新しいバージョンが公開されたら通知します
+
+> Support Faden
+Faden を支援
+
+> Donate on Ko-fi. Faden stays free either way
+Ko-fi で寄付できます。寄付の有無にかかわらず Faden は無料です
+
+> Submit feedback
+フィードバックを送信
+
+> Report a bug or suggest an idea on GitHub
+GitHub でバグを報告したりアイデアを提案したりできます
+
+> Enjoying Faden?
+Faden を楽しんでいますか？
+
+> Don't show this again
+今後表示しない
+
+> Donate
+寄付する
+
+> Not now
+今はしない
+
+> Allow notifications to hear about new messages
+新しいメッセージを知るには通知を許可してください
+
+> Periodically check for new messages
+新しいメッセージを定期的に確認
+
+> Check now
+今すぐ確認
+
+> Look for new messages without waiting for the next check
+次の確認を待たずに新しいメッセージを確認します
+
+> None yet
+まだありません
+
+> Tap Watch on a community to get a notification for each new post
+コミュニティで「ウォッチ」をタップすると、新しい投稿ごとに通知が届きます
+
+> Look for new posts and comments without waiting for the hourly check
+1時間ごとの確認を待たずに新しい投稿とコメントを確認します
+
+> Checked every hour
+1時間ごとに確認
+
+> Stop watching r/{0}
+r/{0} のウォッチをやめる
+
+> r/{0} · new comments are checked every hour
+r/{0} · 新しいコメントを1時間ごとに確認
+
+> First swipe action
+1番目のスワイプ操作
+
+> Second swipe action
+2番目のスワイプ操作
+
+> Third swipe action
+3番目のスワイプ操作
+
+## Settings categories
+
+> Appearance
+外観
+
+> General
+全般
+
+> Navigation, gestures, fonts & quick actions
+ナビゲーション、ジェスチャー、フォント、クイック操作
+
+> Tablet
+タブレット
+
+> Theme management
+テーマの管理
+
+> Colors, saved themes & sharing
+色、保存したテーマ、共有
+
+> Light, dark or auto, and the dark overlay
+ライト、ダーク、自動、暗いオーバーレイ
+
+> View type
+表示タイプ
+
+> Customize how posts look
+投稿の見た目をカスタマイズ
+
+> Customize how comments look
+コメントの見た目をカスタマイズ
+
+> Content
+コンテンツ
+
+> NSFW, flair, scores, swipe actions & more
+NSFW、フレアー、スコア、スワイプ操作など
+
+> Sorting, navigation, swipe actions & more
+並べ替え、ナビゲーション、スワイプ操作など
+
+> Messaging
+メッセージ
+
+> Message checks, watched communities & posts
+メッセージの確認、ウォッチ中のコミュニティと投稿
+
+> Media
+メディア
+
+> Closing the viewer & video playback
+ビューアの閉じ方と動画再生
+
+> Link handling
+リンクの扱い
+
+> In-app browser & link cards
+アプリ内ブラウザとリンクカード
+
+> History
+履歴
+
+> Marking as read & hiding read posts
+既読の設定と既読投稿の非表示
+
+> Data options
+データオプション
+
+> Data saving & video quality
+データ節約と動画の画質
+
+> Post filters
+投稿フィルター
+
+> Backup
+バックアップ
+
+> Backup & restore
+バックアップと復元
+
+> Everything else
+その他
+
+> Reddit API setup & app info
+Reddit API の設定とアプリ情報
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+片手で操作しやすいよう、下部バーを右端のレールに移動します
+
+> With Tablet mode on: comments next to posts in landscape
+タブレットモードがオンのとき: 横向きで投稿の隣にコメントを表示
+
+> With Tablet mode on: the same in portrait, on wide screens
+タブレットモードがオンのとき: 幅の広い画面では縦向きでも同様に表示
+
+> With Tablet mode on: a post and its comments as tabs
+タブレットモードがオンのとき: 投稿とコメントをタブで表示
+
+> Light, dark, black or follow the system
+ライト、ダーク、ブラック、またはシステムに従う
+
+> With Dark overlay on
+暗いオーバーレイがオンのとき
+
+> With NSFW posts set to blur
+NSFW 投稿をぼかす設定のとき
+
+> Post swipe actions
+投稿のスワイプ操作
+
+> First, second and third swipe action
+1番目、2番目、3番目のスワイプ操作
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+コメントを長押しではなくタップで折りたたみ、長押しでオプションを表示します
+
+> Comment swipe actions
+コメントのスワイプ操作
+
+> Look for new messages, posts and comments now
+新しいメッセージ、投稿、コメントを今すぐ確認
+
+> A notification for each new post
+新しい投稿ごとに通知
+
+> New comments are checked every hour
+新しいコメントを1時間ごとに確認
+
+> Single tap, with or without holding for the bar, or swiping up or down
+シングルタップ（長押しでバー表示あり・なし）、または上下にスワイプ
+
+> Fling videos and images to close them
+動画や画像をフリックして閉じます
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+「長押しでプレビュー」がオンのとき: ぼかされた NSFW 画像を長押しするとぼかしなしで表示
+
+> Links to reddit.com and redd.it from other apps open here
+他のアプリからの reddit.com と redd.it のリンクをここで開きます
+
+## Customize view
+
+> Columns on main screen
+メイン画面の列数
+
+> Columns on cover screen
+カバー画面の列数
+
+> Reset {0} to defaults
+{0} をデフォルトに戻す
+
+> {0} (this screen)
+{0}（この画面）
+
+> Preview options
+プレビューのオプション
+
+> Image options
+画像のオプション
+
+> Fonts and sizing
+フォントとサイズ
+
+> Buttons
+ボタン
+
+> Experimental options
+試験運用中のオプション
+
+> Selftext options
+本文のオプション
+
+> Card options
+カードのオプション
+
+> Example post
+投稿の例
+
+> Example
+例
+
+> Example text post
+テキスト投稿の例
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+この表示では、テキスト投稿のプレビューはこのように表示されます。\n\n投稿の続きはスレッドで読めます。
+
+> Show image previews
+画像のプレビューを表示
+
+> Show selftext previews
+本文のプレビューを表示
+
+> Show subreddit icons
+サブレディットのアイコンを表示
+
+> Shown on Frontpage, All, search etc
+ホーム、すべて、検索などで表示します
+
+> Show a border around selftext
+本文の周りに枠線を表示
+
+> Image above title
+タイトルの上に画像
+
+> Align thumbnail left
+サムネイルを左寄せ
+
+> Thumbnails
+サムネイル
+
+> Type indicators
+種類のアイコン
+
+> Limit title to a single line
+タイトルを1行に制限
+
+> Align thumbnail right
+サムネイルを右寄せ
+
+> Preview full height
+プレビューを全高で表示
+
+> Preview full width
+プレビューを全幅で表示
+
+> Preview before title
+タイトルの前にプレビュー
+
+> Full width cards
+全幅のカード
+
+> Single column only
+1列のときのみ
+
+> Full height
+全高
+
+> This is only shown for subs you moderate
+モデレートしているサブレディットでのみ表示されます
+
+> Right aligned voting
+投票ボタンを右寄せ
+
+> Hide all buttons
+すべてのボタンを非表示
+
+> Title font size
+タイトルの文字サイズ
+
+> Description font size
+説明の文字サイズ
+
+> Selftext font size
+本文の文字サイズ
+
+> Show a thick divider between posts
+投稿の間に太い区切り線を表示
+
+> Recommended as this improves post viewability
+投稿が見やすくなるためおすすめです
+
+## Theme management
+
+> Light
+ライト
+
+> Black
+ブラック
+
+> Dark
+ダーク
+
+> Automatic
+自動
+
+> Manual selection
+手動で選択
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+壁紙の色（Material You）に従っています。代わりに使う色を下から選んでください。
+
+> Using the color you picked below.
+下で選んだ色を使用しています。
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Faden のデフォルトのパレットを使用しています。「自動」にすると壁紙の色に従います。
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Faden のデフォルトのパレットを使用しています: この Android バージョンでは壁紙の色を利用できません。
+
+> Mode
+モード
+
+> Theme color {0}
+テーマカラー {0}
+
+> Default theme color
+デフォルトのテーマカラー
+
+> Classic
+クラシック
+
+> Using the Classic palette, Sync's own colors.
+クラシックパレット（Sync 本来の色）を使用しています。
+
+> Color intensity
+色の強さ
+
+> Dark tweaks
+ダークの調整
+
+> Pure black (AMOLED)
+完全な黒（AMOLED）
+
+> Black backgrounds whenever the app is dark
+アプリがダークのときは常に背景を黒にします
+
+> Dim the whole app, for reading at night
+夜間の閲覧用にアプリ全体を暗くします
+
+> Overlay darkness
+オーバーレイの暗さ
+
+> Save the theme you're using to switch back to it later
+使用中のテーマを保存して、後で戻せるようにします
+
+> {0} · In use
+{0} · 使用中
+
+> Share {0}
+{0} を共有
+
+> Delete {0}
+{0} を削除
+
+> Save current theme
+現在のテーマを保存
+
+> Extra
+その他
+
+> View palette
+パレットを見る
+
+> The colors the theme in use is built from
+使用中のテーマを構成する色
+
+> Share theme
+テーマを共有
+
+> Send the theme you're using as a code to paste
+使用中のテーマを貼り付け用のコードとして送ります
+
+> Faden theme
+Faden テーマ
+
+> Load theme
+テーマを読み込む
+
+> Paste a shared theme code
+共有されたテーマコードを貼り付けます
+
+> Theme {0}
+テーマ {0}
+
+> Save theme
+テーマを保存
+
+> Replaces the saved theme with this name
+同じ名前の保存済みテーマを置き換えます
+
+> Theme code
+テーマコード
+
+> That isn't a theme code
+テーマコードではありません
+
+> Unnamed theme
+名前のないテーマ
+
+> Loaded theme
+読み込んだテーマ
+
+> Apply and save
+適用して保存
+
+> The theme you're using stays as it is.
+使用中のテーマはそのままです。
+
+> Palette
+パレット
+
+> Primary
+プライマリ
+
+> On primary
+オン プライマリ
+
+> Primary container
+プライマリコンテナ
+
+> On primary container
+オン プライマリコンテナ
+
+> Secondary
+セカンダリ
+
+> Secondary container
+セカンダリコンテナ
+
+> Tertiary
+ターシャリ
+
+> Tertiary container
+ターシャリコンテナ
+
+> Background
+背景
+
+> Surface
+サーフェス
+
+> Surface container low
+サーフェスコンテナ（低）
+
+> Surface container
+サーフェスコンテナ
+
+> Surface container high
+サーフェスコンテナ（高）
+
+> Surface container highest
+サーフェスコンテナ（最高）
+
+> Surface variant
+サーフェスバリアント
+
+> On surface
+オン サーフェス
+
+> On surface variant
+オン サーフェスバリアント
+
+> Outline
+アウトライン
+
+> Outline variant
+アウトラインバリアント
+
+> Default color
+デフォルトの色
+
+## Backup
+
+> the saved file doesn't match
+保存したファイルが一致しません
+
+> Backup saved
+バックアップを保存しました
+
+> Couldn't save the backup: {0}
+バックアップを保存できませんでした: {0}
+
+> Couldn't read the backup: {0}
+バックアップを読み込めませんでした: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+バックアップには、この端末の設定、フィルター、タグ、お気に入り、ウォッチ中の項目、下書き、Reddit API の設定が含まれます。ログイン中のアカウントもパスワードで保護して含めることができます。
+
+> Backup now
+今すぐバックアップ
+
+> Clear offline cache
+オフラインキャッシュを消去
+
+> Feeds and threads you've opened, kept so they load offline
+開いたフィードとスレッドをオフラインでも読み込めるよう保存しています
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+開いたフィードとスレッドをオフラインでも読み込めるよう保存しています · {0}
+
+> Save a backup file wherever you choose
+好きな場所にバックアップファイルを保存します
+
+> Restore from backup
+バックアップから復元
+
+> Replace this device's data with a backup file
+この端末のデータをバックアップファイルで置き換えます
+
+> Undo last restore
+前回の復元を取り消す
+
+> Put back everything as it was before restoring on {0}
+{0} の復元前の状態にすべて戻します
+
+> Put back everything as it was before restoring
+復元前の状態にすべて戻します
+
+> Wrong password
+パスワードが違います
+
+> Couldn't restore: {0}
+復元できませんでした: {0}
+
+> Undo last restore?
+前回の復元を取り消しますか？
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+アカウントを含むすべてが、前回の復元の直前の状態に戻ります。その後 Faden が再起動します。
+
+> Couldn't undo: {0}
+取り消せませんでした: {0}
+
+> Undo
+元に戻す
+
+> Your data is back as it was before the restore.
+データを復元前の状態に戻しました。
+
+> The backup was restored.
+バックアップを復元しました。
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+復元した API 設定は別のクライアント ID を使用しているため、この端末にあったアカウントはログアウトされました。
+
+> You can undo this from Settings › Backup.
+「設定 › バックアップ」から取り消せます。
+
+> Restore undone
+復元を取り消しました
+
+> Backup restored
+バックアップを復元しました
+
+> {0} Faden restarts to load it.
+{0} 読み込むために Faden が再起動します。
+
+> At least {0} characters
+{0} 文字以上
+
+> The passwords don't match
+パスワードが一致しません
+
+> Include signed-in accounts
+ログイン中のアカウントを含める
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+復元するとすぐにログイン状態に戻ります。ログイン情報はパスワードで暗号化され、復元時にそのパスワードが必要です。忘れた場合は取り戻せません。
+
+> Password
+パスワード
+
+> Confirm password
+パスワードの確認
+
+> Choose location
+保存先を選択
+
+> Restore from backup?
+バックアップから復元しますか？
+
+> Backup from {0}
+{0} のバックアップ
+
+> Replace on this device:
+この端末で置き換える項目:
+
+> Reddit API setup
+Reddit API の設定
+
+> Needed for the backed-up accounts' sign-ins
+バックアップしたアカウントのログインに必要です
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+クライアント ID、リダイレクト URI、ユーザーエージェント。クライアント ID が異なると、この端末のアカウントはログアウトされます。
+
+> Signed-in accounts
+ログイン中のアカウント
+
+> Signs in as {0}
+{0} としてログインします
+
+> Signs in to the backed-up accounts
+バックアップしたアカウントにログインします
+
+> Backup password
+バックアップのパスワード
+
+> Accounts on this device stay signed in.
+この端末のアカウントはログインしたままです。
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+復元を取り消せるよう、現在のデータを先に保存します。バックアップを読み込むために Faden が再起動します。
+
+> Restore
+復元
+
+> Wrong password, or the backup is damaged
+パスワードが違うか、バックアップが破損しています
+
+> That file isn't a Faden backup
+このファイルは Faden のバックアップではありません
+
+> That backup has no version
+このバックアップにはバージョンがありません
+
+> That backup's version ({0}) isn't valid
+このバックアップのバージョン（{0}）は無効です
+
+> That backup is from a newer Faden; update the app to restore it
+このバックアップは新しいバージョンの Faden で作成されています。復元するにはアプリを更新してください
+
+> That backup has no data
+このバックアップにはデータがありません
+
+> couldn't write the restored data
+復元したデータを書き込めませんでした
+
+> The saved copy is damaged
+保存されたコピーが破損しています
+
+> couldn't write the saved copy
+保存用のコピーを書き込めませんでした
+
+> Favorites, defaults and recently visited
+お気に入り、デフォルト、最近の閲覧
+
+> User tags
+ユーザータグ
+
+> Labels on saved posts
+保存した投稿のラベル
+
+> Watched communities and posts
+ウォッチ中のコミュニティと投稿
+
+> Read posts
+既読の投稿
+
+> Comment positions
+コメントの位置
+
+> Recently viewed posts
+最近見た投稿
+
+> Messages already notified about
+通知済みのメッセージ
+
+## Filters
+
+> Remove all
+すべて削除
+
+> Stop filtering {0}
+{0} のフィルターを解除
+
+> Remove all?
+すべて削除しますか？
+
+> Every entry in {0} will be removed.
+{0} のすべての項目が削除されます。
+
+> Keyword filters
+キーワードフィルター
+
+> Hide posts by title keywords
+タイトルのキーワードで投稿を非表示にします
+
+> Word or phrase in the title
+タイトル内の単語やフレーズ
+
+> No keyword filters
+キーワードフィルターはありません
+
+> Domain filters
+ドメインフィルター
+
+> Hide posts by domain
+ドメインで投稿を非表示にします
+
+> Domain, like example.com
+ドメイン（例: example.com）
+
+> No domain filters
+ドメインフィルターはありません
+
+> Subreddit filters
+サブレディットフィルター
+
+> Hide posts by subreddit
+サブレディットで投稿を非表示にします
+
+> Community name
+コミュニティ名
+
+> No subreddit filters
+サブレディットフィルターはありません
+
+> User filters
+ユーザーフィルター
+
+> Hide posts by users
+ユーザーで投稿を非表示にします
+
+> No user filters
+ユーザーフィルターはありません
+
+> Flair filters
+フレアーフィルター
+
+> Hide posts by flair (user and link)
+フレアー（ユーザーと投稿）で投稿を非表示にします
+
+> Flair text, exactly
+フレアーのテキスト（完全一致）
+
+> No flair filters
+フレアーフィルターはありません
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+システムに従う
+
+> Black (AMOLED)
+ブラック（AMOLED）
+
+> Compact
+コンパクト
+
+> Smaller cards
+より小さいカード
+
+> Small cards
+小さいカード
+
+> Cards
+カード
+
+> Slides
+スライド
+
+> Smallest
+最小
+
+> Smaller
+小さめ
+
+> Normal
+標準
+
+> Larger
+大きめ
+
+> Largest
+最大
+
+> Sans serif (system)
+ゴシック体（システム）
+
+> Serif
+明朝体
+
+> Auto
+自動
+
+> Small
+小
+
+> Large
+大
+
+> Hide NSFW posts
+NSFW 投稿を非表示
+
+> Blur previews
+プレビューをぼかす
+
+> Show
+表示
+
+> Off
+オフ
+
+> Every 15 minutes
+15分ごと
+
+> Every 30 minutes
+30分ごと
+
+> Every 60 minutes
+60分ごと
+
+> Every 3 hours
+3時間ごと
+
+> Every 6 hours
+6時間ごと
+
+> Every 12 hours
+12時間ごと
+
+> Every 24 hours
+24時間ごと
+
+> On launch
+起動時
+
+> WiFi only
+Wi-Fi のみ
+
+> Never
+しない
+
+> On mobile data
+モバイルデータ使用時
+
+> All (up to 500)
+すべて（最大500件）
+
+> Every 2 seconds
+2秒ごと
+
+> Every 5 seconds
+5秒ごと
+
+> Every 10 seconds
+10秒ごと
+
+> Every 15 seconds
+15秒ごと
+
+> Every 20 seconds
+20秒ごと
+
+> Every 25 seconds
+25秒ごと
+
+> Every 30 seconds
+30秒ごと
+
+> Every 45 seconds
+45秒ごと
+
+> Every 60 seconds
+60秒ごと
+
+> Cropped height
+トリミングした高さ
+
+>> Backup saved, with {0} accounts
+バックアップを保存しました（アカウント {0} 件を含む）
+
+>> Signed in to {0} accounts from the backup.
+バックアップから {0} 件のアカウントにログインしました。
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden は無料で、広告もトラッキングもありません。これからも変わりません。役に立っていると感じたら、Ko-fi でのチップが開発の継続を支えます。

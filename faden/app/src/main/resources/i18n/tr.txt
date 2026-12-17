@@ -1,0 +1,3421 @@
+> Drag handle
+Sürükleme tutamacı
+
+> Seek bar
+İlerleme çubuğu
+
+## Composer
+
+> Couldn't send
+Gönderilemedi
+
+> Reply to "{0}"
+"{0}" için yanıt
+
+> Reply
+Yanıtla
+
+> Edit in "{0}"
+"{0}" içinde düzenle
+
+> Edit
+Düzenle
+
+> Message
+Mesaj
+
+> Message to {0}
+Alıcı: {0}
+
+> Message to u/{0}
+Alıcı: u/{0}
+
+> Discard
+Vazgeç
+
+> New message
+Yeni mesaj
+
+> Send
+Gönder
+
+> To
+Alıcı
+
+> Subject
+Konu
+
+> Write something (markdown)
+Bir şeyler yaz (Markdown)
+
+## Markdown toolbar
+
+> text
+metin
+
+> image
+görsel
+
+> Couldn't read that image
+Bu görsel okunamadı
+
+> Couldn't upload the image: {0}
+Görsel yüklenemedi: {0}
+
+> unknown error
+bilinmeyen hata
+
+> Preview
+Önizleme
+
+> Drafts
+Taslaklar
+
+> Image
+Görsel
+
+> Link
+Bağlantı
+
+> Quote
+Alıntı
+
+> Code
+Kod
+
+> Spoiler
+Spoiler
+
+> List
+Liste
+
+> Sup
+Üst
+
+> Block
+Blok
+
+> Rule
+Çizgi
+
+> Info
+Bilgi
+
+> bold
+kalın
+
+> italic
+italik
+
+> strikethrough
+üstü çizili
+
+> spoiler
+spoiler
+
+> superscript
+üst simge
+
+> inline code
+satır içi kod
+
+> link
+bağlantı
+
+> quote
+alıntı
+
+> bulleted list
+madde işaretli liste
+
+> numbered list
+numaralı liste
+
+> heading
+başlık
+
+> code block (4 spaces)
+kod bloğu (4 boşluk)
+
+> horizontal rule
+yatay çizgi
+
+> community and user links
+topluluk ve kullanıcı bağlantıları
+
+> table
+tablo
+
+> two spaces at line end
+satır sonunda iki boşluk
+
+> line break; a blank line starts a paragraph
+satır sonu; boş bir satır yeni paragraf başlatır
+
+> Formatting help
+Biçimlendirme yardımı
+
+> Close
+Kapat
+
+> Nothing to preview
+Önizlenecek bir şey yok
+
+> No saved drafts
+Kayıtlı taslak yok
+
+> Draft
+Taslak
+
+> Delete draft
+Taslağı sil
+
+## Submit
+
+> Log in to post
+Gönderi paylaşmak için giriş yap
+
+> Couldn't post
+Gönderi paylaşılamadı
+
+> Posted. Reddit is still processing the photo; check your profile
+Paylaşıldı. Reddit fotoğrafı hâlâ işliyor; profiline göz at
+
+> Create post
+Gönderi oluştur
+
+> Community
+Topluluk
+
+> Flair: {0}
+Flair: {0}
+
+> Add flair
+Flair ekle
+
+> Community rules
+Topluluk kuralları
+
+> Text
+Metin
+
+> Photo
+Fotoğraf
+
+> Title
+Başlık
+
+> Choose photos
+Fotoğraf seç
+
+> Add more photos ({0}/{1})
+Daha fazla fotoğraf ekle ({0}/{1})
+
+> Picture {0}
+Görsel {0}
+
+> Remove picture {0}
+Görsel {0} kaldır
+
+> {0} pictures make a gallery post
+{0} görsel bir galeri gönderisi oluşturur
+
+> Choose a video
+Video seç
+
+> Choose another video
+Başka bir video seç
+
+> Remove video
+Videoyu kaldır
+
+> Up to 15 minutes and 1 GB
+En fazla 15 dakika ve 1 GB
+
+> Couldn't read that video
+Bu video okunamadı
+
+> Videos can be at most 15 minutes long
+Videolar en fazla 15 dakika uzunluğunda olabilir
+
+> Videos can be at most 1 GB
+Videolar en fazla 1 GB olabilir
+
+> That doesn't look like a playable video
+Bu, oynatılabilir bir videoya benzemiyor
+
+> Uploading video… {0}%
+Video yükleniyor… %{0}
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+Paylaşıldı. Reddit videoyu hâlâ işliyor; hazır olunca gönderilerinde görünür
+
+> Body (optional, markdown)
+Metin (isteğe bağlı, Markdown)
+
+> NSFW
+NSFW
+
+> Post
+Paylaş
+
+> Send replies to my inbox
+Yanıtları gelen kutuma gönder
+
+> Flair
+Flair
+
+> r/{0} has no flairs you can pick
+r/{0} topluluğunda seçebileceğin flair yok
+
+> No flair
+Flair yok
+
+> Couldn't load flairs: {0}
+Flair'ler yüklenemedi: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+Tümü okundu olarak işaretlenemedi: {0}
+
+> Inbox
+Gelen kutusu
+
+> Mark all as read
+Tümünü okundu olarak işaretle
+
+> Log in to see your inbox
+Gelen kutunu görmek için giriş yap
+
+> Log in
+Giriş yap
+
+> No messages
+Mesaj yok
+
+> Messages
+Mesajlar
+
+> {0} in r/{1}
+{0} · r/{1}
+
+> to u/{0}
+alıcı: u/{0}
+
+> from u/{0}
+gönderen: u/{0}
+
+> Context
+Bağlam
+
+## Mod mail
+
+> Couldn't load this conversation
+Bu konuşma yüklenemedi
+
+> Couldn't send the reply
+Yanıt gönderilemedi
+
+> Archived
+Arşivlendi
+
+> Unarchived
+Arşivden çıkarıldı
+
+> Couldn't do that
+Bu işlem yapılamadı
+
+> Back
+Geri
+
+> Mod mail
+Mod postası
+
+> Unarchive
+Arşivden çıkar
+
+> Archive
+Arşivle
+
+> Retry
+Tekrar dene
+
+> mod
+mod
+
+> as subreddit
+subreddit olarak
+
+> private note
+özel not
+
+> All communities
+Tüm topluluklar
+
+> All
+Tümü
+
+> No mod mail in {0}
+Mod postası yok: {0}
+
+> (no subject)
+(konu yok)
+
+> archived
+arşivlendi
+
+## Profile
+
+> Blocked u/{0}
+u/{0} engellendi
+
+> Log in again to let Faden block users
+Faden'in kullanıcı engelleyebilmesi için tekrar giriş yap
+
+> Couldn't block u/{0}: {1}
+u/{0} engellenemedi: {1}
+
+> Nothing to show
+Gösterilecek bir şey yok
+
+> {0} karma
+{0} karma
+
+> About
+Hakkında
+
+> Trophies
+Kupalar
+
+> Tag user
+Kullanıcıyı etiketle
+
+> Share
+Paylaş
+
+> Block u/{0}?
+u/{0} engellensin mi?
+
+> You won't see their posts and comments, and they can't message you.
+Bu kişinin gönderilerini ve yorumlarını görmezsin, o da sana mesaj gönderemez.
+
+> Cancel
+İptal
+
+> Sort
+Sırala
+
+> This user has no public description
+Bu kullanıcının herkese açık bir açıklaması yok
+
+> Couldn't load trophies: {0}
+Kupalar yüklenemedi: {0}
+
+> No trophies yet
+Henüz kupa yok
+
+## Login
+
+> Login failed: state mismatch. Try again.
+Giriş başarısız: durum uyuşmazlığı. Tekrar dene.
+
+> Reddit said: {0}
+Reddit'in yanıtı: {0}
+
+> Reddit didn't return a login code.
+Reddit bir giriş kodu döndürmedi.
+
+> Login failed
+Giriş başarısız
+
+> Log in to Reddit
+Reddit'e giriş yap
+
+## Setup
+
+> Reddit API
+Reddit API
+
+> Connect to Reddit
+Reddit'e bağlan
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+Reddit, 31 Ekim 2026'da resmi Developer Platform'unda kayıtlı olmayan tüm API uygulamalarını kapattı. Kişilerin kendileri için oluşturduğu uygulamalar artık çalışmıyor ve yenisini oluşturamazsın. Faden, senin sağladığın bir client ID kullanır. Bu ID yalnızca bu cihazda saklanır.
+
+> Where to get one
+Nereden alınır
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+RedReader'ın client ID'si Reddit tarafından hâlâ destekleniyor, yani onu kullanabilirsin.
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Boost for Reddit'in API kurulum rehberini izle (bağlantı aşağıda).
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. RedReader'a bir kez giriş yap. Reddit sana "App ID: …" içeren bir e-posta gönderir.
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. O satırın tamamını aşağıya yapıştır. Varsayılan yönlendirme URI'sini ve user agent'ı değiştirme.
+
+> Open the API setup guide
+API kurulum rehberini aç
+
+> Client ID
+Client ID
+
+> That doesn't look like a client ID
+Bu bir client ID'ye benzemiyor
+
+> Will use: {0}
+Kullanılacak: {0}
+
+> Redirect URI
+Yönlendirme URI'si
+
+> Must match the app the client ID belongs to exactly
+Client ID'nin ait olduğu uygulamayla birebir eşleşmeli
+
+> User agent
+User agent
+
+> Save
+Kaydet
+
+> Debug: browse bundled demo data instead
+Hata ayıklama: bunun yerine dahili demo verilerine göz at
+
+## Media
+
+> Image resolution: {0}x{1}
+Görsel çözünürlüğü: {0}x{1}
+
+> File size: {0}
+Dosya boyutu: {0}
+
+> Download
+İndir
+
+> Couldn't load image
+Görsel yüklenemedi
+
+> Comments
+Yorumlar
+
+> Open in browser
+Tarayıcıda aç
+
+> Link copied
+Bağlantı kopyalandı
+
+> Share image file
+Görsel dosyasını paylaş
+
+> Share video file
+Video dosyasını paylaş
+
+> Share link
+Bağlantıyı paylaş
+
+> Copy link
+Bağlantıyı kopyala
+
+> Saving needs storage access
+Kaydetmek için depolama erişimi gerekiyor
+
+> Couldn't reach {0}
+Ulaşılamadı: {0}
+
+> This Streamable clip was removed
+Bu Streamable klibi kaldırılmış
+
+> Streamable sent no video
+Streamable video göndermedi
+
+> Streamable is still processing this clip
+Streamable bu klibi hâlâ işliyor
+
+> Can't play this video ({0})
+Bu video oynatılamıyor ({0})
+
+> Restart
+Yeniden başlat
+
+> Pause
+Duraklat
+
+> Play
+Oynat
+
+> Unmute
+Sesi aç
+
+> Mute
+Sesi kapat
+
+> More
+Daha fazla
+
+> Slower
+Daha yavaş
+
+> Faster
+Daha hızlı
+
+>> {0} messages
+{0} mesaj
+{0} mesaj
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+Kaydedilmiş bir çökme raporu yok.
+
+> Faden crashed
+Faden çöktü
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+Lütfen bu raporu geliştiriciye gönder (aşağıdaki Paylaş veya Kopyala). Neyin ters gittiğini gösteriyor.
+
+> Copied
+Kopyalandı
+
+> Faden crash report
+Faden çökme raporu
+
+> Share crash report
+Çökme raporunu paylaş
+
+> Reopen
+Yeniden aç
+
+> Best
+En iyi
+
+> Hot
+Gündemde
+
+> New
+Yeni
+
+> Rising
+Yükselen
+
+> Top
+En çok oy
+
+> Controversial
+Tartışmalı
+
+> Hour
+Saat
+
+> Day
+Gün
+
+> Week
+Hafta
+
+> Month
+Ay
+
+> Year
+Yıl
+
+> Overview
+Genel bakış
+
+> Submitted
+Gönderiler
+
+> Upvoted
+Olumlu oy verilenler
+
+> Downvoted
+Olumsuz oy verilenler
+
+> Saved
+Kaydedilenler
+
+> Hidden
+Gizlenenler
+
+> Top: this week
+En çok oy: bu hafta
+
+> Top: all time
+En çok oy: tüm zamanlar
+
+> Unread
+Okunmamış
+
+> DMs
+DM'ler
+
+> Sent
+Gönderilen
+
+> Comment replies
+Yorum yanıtları
+
+> Post replies
+Gönderi yanıtları
+
+> Mentions
+Bahsedilmeler
+
+> Mod
+Mod
+
+> Mod unread
+Mod okunmamış
+
+> Relevance
+Alaka düzeyi
+
+> Search
+Ara
+
+> Subreddit
+Subreddit
+
+> Community, e.g. pics
+Topluluk, ör. pics
+
+> Custom feed
+Özel akış
+
+> Multireddit, e.g. username/feedname
+Multireddit, ör. kullanıcıadı/akışadı
+
+> Profile
+Profil
+
+> Username
+Kullanıcı adı
+
+> Domain
+Alan adı
+
+> Domain, e.g. imgur.com
+Alan adı, ör. imgur.com
+
+> Old
+Eski
+
+> Q&A
+S&C
+
+> Modqueue
+Mod kuyruğu
+
+> Reports
+Şikâyetler
+
+> Spam
+Spam
+
+> Edited
+Düzenlenenler
+
+> Unmoderated
+Moderasyonsuz
+
+> In progress
+Devam ediyor
+
+> Favorites
+Favoriler
+
+> Feeds
+Akışlar
+
+> Custom feeds
+Özel akışlar
+
+> Subscriptions
+Abonelikler
+
+> Follows
+Takip ettiklerin
+
+> Moderated
+Yönetilenler
+
+> Most visited
+En çok ziyaret edilenler
+
+> Downloading…
+İndiriliyor…
+
+> Saved to {0}
+Şuraya kaydedildi: {0}
+
+> Download failed: {0}
+İndirme başarısız: {0}
+
+> Getting the file ready…
+Dosya hazırlanıyor…
+
+> Couldn't share the file: {0}
+Dosya paylaşılamadı: {0}
+
+> no video in the DASH playlist
+DASH oynatma listesinde video yok
+
+> couldn't create the file
+dosya oluşturulamadı
+
+> couldn't open the file
+dosya açılamadı
+
+> This RedGifs clip was removed
+Bu RedGifs klibi kaldırılmış
+
+> RedGifs sent no video
+RedGifs video göndermedi
+
+> RedGifs sent no token
+RedGifs token göndermedi
+
+> Reddit API isn't set up yet
+Reddit API henüz ayarlanmadı
+
+> Reddit didn't return a refresh token
+Reddit bir yenileme token'ı döndürmedi
+
+> Couldn't read the account name
+Hesap adı okunamadı
+
+> Reddit didn't offer an upload
+Reddit bir yükleme sunmadı
+
+> Reddit's upload form had no key
+Reddit'in yükleme formunda anahtar yoktu
+
+> Image upload failed ({0})
+Görsel yüklenemedi ({0})
+
+> Reddit didn't return an access token
+Reddit bir erişim token'ı döndürmedi
+
+> u/{0} isn't signed in any more
+u/{0} artık oturum açmış değil
+
+> Demo data is only bundled in debug builds
+Demo veriler yalnızca hata ayıklama sürümlerinde bulunur
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit girişi reddetti (401). Tekrar giriş yapmayı dene.
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit isteği reddetti (403). İçerik özel, karantinada ya da bu client ID için engellenmiş olabilir.
+
+> Not found (404).
+Bulunamadı (404).
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Reddit'in istek sınırına takıldın (429). Bir dakika yavaşla.
+
+> Reddit is having trouble ({0}).
+Reddit'te sorun var ({0}).
+
+> Request failed ({0}).
+İstek başarısız ({0}).
+
+> Login expired or was revoked. Log in again.
+Oturumun süresi doldu veya iptal edildi. Tekrar giriş yap.
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit client ID'yi reddetti. Ayarlar'dan kontrol et.
+
+> Couldn't get a Reddit token ({0}).
+Reddit token'ı alınamadı ({0}).
+
+> No user data
+Kullanıcı verisi yok
+
+> Reddit didn't return the new post
+Reddit yeni gönderiyi döndürmedi
+
+> Reddit didn't return the conversation
+Reddit konuşmayı döndürmedi
+
+> Comment page has no post
+Yorum sayfasında gönderi yok
+
+> r/{0} has no wiki page "{1}"
+r/{0} topluluğunda "{1}" adlı wiki sayfası yok
+
+> No info for r/{0}
+r/{0} hakkında bilgi yok
+
+> New messages and replies in your inbox
+Gelen kutundaki yeni mesajlar ve yanıtlar
+
+> Reply to u/{0}
+u/{0} kullanıcısına yanıt ver
+
+> Mark read
+Okundu işaretle
+
+> Reply sent
+Yanıt gönderildi
+
+> Marked read
+Okundu olarak işaretlendi
+
+> Couldn't reach Reddit: {0}
+Reddit'e ulaşılamadı: {0}
+
+> Watched posts
+İzlenen gönderiler
+
+> New comments on posts you watch
+İzlediğin gönderilerdeki yeni yorumlar
+
+> Watched communities
+İzlenen topluluklar
+
+> New posts in communities you watch
+İzlediğin topluluklardaki yeni gönderiler
+
+> Stop watching
+İzlemeyi bırak
+
+> Stopped watching r/{0}
+r/{0} artık izlenmiyor
+
+> Stopped watching the post
+Gönderi artık izlenmiyor
+
+> Reported
+Şikâyet edildi
+
+> Couldn't report: {0}
+Şikâyet edilemedi: {0}
+
+> couldn't save a copy of the current data
+mevcut verilerin bir kopyası kaydedilemedi
+
+> Text-to-speech isn't available
+Metin okuma kullanılamıyor
+
+>> {0} new comments
+{0} yeni yorum
+{0} yeni yorum
+
+> Offline – showing saved copy
+Çevrimdışı – kayıtlı kopya gösteriliyor
+
+> Add r/{0} to a multi
+r/{0} topluluğunu bir multi'ye ekle
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+Henüz özel akışın yok. Keşfet › Özel akışlar bölümünden bir tane oluştur, sonra buradan topluluk ekle.
+
+> Removed from {0}
+Şuradan kaldırıldı: {0}
+
+> Added to {0}
+Şuraya eklendi: {0}
+
+> Couldn't change the feed
+Akış değiştirilemedi
+
+> Couldn't load your custom feeds: {0}
+Özel akışların yüklenemedi: {0}
+
+> Flair cleared
+Flair kaldırıldı
+
+> Flair set
+Flair ayarlandı
+
+> Couldn't set the flair
+Flair ayarlanamadı
+
+> Edit flair
+Flair'i düzenle
+
+> Log in to edit your flair
+Flair'ini düzenlemek için giriş yap
+
+> r/{0} doesn't let you pick a flair
+r/{0} topluluğunda flair seçemezsin
+
+> Watching r/{0}: you'll get a notification for each new post
+r/{0} izleniyor: her yeni gönderi için bildirim alacaksın
+
+> Allow notifications to watch communities
+Toplulukları izlemek için bildirimlere izin ver
+
+> Back to {0}
+Geri dön: {0}
+
+> Pages
+Sayfalar
+
+> Contents
+İçindekiler
+
+> Couldn't load the wiki: {0}
+Wiki yüklenemedi: {0}
+
+> Post flairs
+Gönderi flair'leri
+
+> r/{0} has no post flairs
+r/{0} topluluğunda gönderi flair'i yok
+
+> Couldn't load post flairs: {0}
+Gönderi flair'leri yüklenemedi: {0}
+
+> Rules
+Kurallar
+
+> r/{0} has no rules listed
+r/{0} topluluğunda listelenmiş kural yok
+
+> Couldn't load the rules: {0}
+Kurallar yüklenemedi: {0}
+
+> Moderators
+Moderatörler
+
+> Couldn't load the moderators: {0}
+Moderatörler yüklenemedi: {0}
+
+> No comments here
+Burada yorum yok
+
+> No posts here
+Burada gönderi yok
+
+> Settings
+Ayarlar
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+Şimdilik şuna göre sıralandı: {0}. Sıralamaları korumak için "Yeni sıralamayı korumayı sor" seçeneğini aç.
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+Bir daha sorulmayacak. Ayarlar › Gönderi seçenekleri › "Yeni sıralamayı korumayı sor" ile tekrar açabilirsin.
+
+> Always use {0}?
+Her zaman {0} kullanılsın mı?
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+Bundan sonra {0} şu sıralamayla açılsın: {1}. Bu yalnızca bir kez sorulur; soruyu Ayarlar › Gönderi seçenekleri bölümünden tekrar açabilirsin.
+
+> Always
+Her zaman
+
+> Just this time
+Yalnızca bu sefer
+
+> Joined
+Katıldın
+
+> Join
+Katıl
+
+> Wiki
+Wiki
+
+> Flairs
+Flair'ler
+
+> Watching
+İzleniyor
+
+> Watch
+İzle
+
+> Change view
+Görünümü değiştir
+
+> Random
+Rastgele
+
+> [score hidden]
+[puan gizli]
+
+> Subreddit sort
+Subreddit sıralaması
+
+> Customize view
+Görünümü özelleştir
+
+> Couldn't load community info: {0}
+Topluluk bilgisi yüklenemedi: {0}
+
+> Couldn't update subscription: {0}
+Abonelik güncellenemedi: {0}
+
+> Moderator
+Moderatör
+
+> Nothing in {0}
+Burada bir şey yok: {0}
+
+> Approve
+Onayla
+
+> Remove
+Kaldır
+
+> Name
+Ad
+
+> Delete {0}?
+{0} silinsin mi?
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+Özel akış Reddit hesabından silinir. İçindeki topluluklara üyeliğin devam eder.
+
+> Delete
+Sil
+
+> Couldn't add r/{0}: {1}
+r/{0} eklenemedi: {1}
+
+> Couldn't remove r/{0}: {1}
+r/{0} kaldırılamadı: {1}
+
+> Add a community
+Topluluk ekle
+
+> Add
+Ekle
+
+> No communities yet
+Henüz topluluk yok
+
+> Remove r/{0}
+r/{0} kaldır
+
+> View wiki
+Wiki'yi görüntüle
+
+> Filter by flair
+Flair'e göre filtrele
+
+> View rules
+Kuralları görüntüle
+
+> Add to multi
+Multi'ye ekle
+
+> Message mods
+Modlara mesaj gönder
+
+> View mods
+Modları görüntüle
+
+> Mod tools
+Mod araçları
+
+> Favorite
+Favorilere ekle
+
+> Switch feed
+Akışı değiştir
+
+> This sub has no posts
+Bu toplulukta gönderi yok
+
+> Gallery
+Galeri
+
+> Play video
+Videoyu oynat
+
+> Open link
+Bağlantıyı aç
+
+> Upvote
+Olumlu oy
+
+> Downvote
+Olumsuz oy
+
+> Unsave
+Kaydetmeyi kaldır
+
+> Post options
+Gönderi seçenekleri
+
+> Hide read
+Okunanları gizle
+
+> Submit
+Gönderi paylaş
+
+> YouTube video
+YouTube videosu
+
+> Dark mode
+Karanlık mod
+
+> Swipe mode
+Kaydırma modu
+
+> Refresh
+Yenile
+
+> Dark overlay
+Karartma katmanı
+
+> Data saving
+Veri tasarrufu
+
+> Explore
+Keşfet
+
+> Filters
+Filtreler
+
+> Random nsfw
+Rastgele NSFW
+
+> Recently viewed
+Son görüntülenenler
+
+> Scroll to top
+Başa dön
+
+> Toggle account
+Hesap değiştir
+
+> Watched
+İzlenenler
+
+> Switched to u/{0}
+u/{0} hesabına geçildi
+
+> Switch to u/{0}
+u/{0} hesabına geç
+
+> More actions
+Diğer işlemler
+
+> Posts
+Gönderiler
+
+> More actions options
+Diğer işlemler seçenekleri
+
+> Action visibility
+İşlem görünürlüğü
+
+> Show all actions
+Tüm işlemleri göster
+
+> Anonymous
+Anonim
+
+> Accounts
+Hesaplar
+
+> Account
+Hesap
+
+> Log out
+Çıkış yap
+
+> Add account
+Hesap ekle
+
+> Log out u/{0}?
+u/{0} hesabından çıkış yapılsın mı?
+
+> Faden forgets this account on this device.
+Faden bu hesabı bu cihazda unutur.
+
+> that name is taken
+bu ad zaten alınmış
+
+> Recently searched & visited
+Son aranan ve ziyaret edilenler
+
+> New custom feed
+Yeni özel akış
+
+> Create
+Oluştur
+
+> Couldn't create {0}
+Oluşturulamadı: {0}
+
+> Rename custom feed
+Özel akışı yeniden adlandır
+
+> Rename
+Yeniden adlandır
+
+> Couldn't rename {0}
+Yeniden adlandırılamadı: {0}
+
+> Couldn't delete {0}
+Silinemedi: {0}
+
+> Deleted {0}
+Silindi: {0}
+
+> Search all
+Tümünde ara
+
+> Search r/{0}
+r/{0} içinde ara
+
+> Subscribed
+Abone olunanlar
+
+> Suggested subreddit results
+Önerilen subreddit sonuçları
+
+> Search all subs
+Tüm topluluklarda ara
+
+> {0} subs
+{0} abonelik
+
+> Actions
+İşlemler
+
+> Open u/{0}
+u/{0} profilini aç
+
+> Open r/{0}
+r/{0} aç
+
+> Collapse {0}
+Daralt: {0}
+
+> Expand {0}
+Genişlet: {0}
+
+> Default
+Varsayılan
+
+> Empty
+Boş
+
+> Options for {0}
+Seçenekler: {0}
+
+> Unfavorite
+Favorilerden çıkar
+
+> Set as default
+Varsayılan yap
+
+> Manage communities
+Toplulukları yönet
+
+> Move up
+Yukarı taşı
+
+> Move down
+Aşağı taşı
+
+> Unsubscribe
+Abonelikten çık
+
+> Reset viewed
+Ziyaretleri sıfırla
+
+> "{0}"
+"{0}"
+
+> "{0}" in /r/{1}
+"{0}" · /r/{1}
+
+> Explore options
+Keşfet seçenekleri
+
+> Show {0}
+Göster: {0}
+
+> Duplicate favorites
+Favorileri aboneliklerde de göster
+
+> Reload subscriptions
+Abonelikleri yeniden yükle
+
+> Clear search history
+Arama geçmişini temizle
+
+> Clear most visited
+En çok ziyaret edilenleri temizle
+
+> Search...
+Ara...
+
+> Clear
+Temizle
+
+> Faden was updated
+Faden güncellendi
+
+> Nothing listed for this version.
+Bu sürüm için listelenen bir şey yok.
+
+> Version {0}
+Sürüm {0}
+
+> OK
+Tamam
+
+> View release
+Sürümü görüntüle
+
+> Faden {0} is out
+Faden {0} çıktı
+
+> A new version is available on GitHub.
+GitHub'da yeni bir sürüm mevcut.
+
+> What's new:
+Yenilikler:
+
+> Later
+Sonra
+
+> Search Reddit
+Reddit'te ara
+
+> Communities
+Topluluklar
+
+> Search for posts
+Gönderi ara
+
+> No posts found
+Gönderi bulunamadı
+
+> Options
+Seçenekler
+
+> Only in r/{0}
+Yalnızca r/{0} içinde
+
+> Search for communities
+Topluluk ara
+
+> No communities found
+Topluluk bulunamadı
+
+> Subreddit name
+Subreddit adı
+
+> username/feedname
+kullanıcıadı/akışadı
+
+> Search subs
+Topluluk ara
+
+> Search communities
+Topluluklarda ara
+
+> example.com
+ornek.com
+
+> Edit current
+Mevcut aramayı düzenle
+
+> Change
+Değiştir
+
+> No app can open {0}
+{0} açabilecek uygulama yok
+
+> Show posts with this flair
+Bu flair'e sahip gönderileri göster
+
+> Couldn't find a random community
+Rastgele bir topluluk bulunamadı
+
+> Finding a random community…
+Rastgele bir topluluk aranıyor…
+
+> Next random
+Sonraki rastgele
+
+> Nothing here yet
+Burada henüz bir şey yok
+
+> You've reached the end
+Sona ulaştın
+
+> Couldn't load this
+Bu yüklenemedi
+
+> Something went wrong
+Bir şeyler ters gitti
+
+> Log in first
+Önce giriş yap
+
+> Vote failed: {0}
+Oy verilemedi: {0}
+
+> Save failed: {0}
+Kaydedilemedi: {0}
+
+> Post hidden
+Gönderi gizlendi
+
+> Hide failed: {0}
+Gizlenemedi: {0}
+
+> Delete failed: {0}
+Silinemedi: {0}
+
+> Exit Faden?
+Faden'den çıkılsın mı?
+
+> Don't ask again
+Bir daha sorma
+
+> Exit
+Çık
+
+>> {0} points
+{0} puan
+{0} puan
+
+>> {0} comments
+{0} yorum
+{0} yorum
+
+>> {0} members
+{0} üye
+{0} üye
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+Gönderi
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · Canlı
+
+> Search comments
+Yorumlarda ara
+
+> Sort comments
+Yorumları sırala
+
+> Comment actions
+Yorum işlemleri
+
+> Previous comment
+Önceki yorum
+
+> Next comment
+Sonraki yorum
+
+> Reply to post
+Gönderiye yanıt ver
+
+> Viewing a single thread
+Tek bir yorum dizisi görüntüleniyor
+
+> View all comments
+Tüm yorumları gör
+
+> No comments yet
+Henüz yorum yok
+
+> Comments ({0})
+Yorumlar ({0})
+
+## Comment actions sheet
+
+> Collapse all
+Tümünü daralt
+
+> Recents
+Son görüntülenenler
+
+> Sports mode
+Spor modu
+
+> Read aloud
+Sesli oku
+
+> Other discussions
+Diğer tartışmalar
+
+> View images
+Görselleri gör
+
+> Translate
+Çevir
+
+> Couldn't load r/{0}: {1}
+r/{0} yüklenemedi: {1}
+
+## Post header
+
+> {0}% upvoted
+%{0} olumlu oy
+
+## Comments
+
+> [pinned]
+[sabitlendi]
+
+> Pinned
+Sabitlendi
+
+> Go to parent
+Üst yoruma git
+
+> Comment options
+Yorum seçenekleri
+
+> Continue this thread
+Bu diziye devam et
+
+> View more ({0})
+Daha fazla gör ({0})
+
+> Comment sort
+Yorum sıralaması
+
+> Copy
+Kopyala
+
+> Copy text
+Metni kopyala
+
+> Copy permalink
+Kalıcı bağlantıyı kopyala
+
+> Copy username
+Kullanıcı adını kopyala
+
+> Select text
+Metin seç
+
+> Copy...
+Kopyala...
+
+> Report
+Şikâyet et
+
+> Stop reading
+Okumayı durdur
+
+> Done
+Bitti
+
+> Delete comment?
+Yorum silinsin mi?
+
+> No matching comments
+Eşleşen yorum yok
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+Spor modu · her {0} sn'de yeni yorumlar
+
+> Refresh now
+Şimdi yenile
+
+> Stop sports mode
+Spor modunu kapat
+
+> Reading {0} of {1}
+Okunuyor: {0}/{1}
+
+> Previous
+Önceki
+
+> Next
+Sonraki
+
+> Reader options
+Okuyucu seçenekleri
+
+> Read replies
+Yanıtları oku
+
+> Speed
+Hız
+
+> No recently viewed posts
+Son görüntülenen gönderi yok
+
+> u/{0} · reply
+u/{0} · yanıt
+
+> {0} replies.
+{0} yanıtlıyor.
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+Yanıtlar yüklenemedi: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+İzleniyor: yeni yorumlar geldiğinde bildirim alacaksın
+
+> Allow notifications to watch posts
+Gönderileri izlemek için bildirimlere izin ver
+
+> Include title
+Başlığı ekle
+
+> Post preview
+Gönderi önizlemesi
+
+> Image file
+Görsel dosyası
+
+> Video file
+Video dosyası
+
+> Post comments
+Gönderi yorumları
+
+> Copy title
+Başlığı kopyala
+
+> Filter
+Filtrele
+
+> Filter /r/{0}
+/r/{0} filtrele
+
+> Filtered r/{0}
+r/{0} filtrelendi
+
+> Filter /u/{0}
+/u/{0} filtrele
+
+> Filtered u/{0}
+u/{0} filtrelendi
+
+> Filter flair ({0})
+Flair'i filtrele ({0})
+
+> Filtered flair {0}
+Flair filtrelendi: {0}
+
+> Filter domain ({0})
+Alan adını filtrele ({0})
+
+> Filtered {0}
+Filtrelendi: {0}
+
+> Hide
+Gizle
+
+> Mark as read
+Okundu olarak işaretle
+
+> Share as…
+Şu şekilde paylaş…
+
+> Stopped watching
+İzleme bırakıldı
+
+> Explore domain ({0})
+Alan adını keşfet ({0})
+
+> Filter...
+Filtrele...
+
+> Add r/{0} to multi...
+r/{0} topluluğunu multi'ye ekle...
+
+> Delete post?
+Gönderi silinsin mi?
+
+> This can't be undone.
+Bu işlem geri alınamaz.
+
+## Post layouts
+
+> Collapse
+Daralt
+
+> Expand
+Genişlet
+
+> [locked]
+[kilitli]
+
+> Locked
+Kilitlendi
+
+> [you]
+[sen]
+
+> * (last edited {0})
+* (son düzenleme {0})
+
+> Admin
+Admin
+
+> You
+Sen
+
+> Video
+Video
+
+> [spoiler]
+[spoiler]
+
+## Format: feed names and relative times
+
+> Frontpage
+Ana sayfa
+
+> Popular
+Popüler
+
+> just now
+şimdi
+
+> {0}m
+{0} dk
+
+> {0}h
+{0} sa
+
+> {0}d
+{0} g
+
+> {0}mo
+{0} ay
+
+> {0}y
+{0} y
+
+## Reporting and user tags
+
+> Report reasons
+Şikâyet nedenleri
+
+> Couldn't load r/{0}'s rules: {1}
+r/{0} kuralları yüklenemedi: {1}
+
+> Other
+Diğer
+
+> Report this comment?
+Bu yorum şikâyet edilsin mi?
+
+> Report this post?
+Bu gönderi şikâyet edilsin mi?
+
+> Reason
+Neden
+
+> Tag u/{0}
+u/{0} kullanıcısını etiketle
+
+> Tag
+Etiket
+
+> Tag name must not be empty.
+Etiket adı boş olamaz.
+
+> Tag color {0}
+Etiket rengi {0}
+
+> Default tag color
+Varsayılan etiket rengi
+
+> Tag added: {0}
+Etiket eklendi: {0}
+
+> Tag removed
+Etiket kaldırıldı
+
+> Remove tag
+Etiketi kaldır
+
+## Crossposts
+
+> crossposted from r/{0}
+r/{0} topluluğundan crosspost
+
+> Crossposted from r/{0}
+r/{0} topluluğundan crosspost edildi
+
+> by u/{0} · see the original comments
+u/{0} tarafından · orijinal yorumları gör
+
+> Open the original post
+Orijinal gönderiyi aç
+
+## Polls
+
+> Poll
+Anket
+
+> Voting closed
+Oylama kapandı
+
+> Voting ends in {0}
+Oylamanın bitmesine: {0}
+
+> Vote on reddit.com
+reddit.com'da oy ver
+
+> Your vote
+Senin oyun
+
+## Reminders
+
+> Remind me
+Hatırlat
+
+> Remind me...
+Hatırlat...
+
+> Reminder
+Hatırlatıcı
+
+> Reminders
+Hatırlatıcılar
+
+> Posts you asked to be reminded of
+Hatırlatılmasını istediğin gönderiler
+
+> Cancel reminder
+Hatırlatıcıyı iptal et
+
+> Reminder canceled
+Hatırlatıcı iptal edildi
+
+> Reminder in {0}
+Hatırlatıcı: {0} sonra
+
+> Reminder set: {0}
+Hatırlatıcı ayarlandı: {0}
+
+> In 1 hour
+1 saat sonra
+
+> In 3 hours
+3 saat sonra
+
+> Tomorrow
+Yarın
+
+> In 3 days
+3 gün sonra
+
+> In a week
+Bir hafta sonra
+
+## Labels on saved posts and comments
+
+> Labels
+Etiketler
+
+> Labels...
+Etiketler...
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+Etiketler, kaydettiğin gönderileri ve yorumları klasörler gibi düzenler. Yalnızca bu telefonda kalır.
+
+> New label
+Yeni etiket
+
+> Add label
+Etiket ekle
+
+> All labels
+Tüm etiketler
+
+> Nothing saved with this label
+Bu etiketle kaydedilmiş bir şey yok
+
+## Launcher shortcuts
+
+> New post
+Yeni gönderi
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+Moderasyon...
+
+> Moderate r/{0}
+r/{0} moderasyonu
+
+> Remove as spam
+Spam olarak kaldır
+
+> Lock
+Kilitle
+
+> Unlock
+Kilidi aç
+
+> Sticky
+Sabitle
+
+> Unsticky
+Sabitlemeyi kaldır
+
+> Sticky (slot 1)
+Sabitle (1. sıra)
+
+> Sticky (slot 2)
+Sabitle (2. sıra)
+
+> Distinguish as mod
+Mod olarak belirt
+
+> Undistinguish
+Mod belirtecini kaldır
+
+> Mark NSFW
+NSFW olarak işaretle
+
+> Unmark NSFW
+NSFW işaretini kaldır
+
+> Mark as spoiler
+Spoiler olarak işaretle
+
+> Unmark spoiler
+Spoiler işaretini kaldır
+
+> Ignore reports
+Şikâyetleri yok say
+
+> Unignore reports
+Şikâyetleri yeniden dikkate al
+
+> Ban u/{0}...
+u/{0} kullanıcısını yasakla...
+
+> Mute u/{0}
+u/{0} kullanıcısını sustur
+
+> Mute u/{0}?
+u/{0} susturulsun mu?
+
+> They won't be able to message r/{0}'s moderators for a while.
+Bu kişi bir süre r/{0} moderatörlerine mesaj gönderemez.
+
+> Ban u/{0} from r/{1}
+u/{0} kullanıcısını r/{1} topluluğundan yasakla
+
+> Length
+Süre
+
+> Permanent
+Kalıcı
+
+> 1 day
+1 gün
+
+> {0} days
+{0} gün
+
+> Reason (seen by mods)
+Neden (yalnızca modlar görür)
+
+> Message to u/{0} (optional)
+u/{0} kullanıcısına mesaj (isteğe bağlı)
+
+> Ban
+Yasakla
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+Onaylandı
+
+> Removed
+Kaldırıldı
+
+> Removed as spam
+Spam olarak kaldırıldı
+
+> Unlocked
+Kilit açıldı
+
+> Marked NSFW
+NSFW olarak işaretlendi
+
+> Unmarked NSFW
+NSFW işareti kaldırıldı
+
+> Marked as spoiler
+Spoiler olarak işaretlendi
+
+> Unmarked spoiler
+Spoiler işareti kaldırıldı
+
+> Ignoring reports
+Şikâyetler yok sayılıyor
+
+> Reports back on
+Şikâyetler yeniden açık
+
+> Stickied
+Sabitlendi
+
+> Unstickied
+Sabitleme kaldırıldı
+
+> Distinguished
+Mod olarak belirtildi
+
+> Undistinguished
+Mod belirteci kaldırıldı
+
+> Moderation failed: {0}
+Moderasyon başarısız: {0}
+
+> Banned u/{0}
+u/{0} yasaklandı
+
+> Couldn't ban: {0}
+Yasaklanamadı: {0}
+
+> Muted u/{0}
+u/{0} susturuldu
+
+> Couldn't mute: {0}
+Susturulamadı: {0}
+
+>> {0} votes
+{0} oy
+{0} oy
+
+> Language
+Dil
+
+> System default
+Sistem varsayılanı
+
+> AI-translated
+Yapay zekâ çevirisi
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+Bu çeviri yapay zekâ tarafından yapıldı ve bir insan tarafından kontrol edilmedi; bu yüzden bazı kısımlar hatalı olabilir veya tuhaf görünebilir.
+
+## Settings screen and search
+
+> Search settings
+Ayarlarda ara
+
+> Recent searches
+Son aramalar
+
+> No settings match "{0}"
+"{0}" ile eşleşen ayar yok
+
+> Navigation
+Gezinme
+
+> Drawer navigation
+Yan menü ile gezinme
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+Avatarından açılan bir yan menü alt çubuğun yerini alır
+
+> Confirm exit
+Çıkışı onayla
+
+> Ask before back closes the app
+Geri tuşu uygulamayı kapatmadan önce sor
+
+> Gestures
+Hareketler
+
+> Slide to go back
+Geri gitmek için kaydır
+
+> Drag a page to the right to close it
+Bir sayfayı kapatmak için sağa sürükle
+
+> Fonts
+Yazı tipleri
+
+> Default search scope
+Varsayılan arama kapsamı
+
+> All of Reddit
+Tüm Reddit
+
+> Current community
+Mevcut topluluk
+
+> Typeface
+Yazı tipi
+
+> Base font size
+Temel yazı boyutu
+
+> Tablet mode
+Tablet modu
+
+> On wide screens, a navigation rail replaces the bottom bar
+Geniş ekranlarda alt çubuğun yerini bir yan gezinme çubuğu alır
+
+> Navigation on the right
+Gezinme sağda
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+Katlanabilir telefonun iç ekranı gibi geniş ekranlarda, tek elle kullanım için alt çubuğu sağ kenara taşı
+
+> Dual pane (landscape)
+Çift panel (yatay)
+
+> Show comments next to posts in landscape
+Yatay modda yorumları gönderilerin yanında göster
+
+> Dual pane (portrait)
+Çift panel (dikey)
+
+> The same in portrait, on wide screens
+Geniş ekranlarda dikey modda da aynısı
+
+> Tabbed comments
+Sekmeli yorumlar
+
+> Show a post and its comments as tabs
+Gönderiyi ve yorumlarını sekmeler halinde göster
+
+> Material You colors
+Material You renkleri
+
+> Use your wallpaper's colors
+Duvar kâğıdının renklerini kullan
+
+> Theme color
+Tema rengi
+
+> Extra colorful
+Ekstra renkli
+
+> Tint backgrounds and cards with the accent too
+Arka planları ve kartları da vurgu rengiyle renklendir
+
+> Saved themes
+Kayıtlı temalar
+
+> Preview, save, share and load themes
+Temaları önizle, kaydet, paylaş ve yükle
+
+> Theme
+Tema
+
+> Default post layout
+Varsayılan gönderi düzeni
+
+> All layouts
+Tüm düzenler
+
+> Post media preview size
+Gönderi medya önizleme boyutu
+
+> Show user flair
+Kullanıcı flair'ini göster
+
+> Show profile pictures
+Profil resimlerini göster
+
+> Authors' avatars in comment headers
+Yorum başlıklarında yazarların avatarları
+
+> Mark new comments
+Yeni yorumları işaretle
+
+> Label comments posted since you last opened the thread
+Gönderiyi son açışından beri gelen yorumları işaretle
+
+> Hide AutoMod comments
+AutoMod yorumlarını gizle
+
+> And the replies to them
+Ve onlara verilen yanıtları
+
+> Live comments refresh rate
+Canlı yorum yenileme sıklığı
+
+> NSFW posts
+NSFW gönderiler
+
+> Blur NSFW only on Frontpage, Popular & All
+NSFW'yi yalnızca Ana sayfa, Popüler ve Tümü'nde bulanıklaştır
+
+> Double tap to open NSFW posts
+NSFW gönderileri çift dokunarak aç
+
+> On Frontpage, Popular & All
+Ana sayfa, Popüler ve Tümü'nde
+
+> Double tap to open NSFW posts is on: tap twice quickly
+NSFW gönderileri çift dokunarak açma açık: hızlıca iki kez dokun
+
+> Show NSFW previews unblurred everywhere else
+NSFW önizlemelerini diğer her yerde bulanıklaştırmadan göster
+
+> Blur spoiler previews
+Spoiler önizlemelerini bulanıklaştır
+
+> Show post flair
+Gönderi flair'ini göster
+
+> Flair chips on posts in feeds
+Akışlardaki gönderilerde flair etiketleri
+
+> Show post author
+Gönderi sahibini göster
+
+> In feeds
+Akışlarda
+
+> Display short scores
+Kısa puanları göster
+
+> 10.6k instead of 10,600
+10.600 yerine 10,6k
+
+> Ask to keep a new sort
+Yeni sıralamayı korumayı sor
+
+> When you change a feed's sort, ask whether to always open it that way
+Bir akışın sıralamasını değiştirdiğinde, her zaman öyle açılıp açılmayacağını sor
+
+> Swipe actions
+Kaydırma işlemleri
+
+> Swipe posts
+Gönderileri kaydır
+
+> Drag a post left; drag further for the next action
+Bir gönderiyi sola sürükle; sonraki işlem için daha fazla sürükle
+
+> Default comment sort
+Varsayılan yorum sıralaması
+
+> Collapse all threads by default
+Tüm yorum dizilerini varsayılan olarak daralt
+
+> The first time you open a post
+Bir gönderiyi ilk açtığında
+
+> Initial comment count
+Başlangıçtaki yorum sayısı
+
+> Tap to collapse
+Daraltmak için dokun
+
+> Tap a comment to collapse it; hold it for options
+Daraltmak için bir yoruma dokun; seçenekler için basılı tut
+
+> Hold a comment to collapse it; tap it for options
+Daraltmak için bir yorumu basılı tut; seçenekler için dokun
+
+> Comment navigation buttons
+Yorum gezinme düğmeleri
+
+> Jump between top-level comments
+Üst düzey yorumlar arasında atla
+
+> Volume key navigation
+Ses tuşlarıyla gezinme
+
+> Volume buttons jump between top-level comments
+Ses tuşları üst düzey yorumlar arasında atlar
+
+> Remember comment position
+Yorum konumunu hatırla
+
+> Reopen posts where you left off, threads folded as you left them
+Gönderileri kaldığın yerden, dizileri bıraktığın gibi daraltılmış halde aç
+
+> Swipe comments
+Yorumları kaydır
+
+> Drag a comment left; drag further for the next action
+Bir yorumu sola sürükle; sonraki işlem için daha fazla sürükle
+
+> Close images by
+Görselleri kapatma yöntemi
+
+> Single tap
+Tek dokunuş
+
+> Single tap, hold for the bar
+Tek dokunuş, çubuk için basılı tut
+
+> Swiping up or down
+Yukarı veya aşağı kaydırma
+
+> Swipe to close
+Kapatmak için kaydır
+
+> Always show download button
+İndirme düğmesini her zaman göster
+
+> Keep a download button on screen while viewing an image
+Görsel görüntülerken ekranda bir indirme düğmesi tut
+
+> View in feed
+Akışta gör
+
+> Back to settings
+Ayarlara dön
+
+> Fling videos up or down, and images down, to close them
+Kapatmak için videoları yukarı veya aşağı, görselleri aşağı fırlat
+
+> Fling videos up or down to close them
+Kapatmak için videoları yukarı veya aşağı fırlat
+
+> Fling images and videos up or down to close them
+Kapatmak için görselleri ve videoları yukarı veya aşağı fırlat
+
+> Close videos by
+Videoları kapatma yöntemi
+
+> Swiping up or down, or a single tap
+Yukarı veya aşağı kaydırma ya da tek dokunuş
+
+> Hold to preview
+Önizlemek için basılı tut
+
+> Hold a picture in a feed to see it full screen until you let go
+Akıştaki bir görseli bırakana kadar tam ekran görmek için basılı tut
+
+> Unblur NSFW previews
+NSFW önizlemelerinde bulanıklığı kaldır
+
+> Holding a blurred NSFW picture shows it unblurred
+Bulanık bir NSFW görseli basılı tutmak onu net gösterir
+
+> Start videos muted
+Videoları sessiz başlat
+
+> Display seek bar
+İlerleme çubuğunu göster
+
+> Display speed controls
+Hız kontrollerini göster
+
+> Open links in the app
+Bağlantıları uygulamada aç
+
+> Custom Tabs instead of your browser app
+Tarayıcı uygulaman yerine Custom Tabs
+
+> Link cards
+Bağlantı kartları
+
+> Number links and list them under posts and comments
+Bağlantıları numaralandır ve gönderilerle yorumların altında listele
+
+> Pictures in comments
+Yorumlarda görseller
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+GIF'leri ve görselleri, bağlantıları yerine onları paylaşan veya bağlayan yorumların altında göster
+
+> Open Reddit links in Faden
+Reddit bağlantılarını Faden'de aç
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+Diğer uygulamalardaki bağlantıların burada açılması için "Varsayılan olarak aç" altında reddit.com ve redd.it ekle
+
+> Couldn't open the app's link settings
+Uygulamanın bağlantı ayarları açılamadı
+
+> Mark posts as read on scroll
+Kaydırırken gönderileri okundu işaretle
+
+> Posts you scroll past in a feed count as read
+Akışta kaydırıp geçtiğin gönderiler okunmuş sayılır
+
+> Hide read posts
+Okunan gönderileri gizle
+
+> Leave out posts you have already opened when a feed loads
+Akış yüklenirken daha önce açtığın gönderileri gösterme
+
+> Data saving mode
+Veri tasarrufu modu
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+Veri tasarrufu, akıştaki küçük resimleri ve önizlemeleri yüklemez ve Reddit videolarını SD kalitesinde açar
+
+> HD Reddit video quality
+HD Reddit video kalitesi
+
+> Autoplay
+Otomatik oynatma
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+Videolar ve GIF'ler, veri tasarrufu açık değilse Kartlar, Slaytlar ve Kaydırma modunda sessiz olarak tek tek oynar. Görünümü özelleştir bunu her görünüm için değiştirebilir
+
+> As in Data options
+Veri seçeneklerindeki gibi
+
+> Per view: Cards, Slides and Swipe mode
+Görünüme göre: Kartlar, Slaytlar ve Kaydırma modu
+
+> Client ID, redirect URI, user agent
+Client ID, yönlendirme URI'si, user agent
+
+> Version
+Sürüm
+
+> What's new
+Yenilikler
+
+> What changed in each version
+Her sürümde neler değişti
+
+> Check for updates
+Güncellemeleri denetle
+
+> Say when a new version is out on GitHub
+GitHub'da yeni sürüm çıkınca haber ver
+
+> Support Faden
+Faden'i destekle
+
+> Donate on Ko-fi. Faden stays free either way
+Ko-fi üzerinden bağış yap. Faden her durumda ücretsiz kalır
+
+> Submit feedback
+Geri bildirim gönder
+
+> Report a bug or suggest an idea on GitHub
+GitHub'da hata bildir veya fikir öner
+
+> Enjoying Faden?
+Faden'i beğendin mi?
+
+> Don't show this again
+Bunu bir daha gösterme
+
+> Donate
+Bağış yap
+
+> Not now
+Şimdi değil
+
+> Allow notifications to hear about new messages
+Yeni mesajlardan haberdar olmak için bildirimlere izin ver
+
+> Periodically check for new messages
+Yeni mesajları düzenli olarak denetle
+
+> Check now
+Şimdi denetle
+
+> Look for new messages without waiting for the next check
+Sonraki denetimi beklemeden yeni mesajlara bak
+
+> None yet
+Henüz yok
+
+> Tap Watch on a community to get a notification for each new post
+Her yeni gönderi için bildirim almak üzere bir toplulukta İzle'ye dokun
+
+> Look for new posts and comments without waiting for the hourly check
+Saatlik denetimi beklemeden yeni gönderilere ve yorumlara bak
+
+> Checked every hour
+Her saat denetlenir
+
+> Stop watching r/{0}
+İzlemeyi bırak: r/{0}
+
+> r/{0} · new comments are checked every hour
+r/{0} · yeni yorumlar her saat denetlenir
+
+> First swipe action
+Birinci kaydırma işlemi
+
+> Second swipe action
+İkinci kaydırma işlemi
+
+> Third swipe action
+Üçüncü kaydırma işlemi
+
+## Settings categories
+
+> Appearance
+Görünüm
+
+> General
+Genel
+
+> Navigation, gestures, fonts & quick actions
+Gezinme, hareketler, yazı tipleri ve hızlı işlemler
+
+> Tablet
+Tablet
+
+> Theme management
+Tema yönetimi
+
+> Colors, saved themes & sharing
+Renkler, kayıtlı temalar ve paylaşım
+
+> Light, dark or auto, and the dark overlay
+Açık, koyu veya otomatik ve karartma katmanı
+
+> View type
+Görünüm türü
+
+> Customize how posts look
+Gönderilerin görünümünü özelleştir
+
+> Customize how comments look
+Yorumların görünümünü özelleştir
+
+> Content
+İçerik
+
+> NSFW, flair, scores, swipe actions & more
+NSFW, flair, puanlar, kaydırma işlemleri ve daha fazlası
+
+> Sorting, navigation, swipe actions & more
+Sıralama, gezinme, kaydırma işlemleri ve daha fazlası
+
+> Messaging
+Mesajlaşma
+
+> Message checks, watched communities & posts
+Mesaj denetimi, izlenen topluluklar ve gönderiler
+
+> Media
+Medya
+
+> Closing the viewer & video playback
+Görüntüleyiciyi kapatma ve video oynatma
+
+> Link handling
+Bağlantı işleme
+
+> In-app browser & link cards
+Uygulama içi tarayıcı ve bağlantı kartları
+
+> History
+Geçmiş
+
+> Marking as read & hiding read posts
+Okundu işaretleme ve okunan gönderileri gizleme
+
+> Data options
+Veri seçenekleri
+
+> Data saving & video quality
+Veri tasarrufu ve video kalitesi
+
+> Post filters
+Gönderi filtreleri
+
+> Backup
+Yedekleme
+
+> Backup & restore
+Yedekleme ve geri yükleme
+
+> Everything else
+Diğer her şey
+
+> Reddit API setup & app info
+Reddit API kurulumu ve uygulama bilgisi
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+Tek elle kullanım için alt çubuğu sağ kenara taşı
+
+> With Tablet mode on: comments next to posts in landscape
+Tablet modu açıkken: yatay modda yorumlar gönderilerin yanında
+
+> With Tablet mode on: the same in portrait, on wide screens
+Tablet modu açıkken: geniş ekranlarda dikey modda da aynısı
+
+> With Tablet mode on: a post and its comments as tabs
+Tablet modu açıkken: gönderi ve yorumları sekmeler halinde
+
+> Light, dark, black or follow the system
+Açık, koyu, siyah veya sisteme uy
+
+> With Dark overlay on
+Karartma katmanı açıkken
+
+> With NSFW posts set to blur
+NSFW gönderiler bulanıklaştırılırken
+
+> Post swipe actions
+Gönderi kaydırma işlemleri
+
+> First, second and third swipe action
+Birinci, ikinci ve üçüncü kaydırma işlemi
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+Daraltmak için yoruma dokun, seçenekler için basılı tut (tersi yerine)
+
+> Comment swipe actions
+Yorum kaydırma işlemleri
+
+> Look for new messages, posts and comments now
+Yeni mesajlara, gönderilere ve yorumlara şimdi bak
+
+> A notification for each new post
+Her yeni gönderi için bir bildirim
+
+> New comments are checked every hour
+Yeni yorumlar her saat denetlenir
+
+> Single tap, with or without holding for the bar, or swiping up or down
+Tek dokunuş (çubuk için basılı tutarak veya tutmadan) ya da yukarı veya aşağı kaydırma
+
+> Fling videos and images to close them
+Kapatmak için videoları ve görselleri fırlat
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+Önizlemek için basılı tut açıkken: bulanık bir NSFW görseli basılı tutmak onu net gösterir
+
+> Links to reddit.com and redd.it from other apps open here
+Diğer uygulamalardaki reddit.com ve redd.it bağlantıları burada açılır
+
+## Customize view
+
+> Columns on main screen
+Ana ekranda sütun sayısı
+
+> Columns on cover screen
+Dış ekranda sütun sayısı
+
+> Reset {0} to defaults
+Varsayılana sıfırla: {0}
+
+> {0} (this screen)
+{0} (bu ekran)
+
+> Preview options
+Önizleme seçenekleri
+
+> Image options
+Görsel seçenekleri
+
+> Fonts and sizing
+Yazı tipleri ve boyutlar
+
+> Buttons
+Düğmeler
+
+> Experimental options
+Deneysel seçenekler
+
+> Selftext options
+Metin seçenekleri
+
+> Card options
+Kart seçenekleri
+
+> Example post
+Örnek gönderi
+
+> Example
+Örnek
+
+> Example text post
+Örnek metin gönderisi
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+Bir metin gönderisinin önizlemesi bu görünümde böyle görünür.\n\nGönderinin geri kalanı gönderi sayfasında kalır.
+
+> Show image previews
+Görsel önizlemelerini göster
+
+> Show selftext previews
+Metin önizlemelerini göster
+
+> Show subreddit icons
+Subreddit simgelerini göster
+
+> Shown on Frontpage, All, search etc
+Ana sayfa, Tümü, arama vb. yerlerde gösterilir
+
+> Show a border around selftext
+Metnin etrafında kenarlık göster
+
+> Image above title
+Görsel başlığın üstünde
+
+> Align thumbnail left
+Küçük resmi sola hizala
+
+> Thumbnails
+Küçük resimler
+
+> Type indicators
+Tür göstergeleri
+
+> Limit title to a single line
+Başlığı tek satırla sınırla
+
+> Align thumbnail right
+Küçük resmi sağa hizala
+
+> Preview full height
+Önizleme tam yükseklikte
+
+> Preview full width
+Önizleme tam genişlikte
+
+> Preview before title
+Önizleme başlıktan önce
+
+> Full width cards
+Tam genişlikte kartlar
+
+> Single column only
+Yalnızca tek sütunda
+
+> Full height
+Tam yükseklik
+
+> This is only shown for subs you moderate
+Bu yalnızca moderatörü olduğun topluluklarda gösterilir
+
+> Right aligned voting
+Oylama sağa hizalı
+
+> Hide all buttons
+Tüm düğmeleri gizle
+
+> Title font size
+Başlık yazı boyutu
+
+> Description font size
+Açıklama yazı boyutu
+
+> Selftext font size
+Metin yazı boyutu
+
+> Show a thick divider between posts
+Gönderiler arasında kalın ayırıcı göster
+
+> Recommended as this improves post viewability
+Gönderilerin okunabilirliğini artırdığı için önerilir
+
+## Theme management
+
+> Light
+Açık
+
+> Black
+Siyah
+
+> Dark
+Koyu
+
+> Automatic
+Otomatik
+
+> Manual selection
+Elle seçim
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+Duvar kâğıdının renkleri kullanılıyor (Material You). Bunun yerine kullanmak için aşağıdan bir renk seç.
+
+> Using the color you picked below.
+Aşağıda seçtiğin renk kullanılıyor.
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Faden'in varsayılan paleti kullanılıyor. Otomatik seçeneği bunun yerine duvar kâğıdının renklerini kullanır.
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Faden'in varsayılan paleti kullanılıyor: bu Android sürümünde duvar kâğıdı renkleri yok.
+
+> Mode
+Mod
+
+> Theme color {0}
+Tema rengi {0}
+
+> Default theme color
+Varsayılan tema rengi
+
+> Classic
+Klasik
+
+> Using the Classic palette, Sync's own colors.
+Klasik palet kullanılıyor: Sync'in kendi renkleri.
+
+> Color intensity
+Renk yoğunluğu
+
+> Dark tweaks
+Koyu tema ayarları
+
+> Pure black (AMOLED)
+Saf siyah (AMOLED)
+
+> Black backgrounds whenever the app is dark
+Uygulama koyu olduğunda siyah arka planlar
+
+> Dim the whole app, for reading at night
+Gece okumak için tüm uygulamayı karart
+
+> Overlay darkness
+Katman koyuluğu
+
+> Save the theme you're using to switch back to it later
+Daha sonra geri dönmek için kullandığın temayı kaydet
+
+> {0} · In use
+{0} · Kullanımda
+
+> Share {0}
+Paylaş: {0}
+
+> Delete {0}
+Sil: {0}
+
+> Save current theme
+Mevcut temayı kaydet
+
+> Extra
+Ekstra
+
+> View palette
+Paleti görüntüle
+
+> The colors the theme in use is built from
+Kullanılan temayı oluşturan renkler
+
+> Share theme
+Temayı paylaş
+
+> Send the theme you're using as a code to paste
+Kullandığın temayı yapıştırılabilir bir kod olarak gönder
+
+> Faden theme
+Faden teması
+
+> Load theme
+Tema yükle
+
+> Paste a shared theme code
+Paylaşılan bir tema kodunu yapıştır
+
+> Theme {0}
+Tema {0}
+
+> Save theme
+Temayı kaydet
+
+> Replaces the saved theme with this name
+Bu adla kayıtlı temanın yerine geçer
+
+> Theme code
+Tema kodu
+
+> That isn't a theme code
+Bu bir tema kodu değil
+
+> Unnamed theme
+Adsız tema
+
+> Loaded theme
+Yüklenen tema
+
+> Apply and save
+Uygula ve kaydet
+
+> The theme you're using stays as it is.
+Kullandığın tema olduğu gibi kalır.
+
+> Palette
+Palet
+
+> Primary
+Birincil
+
+> On primary
+Birincil üzeri
+
+> Primary container
+Birincil kapsayıcı
+
+> On primary container
+Birincil kapsayıcı üzeri
+
+> Secondary
+İkincil
+
+> Secondary container
+İkincil kapsayıcı
+
+> Tertiary
+Üçüncül
+
+> Tertiary container
+Üçüncül kapsayıcı
+
+> Background
+Arka plan
+
+> Surface
+Yüzey
+
+> Surface container low
+Yüzey kapsayıcı düşük
+
+> Surface container
+Yüzey kapsayıcı
+
+> Surface container high
+Yüzey kapsayıcı yüksek
+
+> Surface container highest
+Yüzey kapsayıcı en yüksek
+
+> Surface variant
+Yüzey varyantı
+
+> On surface
+Yüzey üzeri
+
+> On surface variant
+Yüzey varyantı üzeri
+
+> Outline
+Kontur
+
+> Outline variant
+Kontur varyantı
+
+> Default color
+Varsayılan renk
+
+## Backup
+
+> the saved file doesn't match
+kaydedilen dosya eşleşmiyor
+
+> Backup saved
+Yedek kaydedildi
+
+> Couldn't save the backup: {0}
+Yedek kaydedilemedi: {0}
+
+> Couldn't read the backup: {0}
+Yedek okunamadı: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+Yedekler bu cihazın ayarlarını, filtrelerini, etiketlerini, favorilerini, izlenen öğelerini, taslaklarını ve Reddit API kurulumunu içerir. Oturum açılmış hesaplar da bir parolayla korunarak eklenebilir.
+
+> Backup now
+Şimdi yedekle
+
+> Clear offline cache
+Çevrimdışı önbelleği temizle
+
+> Feeds and threads you've opened, kept so they load offline
+Açtığın akışlar ve gönderiler, çevrimdışı yüklenebilmeleri için saklanır
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+Açtığın akışlar ve gönderiler, çevrimdışı yüklenebilmeleri için saklanır · {0}
+
+> Save a backup file wherever you choose
+İstediğin yere bir yedek dosyası kaydet
+
+> Restore from backup
+Yedekten geri yükle
+
+> Replace this device's data with a backup file
+Bu cihazın verilerini bir yedek dosyasıyla değiştir
+
+> Undo last restore
+Son geri yüklemeyi geri al
+
+> Put back everything as it was before restoring on {0}
+Her şeyi {0} tarihindeki geri yüklemeden önceki haline döndür
+
+> Put back everything as it was before restoring
+Her şeyi geri yüklemeden önceki haline döndür
+
+> Wrong password
+Yanlış parola
+
+> Couldn't restore: {0}
+Geri yüklenemedi: {0}
+
+> Undo last restore?
+Son geri yükleme geri alınsın mı?
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+Hesaplar dahil her şey son geri yüklemeden hemen önceki haline döner. Ardından Faden yeniden başlar.
+
+> Couldn't undo: {0}
+Geri alınamadı: {0}
+
+> Undo
+Geri al
+
+> Your data is back as it was before the restore.
+Verilerin geri yüklemeden önceki haline döndü.
+
+> The backup was restored.
+Yedek geri yüklendi.
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+Geri yüklenen API kurulumu farklı bir client ID kullandığından buradaki hesapların oturumu kapatıldı.
+
+> You can undo this from Settings › Backup.
+Bunu Ayarlar › Yedekleme bölümünden geri alabilirsin.
+
+> Restore undone
+Geri yükleme geri alındı
+
+> Backup restored
+Yedek geri yüklendi
+
+> {0} Faden restarts to load it.
+{0} Faden, yüklemek için yeniden başlıyor.
+
+> At least {0} characters
+En az {0} karakter
+
+> The passwords don't match
+Parolalar eşleşmiyor
+
+> Include signed-in accounts
+Oturum açılmış hesapları dahil et
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+Geri yüklenince hesapların oturumu doğrudan yeniden açılır. Oturum bilgileri, geri yüklemek için gerekecek bir parolayla şifrelenir; unutulursa kurtarılamaz.
+
+> Password
+Parola
+
+> Confirm password
+Parolayı onayla
+
+> Choose location
+Konum seç
+
+> Restore from backup?
+Yedekten geri yüklensin mi?
+
+> Backup from {0}
+Yedek tarihi: {0}
+
+> Replace on this device:
+Bu cihazda değiştirilecekler:
+
+> Reddit API setup
+Reddit API kurulumu
+
+> Needed for the backed-up accounts' sign-ins
+Yedeklenen hesapların oturumları için gerekli
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+Client ID, yönlendirme URI'si ve user agent. Farklı bir client ID bu cihazdaki hesapların oturumunu kapatır.
+
+> Signed-in accounts
+Oturum açılmış hesaplar
+
+> Signs in as {0}
+Şu hesapla giriş yapar: {0}
+
+> Signs in to the backed-up accounts
+Yedeklenen hesaplara giriş yapar
+
+> Backup password
+Yedek parolası
+
+> Accounts on this device stay signed in.
+Bu cihazdaki hesapların oturumu açık kalır.
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+Geri yüklemeyi geri alabilmen için mevcut veriler önce kaydedilir. Faden, yedeği yüklemek için yeniden başlar.
+
+> Restore
+Geri yükle
+
+> Wrong password, or the backup is damaged
+Yanlış parola ya da yedek bozuk
+
+> That file isn't a Faden backup
+Bu dosya bir Faden yedeği değil
+
+> That backup has no version
+Bu yedeğin sürümü yok
+
+> That backup's version ({0}) isn't valid
+Bu yedeğin sürümü ({0}) geçerli değil
+
+> That backup is from a newer Faden; update the app to restore it
+Bu yedek daha yeni bir Faden sürümünden; geri yüklemek için uygulamayı güncelle
+
+> That backup has no data
+Bu yedekte veri yok
+
+> couldn't write the restored data
+geri yüklenen veriler yazılamadı
+
+> The saved copy is damaged
+Kayıtlı kopya bozuk
+
+> couldn't write the saved copy
+kayıtlı kopya yazılamadı
+
+> Favorites, defaults and recently visited
+Favoriler, varsayılanlar ve son ziyaret edilenler
+
+> User tags
+Kullanıcı etiketleri
+
+> Labels on saved posts
+Kaydedilen gönderilerdeki etiketler
+
+> Watched communities and posts
+İzlenen topluluklar ve gönderiler
+
+> Read posts
+Okunan gönderiler
+
+> Comment positions
+Yorum konumları
+
+> Recently viewed posts
+Son görüntülenen gönderiler
+
+> Messages already notified about
+Bildirimi zaten gönderilmiş mesajlar
+
+## Filters
+
+> Remove all
+Tümünü kaldır
+
+> Stop filtering {0}
+Filtrelemeyi durdur: {0}
+
+> Remove all?
+Tümü kaldırılsın mı?
+
+> Every entry in {0} will be removed.
+{0} içindeki tüm girdiler kaldırılacak.
+
+> Keyword filters
+Anahtar kelime filtreleri
+
+> Hide posts by title keywords
+Başlıktaki anahtar kelimelere göre gönderileri gizle
+
+> Word or phrase in the title
+Başlıktaki kelime veya ifade
+
+> No keyword filters
+Anahtar kelime filtresi yok
+
+> Domain filters
+Alan adı filtreleri
+
+> Hide posts by domain
+Alan adına göre gönderileri gizle
+
+> Domain, like example.com
+Alan adı, ör. example.com
+
+> No domain filters
+Alan adı filtresi yok
+
+> Subreddit filters
+Subreddit filtreleri
+
+> Hide posts by subreddit
+Subreddit'e göre gönderileri gizle
+
+> Community name
+Topluluk adı
+
+> No subreddit filters
+Subreddit filtresi yok
+
+> User filters
+Kullanıcı filtreleri
+
+> Hide posts by users
+Kullanıcıya göre gönderileri gizle
+
+> No user filters
+Kullanıcı filtresi yok
+
+> Flair filters
+Flair filtreleri
+
+> Hide posts by flair (user and link)
+Flair'e göre gönderileri gizle (kullanıcı ve gönderi)
+
+> Flair text, exactly
+Flair metni, birebir
+
+> No flair filters
+Flair filtresi yok
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+Sisteme uy
+
+> Black (AMOLED)
+Siyah (AMOLED)
+
+> Compact
+Kompakt
+
+> Smaller cards
+Daha küçük kartlar
+
+> Small cards
+Küçük kartlar
+
+> Cards
+Kartlar
+
+> Slides
+Slaytlar
+
+> Smallest
+En küçük
+
+> Smaller
+Daha küçük
+
+> Normal
+Normal
+
+> Larger
+Daha büyük
+
+> Largest
+En büyük
+
+> Sans serif (system)
+Sans serif (sistem)
+
+> Serif
+Serif
+
+> Auto
+Otomatik
+
+> Small
+Küçük
+
+> Large
+Büyük
+
+> Hide NSFW posts
+NSFW gönderileri gizle
+
+> Blur previews
+Önizlemeleri bulanıklaştır
+
+> Show
+Göster
+
+> Off
+Kapalı
+
+> Every 15 minutes
+15 dakikada bir
+
+> Every 30 minutes
+30 dakikada bir
+
+> Every 60 minutes
+60 dakikada bir
+
+> Every 3 hours
+3 saatte bir
+
+> Every 6 hours
+6 saatte bir
+
+> Every 12 hours
+12 saatte bir
+
+> Every 24 hours
+24 saatte bir
+
+> On launch
+Açılışta
+
+> WiFi only
+Yalnızca Wi-Fi
+
+> Never
+Asla
+
+> On mobile data
+Mobil veride
+
+> All (up to 500)
+Tümü (500'e kadar)
+
+> Every 2 seconds
+2 saniyede bir
+
+> Every 5 seconds
+5 saniyede bir
+
+> Every 10 seconds
+10 saniyede bir
+
+> Every 15 seconds
+15 saniyede bir
+
+> Every 20 seconds
+20 saniyede bir
+
+> Every 25 seconds
+25 saniyede bir
+
+> Every 30 seconds
+30 saniyede bir
+
+> Every 45 seconds
+45 saniyede bir
+
+> Every 60 seconds
+60 saniyede bir
+
+> Cropped height
+Kırpılmış yükseklik
+
+>> Backup saved, with {0} accounts
+Yedek kaydedildi, {0} hesapla birlikte
+Yedek kaydedildi, {0} hesapla birlikte
+
+>> Signed in to {0} accounts from the backup.
+Yedekten {0} hesaba giriş yapıldı.
+Yedekten {0} hesaba giriş yapıldı.
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden ücretsizdir, reklam veya izleme içermez ve böyle kalacak. İşine yarıyorsa Ko-fi'de küçük bir bağış projenin sürmesine yardımcı olur.

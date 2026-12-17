@@ -1,0 +1,3430 @@
+> Drag handle
+Ручка перетаскивания
+
+> Seek bar
+Полоса перемотки
+
+## Composer
+
+> Couldn't send
+Не удалось отправить
+
+> Reply to "{0}"
+Ответ на «{0}»
+
+> Reply
+Ответить
+
+> Edit in "{0}"
+Редактирование в «{0}»
+
+> Edit
+Редактировать
+
+> Message
+Сообщение
+
+> Message to {0}
+Сообщение для {0}
+
+> Message to u/{0}
+Сообщение для u/{0}
+
+> Discard
+Отбросить
+
+> New message
+Новое сообщение
+
+> Send
+Отправить
+
+> To
+Кому
+
+> Subject
+Тема
+
+> Write something (markdown)
+Напиши что-нибудь (Markdown)
+
+## Markdown toolbar
+
+> text
+текст
+
+> image
+картинка
+
+> Couldn't read that image
+Не удалось прочитать картинку
+
+> Couldn't upload the image: {0}
+Не удалось загрузить картинку: {0}
+
+> unknown error
+неизвестная ошибка
+
+> Preview
+Предпросмотр
+
+> Drafts
+Черновики
+
+> Image
+Картинка
+
+> Link
+Ссылка
+
+> Quote
+Цитата
+
+> Code
+Код
+
+> Spoiler
+Спойлер
+
+> List
+Список
+
+> Sup
+Надстр.
+
+> Block
+Блок
+
+> Rule
+Линия
+
+> Info
+Справка
+
+> bold
+жирный
+
+> italic
+курсив
+
+> strikethrough
+зачёркнутый
+
+> spoiler
+спойлер
+
+> superscript
+надстрочный
+
+> inline code
+код в строке
+
+> link
+ссылка
+
+> quote
+цитата
+
+> bulleted list
+маркированный список
+
+> numbered list
+нумерованный список
+
+> heading
+заголовок
+
+> code block (4 spaces)
+блок кода (4 пробела)
+
+> horizontal rule
+горизонтальная линия
+
+> community and user links
+ссылки на сообщества и пользователей
+
+> table
+таблица
+
+> two spaces at line end
+два пробела в конце строки
+
+> line break; a blank line starts a paragraph
+перенос строки; пустая строка начинает абзац
+
+> Formatting help
+Справка по форматированию
+
+> Close
+Закрыть
+
+> Nothing to preview
+Нечего показать
+
+> No saved drafts
+Нет сохранённых черновиков
+
+> Draft
+Черновик
+
+> Delete draft
+Удалить черновик
+
+## Submit
+
+> Log in to post
+Войди, чтобы публиковать посты
+
+> Couldn't post
+Не удалось опубликовать
+
+> Posted. Reddit is still processing the photo; check your profile
+Опубликовано. Reddit ещё обрабатывает фото, загляни в свой профиль
+
+> Create post
+Создать пост
+
+> Community
+Сообщество
+
+> Flair: {0}
+Флейр: {0}
+
+> Add flair
+Добавить флейр
+
+> Community rules
+Правила сообщества
+
+> Text
+Текст
+
+> Photo
+Фото
+
+> Title
+Заголовок
+
+> Choose photos
+Выбрать фото
+
+> Add more photos ({0}/{1})
+Добавить ещё фото ({0}/{1})
+
+> Picture {0}
+Картинка {0}
+
+> Remove picture {0}
+Убрать картинку {0}
+
+> {0} pictures make a gallery post
+Картинок: {0}, получится пост-галерея
+
+> Choose a video
+Выбрать видео
+
+> Choose another video
+Выбрать другое видео
+
+> Remove video
+Убрать видео
+
+> Up to 15 minutes and 1 GB
+До 15 минут и 1 ГБ
+
+> Couldn't read that video
+Не удалось прочитать это видео
+
+> Videos can be at most 15 minutes long
+Видео может длиться не больше 15 минут
+
+> Videos can be at most 1 GB
+Видео может весить не больше 1 ГБ
+
+> That doesn't look like a playable video
+Это не похоже на воспроизводимое видео
+
+> Uploading video… {0}%
+Загрузка видео… {0}%
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+Опубликовано. Reddit ещё обрабатывает видео, оно появится в твоих постах, когда будет готово
+
+> Body (optional, markdown)
+Текст (необязательно, Markdown)
+
+> NSFW
+NSFW
+
+> Post
+Опубликовать
+
+> Send replies to my inbox
+Присылать ответы во входящие
+
+> Flair
+Флейр
+
+> r/{0} has no flairs you can pick
+В r/{0} нет флейров, которые можно выбрать
+
+> No flair
+Без флейра
+
+> Couldn't load flairs: {0}
+Не удалось загрузить флейры: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+Не удалось отметить всё прочитанным: {0}
+
+> Inbox
+Входящие
+
+> Mark all as read
+Отметить всё прочитанным
+
+> Log in to see your inbox
+Войди, чтобы увидеть входящие
+
+> Log in
+Войти
+
+> No messages
+Нет сообщений
+
+> Messages
+Сообщения
+
+> {0} in r/{1}
+{0} в r/{1}
+
+> to u/{0}
+для u/{0}
+
+> from u/{0}
+от u/{0}
+
+> Context
+Контекст
+
+## Mod mail
+
+> Couldn't load this conversation
+Не удалось загрузить эту переписку
+
+> Couldn't send the reply
+Не удалось отправить ответ
+
+> Archived
+В архиве
+
+> Unarchived
+Убрано из архива
+
+> Couldn't do that
+Не получилось
+
+> Back
+Назад
+
+> Mod mail
+Модпочта
+
+> Unarchive
+Вернуть из архива
+
+> Archive
+В архив
+
+> Retry
+Повторить
+
+> mod
+мод
+
+> as subreddit
+от имени сабреддита
+
+> private note
+личная заметка
+
+> All communities
+Все сообщества
+
+> All
+Все
+
+> No mod mail in {0}
+Нет модпочты в {0}
+
+> (no subject)
+(без темы)
+
+> archived
+в архиве
+
+## Profile
+
+> Blocked u/{0}
+u/{0} заблокирован
+
+> Log in again to let Faden block users
+Войди заново, чтобы Faden мог блокировать пользователей
+
+> Couldn't block u/{0}: {1}
+Не удалось заблокировать u/{0}: {1}
+
+> Nothing to show
+Нечего показать
+
+> {0} karma
+Карма: {0}
+
+> About
+Инфо
+
+> Trophies
+Трофеи
+
+> Tag user
+Тег пользователя
+
+> Share
+Поделиться
+
+> Block u/{0}?
+Заблокировать u/{0}?
+
+> You won't see their posts and comments, and they can't message you.
+Ты не увидишь их посты и комментарии, и они не смогут тебе писать.
+
+> Cancel
+Отмена
+
+> Sort
+Сортировка
+
+> This user has no public description
+У этого пользователя нет публичного описания
+
+> Couldn't load trophies: {0}
+Не удалось загрузить трофеи: {0}
+
+> No trophies yet
+Трофеев пока нет
+
+## Login
+
+> Login failed: state mismatch. Try again.
+Ошибка входа: несовпадение state. Попробуй ещё раз.
+
+> Reddit said: {0}
+Ответ Reddit: {0}
+
+> Reddit didn't return a login code.
+Reddit не вернул код входа.
+
+> Login failed
+Ошибка входа
+
+> Log in to Reddit
+Войти в Reddit
+
+## Setup
+
+> Reddit API
+Reddit API
+
+> Connect to Reddit
+Подключиться к Reddit
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+31 октября 2026 года Reddit отключил все API-приложения, не зарегистрированные на его официальной Developer Platform. Приложения, которые люди создавали для себя, больше не работают, а новое создать нельзя. Faden использует client ID, который ты указываешь. Он хранится только на этом устройстве.
+
+> Where to get one
+Где его взять
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+Client ID приложения RedReader всё ещё поддерживается Reddit, так что можешь использовать его.
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Следуй инструкции по настройке API от Boost for Reddit (ссылка ниже).
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. Один раз войди в RedReader. Reddit пришлёт тебе письмо с «App ID: …».
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. Вставь эту строку целиком ниже. Redirect URI и user agent оставь по умолчанию.
+
+> Open the API setup guide
+Открыть инструкцию по API
+
+> Client ID
+Client ID
+
+> That doesn't look like a client ID
+Это не похоже на client ID
+
+> Will use: {0}
+Будет использоваться: {0}
+
+> Redirect URI
+Redirect URI
+
+> Must match the app the client ID belongs to exactly
+Должен точно совпадать с приложением, которому принадлежит client ID
+
+> User agent
+User agent
+
+> Save
+Сохранить
+
+> Debug: browse bundled demo data instead
+Отладка: смотреть встроенные демоданные
+
+## Media
+
+> Image resolution: {0}x{1}
+Разрешение: {0}x{1}
+
+> File size: {0}
+Размер файла: {0}
+
+> Download
+Скачать
+
+> Couldn't load image
+Не удалось загрузить картинку
+
+> Comments
+Комментарии
+
+> Open in browser
+Открыть в браузере
+
+> Link copied
+Ссылка скопирована
+
+> Share image file
+Поделиться файлом картинки
+
+> Share video file
+Поделиться видеофайлом
+
+> Share link
+Поделиться ссылкой
+
+> Copy link
+Копировать ссылку
+
+> Saving needs storage access
+Для сохранения нужен доступ к хранилищу
+
+> Couldn't reach {0}
+Не удалось подключиться к {0}
+
+> This Streamable clip was removed
+Этот клип Streamable удалён
+
+> Streamable sent no video
+Streamable не прислал видео
+
+> Streamable is still processing this clip
+Streamable ещё обрабатывает этот клип
+
+> Can't play this video ({0})
+Не удаётся воспроизвести видео ({0})
+
+> Restart
+Сначала
+
+> Pause
+Пауза
+
+> Play
+Воспроизвести
+
+> Unmute
+Включить звук
+
+> Mute
+Без звука
+
+> More
+Ещё
+
+> Slower
+Медленнее
+
+> Faster
+Быстрее
+
+>> {0} messages
+{0} сообщение
+{0} сообщения
+{0} сообщений
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+Отчёт о сбое не сохранён.
+
+> Faden crashed
+Faden вылетел
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+Пожалуйста, отправь этот отчёт разработчику («Поделиться» или «Копировать» ниже). В нём видно, что пошло не так.
+
+> Copied
+Скопировано
+
+> Faden crash report
+Отчёт о сбое Faden
+
+> Share crash report
+Поделиться отчётом о сбое
+
+> Reopen
+Открыть снова
+
+> Best
+Лучшее
+
+> Hot
+Горячее
+
+> New
+Новое
+
+> Rising
+Растущее
+
+> Top
+Топ
+
+> Controversial
+Спорное
+
+> Hour
+Час
+
+> Day
+День
+
+> Week
+Неделя
+
+> Month
+Месяц
+
+> Year
+Год
+
+> Overview
+Сводка
+
+> Submitted
+Опубликованные
+
+> Upvoted
+Апвоуты
+
+> Downvoted
+Даунвоуты
+
+> Saved
+Сохранённое
+
+> Hidden
+Скрытое
+
+> Top: this week
+Топ: за неделю
+
+> Top: all time
+Топ: за всё время
+
+> Unread
+Непрочитанные
+
+> DMs
+ЛС
+
+> Sent
+Отправленные
+
+> Comment replies
+Ответы на комментарии
+
+> Post replies
+Ответы на посты
+
+> Mentions
+Упоминания
+
+> Mod
+Мод
+
+> Mod unread
+Мод: непрочитанные
+
+> Relevance
+Релевантность
+
+> Search
+Поиск
+
+> Subreddit
+Сабреддит
+
+> Community, e.g. pics
+Сообщество, например pics
+
+> Custom feed
+Своя лента
+
+> Multireddit, e.g. username/feedname
+Мультиреддит, например username/feedname
+
+> Profile
+Профиль
+
+> Username
+Имя пользователя
+
+> Domain
+Домен
+
+> Domain, e.g. imgur.com
+Домен, например imgur.com
+
+> Old
+Старое
+
+> Q&A
+Вопросы и ответы
+
+> Modqueue
+Очередь модерации
+
+> Reports
+Жалобы
+
+> Spam
+Спам
+
+> Edited
+Изменённые
+
+> Unmoderated
+Непроверенные
+
+> In progress
+В процессе
+
+> Favorites
+Избранное
+
+> Feeds
+Ленты
+
+> Custom feeds
+Свои ленты
+
+> Subscriptions
+Подписки
+
+> Follows
+Подписки на людей
+
+> Moderated
+Модерируемые
+
+> Most visited
+Часто посещаемые
+
+> Downloading…
+Скачивание…
+
+> Saved to {0}
+Сохранено в {0}
+
+> Download failed: {0}
+Ошибка загрузки: {0}
+
+> Getting the file ready…
+Готовлю файл…
+
+> Couldn't share the file: {0}
+Не удалось поделиться файлом: {0}
+
+> no video in the DASH playlist
+в DASH-плейлисте нет видео
+
+> couldn't create the file
+не удалось создать файл
+
+> couldn't open the file
+не удалось открыть файл
+
+> This RedGifs clip was removed
+Этот клип RedGifs удалён
+
+> RedGifs sent no video
+RedGifs не прислал видео
+
+> RedGifs sent no token
+RedGifs не прислал токен
+
+> Reddit API isn't set up yet
+Reddit API ещё не настроен
+
+> Reddit didn't return a refresh token
+Reddit не вернул refresh-токен
+
+> Couldn't read the account name
+Не удалось прочитать имя аккаунта
+
+> Reddit didn't offer an upload
+Reddit не предложил загрузку
+
+> Reddit's upload form had no key
+В форме загрузки Reddit нет ключа
+
+> Image upload failed ({0})
+Ошибка загрузки картинки ({0})
+
+> Reddit didn't return an access token
+Reddit не вернул access-токен
+
+> u/{0} isn't signed in any more
+u/{0} больше не авторизован
+
+> Demo data is only bundled in debug builds
+Демоданные есть только в debug-сборках
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit отклонил вход (401). Попробуй войти заново.
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit отклонил запрос (403). Возможно, контент приватный, на карантине или заблокирован для этого client ID.
+
+> Not found (404).
+Не найдено (404).
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Reddit ограничил запросы (429). Подожди минутку.
+
+> Reddit is having trouble ({0}).
+У Reddit проблемы ({0}).
+
+> Request failed ({0}).
+Ошибка запроса ({0}).
+
+> Login expired or was revoked. Log in again.
+Вход истёк или был отозван. Войди заново.
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit отклонил client ID. Проверь его в настройках.
+
+> Couldn't get a Reddit token ({0}).
+Не удалось получить токен Reddit ({0}).
+
+> No user data
+Нет данных пользователя
+
+> Reddit didn't return the new post
+Reddit не вернул новый пост
+
+> Reddit didn't return the conversation
+Reddit не вернул переписку
+
+> Comment page has no post
+На странице комментариев нет поста
+
+> r/{0} has no wiki page "{1}"
+В r/{0} нет вики-страницы «{1}»
+
+> No info for r/{0}
+Нет информации о r/{0}
+
+> New messages and replies in your inbox
+Новые сообщения и ответы во входящих
+
+> Reply to u/{0}
+Ответить u/{0}
+
+> Mark read
+Прочитано
+
+> Reply sent
+Ответ отправлен
+
+> Marked read
+Отмечено прочитанным
+
+> Couldn't reach Reddit: {0}
+Не удалось подключиться к Reddit: {0}
+
+> Watched posts
+Отслеживаемые посты
+
+> New comments on posts you watch
+Новые комментарии в постах, которые ты отслеживаешь
+
+> Watched communities
+Отслеживаемые сообщества
+
+> New posts in communities you watch
+Новые посты в сообществах, которые ты отслеживаешь
+
+> Stop watching
+Не отслеживать
+
+> Stopped watching r/{0}
+r/{0} больше не отслеживается
+
+> Stopped watching the post
+Пост больше не отслеживается
+
+> Reported
+Жалоба отправлена
+
+> Couldn't report: {0}
+Не удалось пожаловаться: {0}
+
+> couldn't save a copy of the current data
+не удалось сохранить копию текущих данных
+
+> Text-to-speech isn't available
+Синтез речи недоступен
+
+>> {0} new comments
+{0} новый комментарий
+{0} новых комментария
+{0} новых комментариев
+
+> Offline – showing saved copy
+Офлайн – показана сохранённая копия
+
+> Add r/{0} to a multi
+Добавить r/{0} в мульти
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+У тебя пока нет своих лент. Создай ленту в «Обзор › Свои ленты», а потом добавляй сюда сообщества.
+
+> Removed from {0}
+Убрано из {0}
+
+> Added to {0}
+Добавлено в {0}
+
+> Couldn't change the feed
+Не удалось изменить ленту
+
+> Couldn't load your custom feeds: {0}
+Не удалось загрузить твои ленты: {0}
+
+> Flair cleared
+Флейр убран
+
+> Flair set
+Флейр установлен
+
+> Couldn't set the flair
+Не удалось установить флейр
+
+> Edit flair
+Изменить флейр
+
+> Log in to edit your flair
+Войди, чтобы изменить флейр
+
+> r/{0} doesn't let you pick a flair
+В r/{0} нельзя выбрать флейр
+
+> Watching r/{0}: you'll get a notification for each new post
+Отслеживаешь r/{0}: будет уведомление о каждом новом посте
+
+> Allow notifications to watch communities
+Разреши уведомления, чтобы отслеживать сообщества
+
+> Back to {0}
+Назад к {0}
+
+> Pages
+Страницы
+
+> Contents
+Содержание
+
+> Couldn't load the wiki: {0}
+Не удалось загрузить вики: {0}
+
+> Post flairs
+Флейры постов
+
+> r/{0} has no post flairs
+В r/{0} нет флейров постов
+
+> Couldn't load post flairs: {0}
+Не удалось загрузить флейры постов: {0}
+
+> Rules
+Правила
+
+> r/{0} has no rules listed
+В r/{0} нет правил
+
+> Couldn't load the rules: {0}
+Не удалось загрузить правила: {0}
+
+> Moderators
+Модераторы
+
+> Couldn't load the moderators: {0}
+Не удалось загрузить модераторов: {0}
+
+> No comments here
+Здесь нет комментариев
+
+> No posts here
+Здесь нет постов
+
+> Settings
+Настройки
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+Пока отсортировано: {0}. Чтобы сохранять сортировку, включи «Спрашивать о новой сортировке».
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+Больше не спросим. Включить обратно: Настройки › Посты › «Спрашивать о новой сортировке».
+
+> Always use {0}?
+Всегда использовать «{0}»?
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+Теперь {0} будет открываться с сортировкой «{1}». Спросим только один раз; вопрос можно вернуть в Настройки › Посты.
+
+> Always
+Всегда
+
+> Just this time
+Только сейчас
+
+> Joined
+Ты участник
+
+> Join
+Вступить
+
+> Wiki
+Вики
+
+> Flairs
+Флейры
+
+> Watching
+Отслеживается
+
+> Watch
+Отслеживать
+
+> Change view
+Сменить вид
+
+> Random
+Случайный
+
+> [score hidden]
+[счёт скрыт]
+
+> Subreddit sort
+Сортировка сабреддитов
+
+> Customize view
+Настроить вид
+
+> Couldn't load community info: {0}
+Не удалось загрузить информацию о сообществе: {0}
+
+> Couldn't update subscription: {0}
+Не удалось изменить подписку: {0}
+
+> Moderator
+Модератор
+
+> Nothing in {0}
+В {0} ничего нет
+
+> Approve
+Одобрить
+
+> Remove
+Удалить
+
+> Name
+Название
+
+> Delete {0}?
+Удалить {0}?
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+Своя лента будет удалена из твоего аккаунта Reddit. Подписки на её сообщества останутся.
+
+> Delete
+Удалить
+
+> Couldn't add r/{0}: {1}
+Не удалось добавить r/{0}: {1}
+
+> Couldn't remove r/{0}: {1}
+Не удалось убрать r/{0}: {1}
+
+> Add a community
+Добавить сообщество
+
+> Add
+Добавить
+
+> No communities yet
+Сообществ пока нет
+
+> Remove r/{0}
+Убрать r/{0}
+
+> View wiki
+Открыть вики
+
+> Filter by flair
+Фильтр по флейру
+
+> View rules
+Открыть правила
+
+> Add to multi
+Добавить в мульти
+
+> Message mods
+Написать модераторам
+
+> View mods
+Модераторы
+
+> Mod tools
+Инструменты модератора
+
+> Favorite
+В избранное
+
+> Switch feed
+Сменить ленту
+
+> This sub has no posts
+В этом сабе нет постов
+
+> Gallery
+Галерея
+
+> Play video
+Воспроизвести видео
+
+> Open link
+Открыть ссылку
+
+> Upvote
+Апвоут
+
+> Downvote
+Даунвоут
+
+> Unsave
+Убрать из сохранённого
+
+> Post options
+Параметры поста
+
+> Hide read
+Скрыть прочитанное
+
+> Submit
+Опубликовать
+
+> YouTube video
+Видео YouTube
+
+> Dark mode
+Тёмная тема
+
+> Swipe mode
+Режим свайпов
+
+> Refresh
+Обновить
+
+> Dark overlay
+Тёмный фильтр
+
+> Data saving
+Экономия трафика
+
+> Explore
+Обзор
+
+> Filters
+Фильтры
+
+> Random nsfw
+Случайный NSFW
+
+> Recently viewed
+Недавно просмотренные
+
+> Scroll to top
+Наверх
+
+> Toggle account
+Сменить аккаунт
+
+> Watched
+Отслеживаемое
+
+> Switched to u/{0}
+Переключено на u/{0}
+
+> Switch to u/{0}
+Переключиться на u/{0}
+
+> More actions
+Другие действия
+
+> Posts
+Посты
+
+> More actions options
+Параметры других действий
+
+> Action visibility
+Видимость действий
+
+> Show all actions
+Показать все действия
+
+> Anonymous
+Аноним
+
+> Accounts
+Аккаунты
+
+> Account
+Аккаунт
+
+> Log out
+Выйти
+
+> Add account
+Добавить аккаунт
+
+> Log out u/{0}?
+Выйти из u/{0}?
+
+> Faden forgets this account on this device.
+Faden забудет этот аккаунт на этом устройстве.
+
+> that name is taken
+это имя уже занято
+
+> Recently searched & visited
+Недавние поиски и посещения
+
+> New custom feed
+Новая лента
+
+> Create
+Создать
+
+> Couldn't create {0}
+Не удалось создать {0}
+
+> Rename custom feed
+Переименовать ленту
+
+> Rename
+Переименовать
+
+> Couldn't rename {0}
+Не удалось переименовать {0}
+
+> Couldn't delete {0}
+Не удалось удалить {0}
+
+> Deleted {0}
+{0} удалено
+
+> Search all
+Искать везде
+
+> Search r/{0}
+Искать в r/{0}
+
+> Subscribed
+Подписки
+
+> Suggested subreddit results
+Предлагаемые сабреддиты
+
+> Search all subs
+Искать по всем сабам
+
+> {0} subs
+Сабов: {0}
+
+> Actions
+Действия
+
+> Open u/{0}
+Открыть u/{0}
+
+> Open r/{0}
+Открыть r/{0}
+
+> Collapse {0}
+Свернуть {0}
+
+> Expand {0}
+Развернуть {0}
+
+> Default
+По умолчанию
+
+> Empty
+Пусто
+
+> Options for {0}
+Параметры: {0}
+
+> Unfavorite
+Убрать из избранного
+
+> Set as default
+Сделать основной
+
+> Manage communities
+Управление сообществами
+
+> Move up
+Выше
+
+> Move down
+Ниже
+
+> Unsubscribe
+Отписаться
+
+> Reset viewed
+Сбросить просмотры
+
+> "{0}"
+«{0}»
+
+> "{0}" in /r/{1}
+«{0}» в /r/{1}
+
+> Explore options
+Параметры обзора
+
+> Show {0}
+Показать {0}
+
+> Duplicate favorites
+Избранное и в подписках
+
+> Reload subscriptions
+Обновить подписки
+
+> Clear search history
+Очистить историю поиска
+
+> Clear most visited
+Очистить частые
+
+> Search...
+Поиск...
+
+> Clear
+Очистить
+
+> Faden was updated
+Faden обновился
+
+> Nothing listed for this version.
+Для этой версии ничего не указано.
+
+> Version {0}
+Версия {0}
+
+> OK
+OK
+
+> View release
+Открыть релиз
+
+> Faden {0} is out
+Вышел Faden {0}
+
+> A new version is available on GitHub.
+На GitHub доступна новая версия.
+
+> What's new:
+Что нового:
+
+> Later
+Позже
+
+> Search Reddit
+Поиск по Reddit
+
+> Communities
+Сообщества
+
+> Search for posts
+Искать посты
+
+> No posts found
+Посты не найдены
+
+> Options
+Параметры
+
+> Only in r/{0}
+Только в r/{0}
+
+> Search for communities
+Искать сообщества
+
+> No communities found
+Сообщества не найдены
+
+> Subreddit name
+Название сабреддита
+
+> username/feedname
+username/feedname
+
+> Search subs
+Искать сабы
+
+> Search communities
+Искать сообщества
+
+> example.com
+example.com
+
+> Edit current
+Изменить поиск
+
+> Change
+Изменить
+
+> No app can open {0}
+Нет приложения, чтобы открыть {0}
+
+> Show posts with this flair
+Показать посты с этим флейром
+
+> Couldn't find a random community
+Не удалось найти случайное сообщество
+
+> Finding a random community…
+Ищу случайное сообщество…
+
+> Next random
+Следующее случайное
+
+> Nothing here yet
+Здесь пока ничего нет
+
+> You've reached the end
+Это конец списка
+
+> Couldn't load this
+Не удалось загрузить
+
+> Something went wrong
+Что-то пошло не так
+
+> Log in first
+Сначала войди
+
+> Vote failed: {0}
+Не удалось проголосовать: {0}
+
+> Save failed: {0}
+Не удалось сохранить: {0}
+
+> Post hidden
+Пост скрыт
+
+> Hide failed: {0}
+Не удалось скрыть: {0}
+
+> Delete failed: {0}
+Не удалось удалить: {0}
+
+> Exit Faden?
+Выйти из Faden?
+
+> Don't ask again
+Больше не спрашивать
+
+> Exit
+Выйти
+
+>> {0} points
+{0} очко
+{0} очка
+{0} очков
+
+>> {0} comments
+{0} комментарий
+{0} комментария
+{0} комментариев
+
+>> {0} members
+{0} участник
+{0} участника
+{0} участников
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+Пост
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · Live
+
+> Search comments
+Искать в комментариях
+
+> Sort comments
+Сортировка комментариев
+
+> Comment actions
+Действия с комментариями
+
+> Previous comment
+Предыдущий комментарий
+
+> Next comment
+Следующий комментарий
+
+> Reply to post
+Ответить на пост
+
+> Viewing a single thread
+Показана одна ветка
+
+> View all comments
+Все комментарии
+
+> No comments yet
+Комментариев пока нет
+
+> Comments ({0})
+Комментарии ({0})
+
+## Comment actions sheet
+
+> Collapse all
+Свернуть все
+
+> Recents
+Недавние
+
+> Sports mode
+Спортивный режим
+
+> Read aloud
+Читать вслух
+
+> Other discussions
+Другие обсуждения
+
+> View images
+Смотреть картинки
+
+> Translate
+Перевести
+
+> Couldn't load r/{0}: {1}
+Не удалось загрузить r/{0}: {1}
+
+## Post header
+
+> {0}% upvoted
+{0}% апвоутов
+
+## Comments
+
+> [pinned]
+[закреплено]
+
+> Pinned
+Закреплено
+
+> Go to parent
+К родительскому
+
+> Comment options
+Параметры комментария
+
+> Continue this thread
+Продолжить ветку
+
+> View more ({0})
+Ещё ({0})
+
+> Comment sort
+Сортировка комментариев
+
+> Copy
+Копировать
+
+> Copy text
+Копировать текст
+
+> Copy permalink
+Копировать ссылку
+
+> Copy username
+Копировать имя
+
+> Select text
+Выделить текст
+
+> Copy...
+Копировать...
+
+> Report
+Пожаловаться
+
+> Stop reading
+Остановить чтение
+
+> Done
+Готово
+
+> Delete comment?
+Удалить комментарий?
+
+> No matching comments
+Нет подходящих комментариев
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+Спортивный режим · новые комментарии каждые {0} с
+
+> Refresh now
+Обновить сейчас
+
+> Stop sports mode
+Выключить спортивный режим
+
+> Reading {0} of {1}
+Читаю {0} из {1}
+
+> Previous
+Назад
+
+> Next
+Далее
+
+> Reader options
+Параметры чтения
+
+> Read replies
+Читать ответы
+
+> Speed
+Скорость
+
+> No recently viewed posts
+Нет недавно просмотренных постов
+
+> u/{0} · reply
+u/{0} · ответ
+
+> {0} replies.
+Ответов: {0}.
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+Не удалось загрузить ответы: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+Отслеживается: будет уведомление о новых комментариях
+
+> Allow notifications to watch posts
+Разреши уведомления, чтобы отслеживать посты
+
+> Include title
+С заголовком
+
+> Post preview
+Превью поста
+
+> Image file
+Файл картинки
+
+> Video file
+Видеофайл
+
+> Post comments
+Комментарии поста
+
+> Copy title
+Копировать заголовок
+
+> Filter
+Фильтр
+
+> Filter /r/{0}
+Фильтровать /r/{0}
+
+> Filtered r/{0}
+r/{0} отфильтрован
+
+> Filter /u/{0}
+Фильтровать /u/{0}
+
+> Filtered u/{0}
+u/{0} отфильтрован
+
+> Filter flair ({0})
+Фильтровать флейр ({0})
+
+> Filtered flair {0}
+Флейр {0} отфильтрован
+
+> Filter domain ({0})
+Фильтровать домен ({0})
+
+> Filtered {0}
+{0} отфильтрован
+
+> Hide
+Скрыть
+
+> Mark as read
+Отметить прочитанным
+
+> Share as…
+Поделиться как…
+
+> Stopped watching
+Больше не отслеживается
+
+> Explore domain ({0})
+Открыть домен ({0})
+
+> Filter...
+Фильтр...
+
+> Add r/{0} to multi...
+Добавить r/{0} в мульти...
+
+> Delete post?
+Удалить пост?
+
+> This can't be undone.
+Это нельзя отменить.
+
+## Post layouts
+
+> Collapse
+Свернуть
+
+> Expand
+Развернуть
+
+> [locked]
+[закрыто]
+
+> Locked
+Закрыто
+
+> [you]
+[ты]
+
+> * (last edited {0})
+* (изменено {0})
+
+> Admin
+Админ
+
+> You
+Ты
+
+> Video
+Видео
+
+> [spoiler]
+[спойлер]
+
+## Format: feed names and relative times
+
+> Frontpage
+Главная
+
+> Popular
+Популярное
+
+> just now
+только что
+
+> {0}m
+{0} мин
+
+> {0}h
+{0} ч
+
+> {0}d
+{0} д
+
+> {0}mo
+{0} мес
+
+> {0}y
+{0} г
+
+## Reporting and user tags
+
+> Report reasons
+Причины жалобы
+
+> Couldn't load r/{0}'s rules: {1}
+Не удалось загрузить правила r/{0}: {1}
+
+> Other
+Другое
+
+> Report this comment?
+Пожаловаться на комментарий?
+
+> Report this post?
+Пожаловаться на пост?
+
+> Reason
+Причина
+
+> Tag u/{0}
+Тег для u/{0}
+
+> Tag
+Тег
+
+> Tag name must not be empty.
+Тег не может быть пустым.
+
+> Tag color {0}
+Цвет тега {0}
+
+> Default tag color
+Цвет тега по умолчанию
+
+> Tag added: {0}
+Тег добавлен: {0}
+
+> Tag removed
+Тег удалён
+
+> Remove tag
+Удалить тег
+
+## Crossposts
+
+> crossposted from r/{0}
+кросспост из r/{0}
+
+> Crossposted from r/{0}
+Кросспост из r/{0}
+
+> by u/{0} · see the original comments
+от u/{0} · смотреть исходные комментарии
+
+> Open the original post
+Открыть исходный пост
+
+## Polls
+
+> Poll
+Опрос
+
+> Voting closed
+Голосование закрыто
+
+> Voting ends in {0}
+Голосование закончится через {0}
+
+> Vote on reddit.com
+Голосовать на reddit.com
+
+> Your vote
+Твой голос
+
+## Reminders
+
+> Remind me
+Напомнить
+
+> Remind me...
+Напомнить...
+
+> Reminder
+Напоминание
+
+> Reminders
+Напоминания
+
+> Posts you asked to be reminded of
+Посты с напоминаниями
+
+> Cancel reminder
+Отменить напоминание
+
+> Reminder canceled
+Напоминание отменено
+
+> Reminder in {0}
+Напоминание через {0}
+
+> Reminder set: {0}
+Напоминание установлено: {0}
+
+> In 1 hour
+Через 1 час
+
+> In 3 hours
+Через 3 часа
+
+> Tomorrow
+Завтра
+
+> In 3 days
+Через 3 дня
+
+> In a week
+Через неделю
+
+## Labels on saved posts and comments
+
+> Labels
+Метки
+
+> Labels...
+Метки...
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+Метки сортируют сохранённые посты и комментарии, как папки. Они хранятся только на этом телефоне.
+
+> New label
+Новая метка
+
+> Add label
+Добавить метку
+
+> All labels
+Все метки
+
+> Nothing saved with this label
+С этой меткой ничего не сохранено
+
+## Launcher shortcuts
+
+> New post
+Новый пост
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+Модерировать...
+
+> Moderate r/{0}
+Модерировать r/{0}
+
+> Remove as spam
+Удалить как спам
+
+> Lock
+Закрыть
+
+> Unlock
+Открыть
+
+> Sticky
+Закрепить
+
+> Unsticky
+Открепить
+
+> Sticky (slot 1)
+Закрепить (слот 1)
+
+> Sticky (slot 2)
+Закрепить (слот 2)
+
+> Distinguish as mod
+Отметить как модератора
+
+> Undistinguish
+Снять отметку модератора
+
+> Mark NSFW
+Отметить NSFW
+
+> Unmark NSFW
+Снять NSFW
+
+> Mark as spoiler
+Отметить как спойлер
+
+> Unmark spoiler
+Снять спойлер
+
+> Ignore reports
+Игнорировать жалобы
+
+> Unignore reports
+Не игнорировать жалобы
+
+> Ban u/{0}...
+Забанить u/{0}...
+
+> Mute u/{0}
+Заглушить u/{0}
+
+> Mute u/{0}?
+Заглушить u/{0}?
+
+> They won't be able to message r/{0}'s moderators for a while.
+Какое-то время этот пользователь не сможет писать модераторам r/{0}.
+
+> Ban u/{0} from r/{1}
+Забанить u/{0} в r/{1}
+
+> Length
+Срок
+
+> Permanent
+Навсегда
+
+> 1 day
+1 день
+
+> {0} days
+Дней: {0}
+
+> Reason (seen by mods)
+Причина (видят модераторы)
+
+> Message to u/{0} (optional)
+Сообщение для u/{0} (необязательно)
+
+> Ban
+Забанить
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+Одобрено
+
+> Removed
+Удалено
+
+> Removed as spam
+Удалено как спам
+
+> Unlocked
+Открыто
+
+> Marked NSFW
+Отмечено NSFW
+
+> Unmarked NSFW
+NSFW снято
+
+> Marked as spoiler
+Отмечено как спойлер
+
+> Unmarked spoiler
+Спойлер снят
+
+> Ignoring reports
+Жалобы игнорируются
+
+> Reports back on
+Жалобы снова включены
+
+> Stickied
+Закреплено
+
+> Unstickied
+Откреплено
+
+> Distinguished
+Отмечено как модератор
+
+> Undistinguished
+Отметка модератора снята
+
+> Moderation failed: {0}
+Ошибка модерации: {0}
+
+> Banned u/{0}
+u/{0} забанен
+
+> Couldn't ban: {0}
+Не удалось забанить: {0}
+
+> Muted u/{0}
+u/{0} заглушён
+
+> Couldn't mute: {0}
+Не удалось заглушить: {0}
+
+>> {0} votes
+{0} голос
+{0} голоса
+{0} голосов
+
+> Language
+Язык
+
+> System default
+Как в системе
+
+> AI-translated
+Переведено ИИ
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+Этот перевод сделан ИИ и не проверен человеком, поэтому где-то он может быть неточным или звучать странно.
+
+## Settings screen and search
+
+> Search settings
+Поиск по настройкам
+
+> Recent searches
+Недавние поиски
+
+> No settings match "{0}"
+Нет настроек по запросу «{0}»
+
+> Navigation
+Навигация
+
+> Drawer navigation
+Боковое меню
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+Боковое меню, открываемое по аватару, заменяет нижнюю панель
+
+> Confirm exit
+Подтверждать выход
+
+> Ask before back closes the app
+Спрашивать, прежде чем «Назад» закроет приложение
+
+> Gestures
+Жесты
+
+> Slide to go back
+Свайп назад
+
+> Drag a page to the right to close it
+Потяни страницу вправо, чтобы закрыть её
+
+> Fonts
+Шрифты
+
+> Default search scope
+Где искать по умолчанию
+
+> All of Reddit
+Весь Reddit
+
+> Current community
+Текущее сообщество
+
+> Typeface
+Шрифт
+
+> Base font size
+Базовый размер шрифта
+
+> Tablet mode
+Режим планшета
+
+> On wide screens, a navigation rail replaces the bottom bar
+На широких экранах вместо нижней панели — боковая
+
+> Navigation on the right
+Навигация справа
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+На широких экранах, например на внутреннем экране складного телефона, нижняя панель переезжает на правый край для управления одной рукой
+
+> Dual pane (landscape)
+Две панели (альбомная)
+
+> Show comments next to posts in landscape
+Комментарии рядом с постом в альбомной ориентации
+
+> Dual pane (portrait)
+Две панели (портретная)
+
+> The same in portrait, on wide screens
+То же в портретной ориентации на широких экранах
+
+> Tabbed comments
+Комментарии во вкладках
+
+> Show a post and its comments as tabs
+Пост и комментарии в отдельных вкладках
+
+> Material You colors
+Цвета Material You
+
+> Use your wallpaper's colors
+Брать цвета из обоев
+
+> Theme color
+Цвет темы
+
+> Extra colorful
+Больше цвета
+
+> Tint backgrounds and cards with the accent too
+Окрашивать акцентным цветом ещё и фон и карточки
+
+> Saved themes
+Сохранённые темы
+
+> Preview, save, share and load themes
+Просмотр, сохранение, обмен и загрузка тем
+
+> Theme
+Тема
+
+> Default post layout
+Вид постов по умолчанию
+
+> All layouts
+Все виды
+
+> Post media preview size
+Размер превью медиа в постах
+
+> Show user flair
+Показывать флейр пользователя
+
+> Show profile pictures
+Показывать аватары
+
+> Authors' avatars in comment headers
+Аватары авторов в заголовках комментариев
+
+> Mark new comments
+Отмечать новые комментарии
+
+> Label comments posted since you last opened the thread
+Помечать комментарии, появившиеся с твоего прошлого визита в ветку
+
+> Hide AutoMod comments
+Скрывать комментарии AutoMod
+
+> And the replies to them
+И ответы на них
+
+> Live comments refresh rate
+Частота обновления живых комментариев
+
+> NSFW posts
+NSFW-посты
+
+> Blur NSFW only on Frontpage, Popular & All
+Размывать NSFW только на Главной, в Популярном и All
+
+> Double tap to open NSFW posts
+Двойное нажатие, чтобы открыть NSFW-посты
+
+> On Frontpage, Popular & All
+На Главной, в Популярном и All
+
+> Double tap to open NSFW posts is on: tap twice quickly
+Включено открытие NSFW-постов двойным нажатием: нажми дважды быстро
+
+> Show NSFW previews unblurred everywhere else
+Везде в остальных местах показывать превью NSFW без размытия
+
+> Blur spoiler previews
+Размывать превью спойлеров
+
+> Show post flair
+Показывать флейр поста
+
+> Flair chips on posts in feeds
+Флейры у постов в лентах
+
+> Show post author
+Показывать автора поста
+
+> In feeds
+В лентах
+
+> Display short scores
+Короткий счёт
+
+> 10.6k instead of 10,600
+10.6k вместо 10 600
+
+> Ask to keep a new sort
+Спрашивать о новой сортировке
+
+> When you change a feed's sort, ask whether to always open it that way
+Когда меняешь сортировку ленты, спрашивать, открывать ли её так всегда
+
+> Swipe actions
+Действия свайпом
+
+> Swipe posts
+Свайп постов
+
+> Drag a post left; drag further for the next action
+Потяни пост влево; потяни дальше для следующего действия
+
+> Default comment sort
+Сортировка комментариев по умолчанию
+
+> Collapse all threads by default
+Сворачивать все ветки по умолчанию
+
+> The first time you open a post
+При первом открытии поста
+
+> Initial comment count
+Начальное число комментариев
+
+> Tap to collapse
+Нажатие сворачивает
+
+> Tap a comment to collapse it; hold it for options
+Нажми на комментарий, чтобы свернуть; удерживай для параметров
+
+> Hold a comment to collapse it; tap it for options
+Удерживай комментарий, чтобы свернуть; нажми для параметров
+
+> Comment navigation buttons
+Кнопки навигации по комментариям
+
+> Jump between top-level comments
+Переход между комментариями верхнего уровня
+
+> Volume key navigation
+Навигация клавишами громкости
+
+> Volume buttons jump between top-level comments
+Кнопки громкости переключают комментарии верхнего уровня
+
+> Remember comment position
+Запоминать позицию в комментариях
+
+> Reopen posts where you left off, threads folded as you left them
+Открывать посты с того места, где чтение прервалось, с ветками, свёрнутыми как раньше
+
+> Swipe comments
+Свайп комментариев
+
+> Drag a comment left; drag further for the next action
+Потяни комментарий влево; потяни дальше для следующего действия
+
+> Close images by
+Закрывать картинки
+
+> Single tap
+Одним нажатием
+
+> Single tap, hold for the bar
+Одним нажатием, удержание — панель
+
+> Swiping up or down
+Свайпом вверх или вниз
+
+> Swipe to close
+Свайп для закрытия
+
+> Always show download button
+Всегда показывать кнопку скачивания
+
+> Keep a download button on screen while viewing an image
+Кнопка скачивания всегда на экране при просмотре картинки
+
+> View in feed
+Посмотреть в ленте
+
+> Back to settings
+Назад к настройкам
+
+> Fling videos up or down, and images down, to close them
+Смахни видео вверх или вниз, а картинки вниз, чтобы закрыть
+
+> Fling videos up or down to close them
+Смахни видео вверх или вниз, чтобы закрыть
+
+> Fling images and videos up or down to close them
+Смахни картинки и видео вверх или вниз, чтобы закрыть
+
+> Close videos by
+Закрывать видео
+
+> Swiping up or down, or a single tap
+Свайпом вверх или вниз или одним нажатием
+
+> Hold to preview
+Удержание для превью
+
+> Hold a picture in a feed to see it full screen until you let go
+Удерживай картинку в ленте, чтобы смотреть на весь экран, пока не отпустишь
+
+> Unblur NSFW previews
+Без размытия NSFW-превью
+
+> Holding a blurred NSFW picture shows it unblurred
+Удержание размытой NSFW-картинки показывает её без размытия
+
+> Start videos muted
+Запускать видео без звука
+
+> Display seek bar
+Показывать полосу перемотки
+
+> Display speed controls
+Показывать управление скоростью
+
+> Open links in the app
+Открывать ссылки в приложении
+
+> Custom Tabs instead of your browser app
+Custom Tabs вместо браузера
+
+> Link cards
+Карточки ссылок
+
+> Number links and list them under posts and comments
+Нумеровать ссылки и показывать их списком под постами и комментариями
+
+> Pictures in comments
+Картинки в комментариях
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+Показывать GIF и картинки под комментариями, которые их публикуют или ссылаются на них, вместо ссылок
+
+> Open Reddit links in Faden
+Открывать ссылки Reddit в Faden
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+В «Открывать по умолчанию» добавь reddit.com и redd.it, чтобы ссылки из других приложений открывались здесь
+
+> Couldn't open the app's link settings
+Не удалось открыть настройки ссылок приложения
+
+> Mark posts as read on scroll
+Отмечать прочитанным при прокрутке
+
+> Posts you scroll past in a feed count as read
+Посты, которые ты пролистал в ленте, считаются прочитанными
+
+> Hide read posts
+Скрывать прочитанные посты
+
+> Leave out posts you have already opened when a feed loads
+Не показывать уже открытые посты при загрузке ленты
+
+> Data saving mode
+Режим экономии трафика
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+Экономия трафика не загружает миниатюры и превью в лентах и открывает видео Reddit в SD
+
+> HD Reddit video quality
+HD-качество видео Reddit
+
+> Autoplay
+Автовоспроизведение
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+Видео и GIF играют без звука в режимах «Карточки», «Слайды» и «Свайпы» по одному, если не включена экономия трафика. «Настроить вид» может переопределить это для каждого вида
+
+> As in Data options
+Как в «Данных»
+
+> Per view: Cards, Slides and Swipe mode
+Для каждого вида: «Карточки», «Слайды» и «Свайпы»
+
+> Client ID, redirect URI, user agent
+Client ID, redirect URI, user agent
+
+> Version
+Версия
+
+> What's new
+Что нового
+
+> What changed in each version
+Что изменилось в каждой версии
+
+> Check for updates
+Проверять обновления
+
+> Say when a new version is out on GitHub
+Сообщать о новой версии на GitHub
+
+> Support Faden
+Поддержать Faden
+
+> Donate on Ko-fi. Faden stays free either way
+Донат на Ko-fi. Faden в любом случае останется бесплатным
+
+> Submit feedback
+Отправить отзыв
+
+> Report a bug or suggest an idea on GitHub
+Сообщить об ошибке или предложить идею на GitHub
+
+> Enjoying Faden?
+Нравится Faden?
+
+> Don't show this again
+Больше не показывать
+
+> Donate
+Задонатить
+
+> Not now
+Не сейчас
+
+> Allow notifications to hear about new messages
+Разреши уведомления, чтобы узнавать о новых сообщениях
+
+> Periodically check for new messages
+Периодически проверять новые сообщения
+
+> Check now
+Проверить сейчас
+
+> Look for new messages without waiting for the next check
+Проверить новые сообщения, не дожидаясь следующей проверки
+
+> None yet
+Пока ничего
+
+> Tap Watch on a community to get a notification for each new post
+Нажми «Отслеживать» в сообществе, чтобы получать уведомление о каждом новом посте
+
+> Look for new posts and comments without waiting for the hourly check
+Проверить новые посты и комментарии, не дожидаясь ежечасной проверки
+
+> Checked every hour
+Проверяется каждый час
+
+> Stop watching r/{0}
+Не отслеживать r/{0}
+
+> r/{0} · new comments are checked every hour
+r/{0} · новые комментарии проверяются каждый час
+
+> First swipe action
+Первое действие свайпа
+
+> Second swipe action
+Второе действие свайпа
+
+> Third swipe action
+Третье действие свайпа
+
+## Settings categories
+
+> Appearance
+Оформление
+
+> General
+Общие
+
+> Navigation, gestures, fonts & quick actions
+Навигация, жесты, шрифты и быстрые действия
+
+> Tablet
+Планшет
+
+> Theme management
+Управление темами
+
+> Colors, saved themes & sharing
+Цвета, сохранённые темы и обмен
+
+> Light, dark or auto, and the dark overlay
+Светлая, тёмная или авто, и тёмный фильтр
+
+> View type
+Тип вида
+
+> Customize how posts look
+Настрой, как выглядят посты
+
+> Customize how comments look
+Настрой, как выглядят комментарии
+
+> Content
+Контент
+
+> NSFW, flair, scores, swipe actions & more
+NSFW, флейры, счёт, действия свайпом и другое
+
+> Sorting, navigation, swipe actions & more
+Сортировка, навигация, действия свайпом и другое
+
+> Messaging
+Сообщения
+
+> Message checks, watched communities & posts
+Проверка сообщений, отслеживаемые сообщества и посты
+
+> Media
+Медиа
+
+> Closing the viewer & video playback
+Закрытие просмотрщика и воспроизведение видео
+
+> Link handling
+Ссылки
+
+> In-app browser & link cards
+Встроенный браузер и карточки ссылок
+
+> History
+История
+
+> Marking as read & hiding read posts
+Отметка прочитанного и скрытие прочитанных постов
+
+> Data options
+Данные
+
+> Data saving & video quality
+Экономия трафика и качество видео
+
+> Post filters
+Фильтры постов
+
+> Backup
+Резервная копия
+
+> Backup & restore
+Резервное копирование и восстановление
+
+> Everything else
+Всё остальное
+
+> Reddit API setup & app info
+Настройка Reddit API и о приложении
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+Перенести нижнюю панель на правый край для управления одной рукой
+
+> With Tablet mode on: comments next to posts in landscape
+В режиме планшета: комментарии рядом с постом в альбомной ориентации
+
+> With Tablet mode on: the same in portrait, on wide screens
+В режиме планшета: то же в портретной ориентации на широких экранах
+
+> With Tablet mode on: a post and its comments as tabs
+В режиме планшета: пост и комментарии во вкладках
+
+> Light, dark, black or follow the system
+Светлая, тёмная, чёрная или как в системе
+
+> With Dark overlay on
+При включённом тёмном фильтре
+
+> With NSFW posts set to blur
+Если NSFW-посты размываются
+
+> Post swipe actions
+Действия свайпом для постов
+
+> First, second and third swipe action
+Первое, второе и третье действие свайпа
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+Нажатие сворачивает комментарий, удержание открывает параметры, а не наоборот
+
+> Comment swipe actions
+Действия свайпом для комментариев
+
+> Look for new messages, posts and comments now
+Проверить новые сообщения, посты и комментарии сейчас
+
+> A notification for each new post
+Уведомление о каждом новом посте
+
+> New comments are checked every hour
+Новые комментарии проверяются каждый час
+
+> Single tap, with or without holding for the bar, or swiping up or down
+Одно нажатие, с удержанием для панели или без, или свайп вверх или вниз
+
+> Fling videos and images to close them
+Смахни видео и картинки, чтобы закрыть
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+С удержанием для превью: удержание размытой NSFW-картинки показывает её без размытия
+
+> Links to reddit.com and redd.it from other apps open here
+Ссылки на reddit.com и redd.it из других приложений открываются здесь
+
+## Customize view
+
+> Columns on main screen
+Столбцы на главном экране
+
+> Columns on cover screen
+Столбцы на внешнем экране
+
+> Reset {0} to defaults
+Сбросить {0} по умолчанию
+
+> {0} (this screen)
+{0} (этот экран)
+
+> Preview options
+Параметры превью
+
+> Image options
+Параметры картинок
+
+> Fonts and sizing
+Шрифты и размеры
+
+> Buttons
+Кнопки
+
+> Experimental options
+Экспериментальные параметры
+
+> Selftext options
+Параметры текста поста
+
+> Card options
+Параметры карточек
+
+> Example post
+Пример поста
+
+> Example
+Пример
+
+> Example text post
+Пример текстового поста
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+Так выглядит превью текстового поста в этом виде.\n\nОстальной текст остаётся в ветке.
+
+> Show image previews
+Показывать превью картинок
+
+> Show selftext previews
+Показывать превью текста
+
+> Show subreddit icons
+Показывать иконки сабреддитов
+
+> Shown on Frontpage, All, search etc
+Видны на Главной, в All, поиске и т. д.
+
+> Show a border around selftext
+Рамка вокруг текста поста
+
+> Image above title
+Картинка над заголовком
+
+> Align thumbnail left
+Миниатюра слева
+
+> Thumbnails
+Миниатюры
+
+> Type indicators
+Значки типа
+
+> Limit title to a single line
+Заголовок в одну строку
+
+> Align thumbnail right
+Миниатюра справа
+
+> Preview full height
+Превью на всю высоту
+
+> Preview full width
+Превью на всю ширину
+
+> Preview before title
+Превью перед заголовком
+
+> Full width cards
+Карточки на всю ширину
+
+> Single column only
+Только один столбец
+
+> Full height
+На всю высоту
+
+> This is only shown for subs you moderate
+Видно только в сабах, которые ты модерируешь
+
+> Right aligned voting
+Голосование справа
+
+> Hide all buttons
+Скрыть все кнопки
+
+> Title font size
+Размер шрифта заголовка
+
+> Description font size
+Размер шрифта описания
+
+> Selftext font size
+Размер шрифта текста поста
+
+> Show a thick divider between posts
+Толстый разделитель между постами
+
+> Recommended as this improves post viewability
+Рекомендуем: посты так легче различать
+
+## Theme management
+
+> Light
+Светлая
+
+> Black
+Чёрная
+
+> Dark
+Тёмная
+
+> Automatic
+Автоматически
+
+> Manual selection
+Ручной выбор
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+Цвета берутся из обоев (Material You). Выбери цвет ниже, чтобы использовать его.
+
+> Using the color you picked below.
+Используется цвет, выбранный ниже.
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Используется стандартная палитра Faden. «Автоматически» берёт цвета из обоев.
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Используется стандартная палитра Faden: в этой версии Android нет цветов обоев.
+
+> Mode
+Режим
+
+> Theme color {0}
+Цвет темы {0}
+
+> Default theme color
+Цвет темы по умолчанию
+
+> Classic
+Классическая
+
+> Using the Classic palette, Sync's own colors.
+Используется классическая палитра, собственные цвета Sync.
+
+> Color intensity
+Насыщенность цвета
+
+> Dark tweaks
+Настройки тёмной темы
+
+> Pure black (AMOLED)
+Чистый чёрный (AMOLED)
+
+> Black backgrounds whenever the app is dark
+Чёрный фон, когда приложение в тёмной теме
+
+> Dim the whole app, for reading at night
+Затемнить всё приложение для чтения ночью
+
+> Overlay darkness
+Сила затемнения
+
+> Save the theme you're using to switch back to it later
+Сохрани текущую тему, чтобы вернуться к ней позже
+
+> {0} · In use
+{0} · Используется
+
+> Share {0}
+Поделиться: {0}
+
+> Delete {0}
+Удалить {0}
+
+> Save current theme
+Сохранить текущую тему
+
+> Extra
+Дополнительно
+
+> View palette
+Посмотреть палитру
+
+> The colors the theme in use is built from
+Цвета, из которых собрана текущая тема
+
+> Share theme
+Поделиться темой
+
+> Send the theme you're using as a code to paste
+Отправить текущую тему в виде кода для вставки
+
+> Faden theme
+Тема Faden
+
+> Load theme
+Загрузить тему
+
+> Paste a shared theme code
+Вставь код темы, которым поделились
+
+> Theme {0}
+Тема {0}
+
+> Save theme
+Сохранить тему
+
+> Replaces the saved theme with this name
+Заменит сохранённую тему с таким названием
+
+> Theme code
+Код темы
+
+> That isn't a theme code
+Это не код темы
+
+> Unnamed theme
+Тема без названия
+
+> Loaded theme
+Тема загружена
+
+> Apply and save
+Применить и сохранить
+
+> The theme you're using stays as it is.
+Текущая тема останется как есть.
+
+> Palette
+Палитра
+
+> Primary
+Основной
+
+> On primary
+Текст на основном
+
+> Primary container
+Контейнер основного
+
+> On primary container
+Текст на контейнере основного
+
+> Secondary
+Вторичный
+
+> Secondary container
+Контейнер вторичного
+
+> Tertiary
+Третичный
+
+> Tertiary container
+Контейнер третичного
+
+> Background
+Фон
+
+> Surface
+Поверхность
+
+> Surface container low
+Контейнер поверхности, низкий
+
+> Surface container
+Контейнер поверхности
+
+> Surface container high
+Контейнер поверхности, высокий
+
+> Surface container highest
+Контейнер поверхности, самый высокий
+
+> Surface variant
+Вариант поверхности
+
+> On surface
+Текст на поверхности
+
+> On surface variant
+Текст на варианте поверхности
+
+> Outline
+Контур
+
+> Outline variant
+Вариант контура
+
+> Default color
+Цвет по умолчанию
+
+## Backup
+
+> the saved file doesn't match
+сохранённый файл не совпадает
+
+> Backup saved
+Резервная копия сохранена
+
+> Couldn't save the backup: {0}
+Не удалось сохранить резервную копию: {0}
+
+> Couldn't read the backup: {0}
+Не удалось прочитать резервную копию: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+В резервной копии хранятся настройки, фильтры, теги, избранное, отслеживаемое, черновики и настройка Reddit API этого устройства. Можно добавить и аккаунты, в которые выполнен вход, — под защитой пароля.
+
+> Backup now
+Создать копию
+
+> Clear offline cache
+Очистить офлайн-кэш
+
+> Feeds and threads you've opened, kept so they load offline
+Открытые ленты и ветки, сохранённые для офлайн-доступа
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+Открытые ленты и ветки, сохранённые для офлайн-доступа · {0}
+
+> Save a backup file wherever you choose
+Сохранить файл резервной копии куда захочешь
+
+> Restore from backup
+Восстановить из копии
+
+> Replace this device's data with a backup file
+Заменить данные этого устройства файлом резервной копии
+
+> Undo last restore
+Отменить последнее восстановление
+
+> Put back everything as it was before restoring on {0}
+Вернуть всё как было до восстановления {0}
+
+> Put back everything as it was before restoring
+Вернуть всё как было до восстановления
+
+> Wrong password
+Неверный пароль
+
+> Couldn't restore: {0}
+Не удалось восстановить: {0}
+
+> Undo last restore?
+Отменить последнее восстановление?
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+Всё, включая аккаунты, вернётся к состоянию перед последним восстановлением. Потом Faden перезапустится.
+
+> Couldn't undo: {0}
+Не удалось отменить: {0}
+
+> Undo
+Отменить
+
+> Your data is back as it was before the restore.
+Твои данные снова такие же, как до восстановления.
+
+> The backup was restored.
+Резервная копия восстановлена.
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+В восстановленной настройке API другой client ID, поэтому из аккаунтов, которые здесь были, выполнен выход.
+
+> You can undo this from Settings › Backup.
+Это можно отменить в Настройки › Резервная копия.
+
+> Restore undone
+Восстановление отменено
+
+> Backup restored
+Копия восстановлена
+
+> {0} Faden restarts to load it.
+{0} Faden перезапустится, чтобы загрузить её.
+
+> At least {0} characters
+Минимум символов: {0}
+
+> The passwords don't match
+Пароли не совпадают
+
+> Include signed-in accounts
+Включить аккаунты, в которые выполнен вход
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+При восстановлении вход выполнится сразу. Данные входа шифруются паролем, который понадобится для восстановления; если его забыть, восстановить его нельзя.
+
+> Password
+Пароль
+
+> Confirm password
+Подтверди пароль
+
+> Choose location
+Выбрать место
+
+> Restore from backup?
+Восстановить из копии?
+
+> Backup from {0}
+Копия от {0}
+
+> Replace on this device:
+Заменить на этом устройстве:
+
+> Reddit API setup
+Настройка Reddit API
+
+> Needed for the backed-up accounts' sign-ins
+Нужна для входа в аккаунты из копии
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+Client ID, redirect URI и user agent. Другой client ID выполнит выход из аккаунтов на этом устройстве.
+
+> Signed-in accounts
+Аккаунты с выполненным входом
+
+> Signs in as {0}
+Вход как {0}
+
+> Signs in to the backed-up accounts
+Вход в аккаунты из копии
+
+> Backup password
+Пароль копии
+
+> Accounts on this device stay signed in.
+Аккаунты на этом устройстве останутся в системе.
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+Текущие данные сначала сохранятся, чтобы восстановление можно было отменить. Faden перезапустится, чтобы загрузить копию.
+
+> Restore
+Восстановить
+
+> Wrong password, or the backup is damaged
+Неверный пароль или копия повреждена
+
+> That file isn't a Faden backup
+Этот файл не является копией Faden
+
+> That backup has no version
+У этой копии нет версии
+
+> That backup's version ({0}) isn't valid
+Версия этой копии ({0}) недействительна
+
+> That backup is from a newer Faden; update the app to restore it
+Эта копия из более новой версии Faden; обнови приложение, чтобы её восстановить
+
+> That backup has no data
+В этой копии нет данных
+
+> couldn't write the restored data
+не удалось записать восстановленные данные
+
+> The saved copy is damaged
+Сохранённая копия повреждена
+
+> couldn't write the saved copy
+не удалось записать сохранённую копию
+
+> Favorites, defaults and recently visited
+Избранное, основные и недавно посещённые
+
+> User tags
+Теги пользователей
+
+> Labels on saved posts
+Метки сохранённых постов
+
+> Watched communities and posts
+Отслеживаемые сообщества и посты
+
+> Read posts
+Прочитанные посты
+
+> Comment positions
+Позиции в комментариях
+
+> Recently viewed posts
+Недавно просмотренные посты
+
+> Messages already notified about
+Сообщения, о которых уже было уведомление
+
+## Filters
+
+> Remove all
+Удалить все
+
+> Stop filtering {0}
+Не фильтровать {0}
+
+> Remove all?
+Удалить все?
+
+> Every entry in {0} will be removed.
+Все записи в {0} будут удалены.
+
+> Keyword filters
+Фильтры по словам
+
+> Hide posts by title keywords
+Скрывать посты по словам в заголовке
+
+> Word or phrase in the title
+Слово или фраза в заголовке
+
+> No keyword filters
+Нет фильтров по словам
+
+> Domain filters
+Фильтры по доменам
+
+> Hide posts by domain
+Скрывать посты по домену
+
+> Domain, like example.com
+Домен, например example.com
+
+> No domain filters
+Нет фильтров по доменам
+
+> Subreddit filters
+Фильтры по сабреддитам
+
+> Hide posts by subreddit
+Скрывать посты по сабреддиту
+
+> Community name
+Название сообщества
+
+> No subreddit filters
+Нет фильтров по сабреддитам
+
+> User filters
+Фильтры по пользователям
+
+> Hide posts by users
+Скрывать посты пользователей
+
+> No user filters
+Нет фильтров по пользователям
+
+> Flair filters
+Фильтры по флейрам
+
+> Hide posts by flair (user and link)
+Скрывать посты по флейру (пользователя и поста)
+
+> Flair text, exactly
+Текст флейра, точно
+
+> No flair filters
+Нет фильтров по флейрам
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+Как в системе
+
+> Black (AMOLED)
+Чёрная (AMOLED)
+
+> Compact
+Компактный
+
+> Smaller cards
+Мелкие карточки
+
+> Small cards
+Небольшие карточки
+
+> Cards
+Карточки
+
+> Slides
+Слайды
+
+> Smallest
+Самый мелкий
+
+> Smaller
+Мельче
+
+> Normal
+Обычный
+
+> Larger
+Крупнее
+
+> Largest
+Самый крупный
+
+> Sans serif (system)
+Без засечек (системный)
+
+> Serif
+С засечками
+
+> Auto
+Авто
+
+> Small
+Маленький
+
+> Large
+Большой
+
+> Hide NSFW posts
+Скрывать NSFW-посты
+
+> Blur previews
+Размывать превью
+
+> Show
+Показывать
+
+> Off
+Выкл.
+
+> Every 15 minutes
+Каждые 15 минут
+
+> Every 30 minutes
+Каждые 30 минут
+
+> Every 60 minutes
+Каждые 60 минут
+
+> Every 3 hours
+Каждые 3 часа
+
+> Every 6 hours
+Каждые 6 часов
+
+> Every 12 hours
+Каждые 12 часов
+
+> Every 24 hours
+Каждые 24 часа
+
+> On launch
+При запуске
+
+> WiFi only
+Только по Wi-Fi
+
+> Never
+Никогда
+
+> On mobile data
+По мобильной сети
+
+> All (up to 500)
+Все (до 500)
+
+> Every 2 seconds
+Каждые 2 секунды
+
+> Every 5 seconds
+Каждые 5 секунд
+
+> Every 10 seconds
+Каждые 10 секунд
+
+> Every 15 seconds
+Каждые 15 секунд
+
+> Every 20 seconds
+Каждые 20 секунд
+
+> Every 25 seconds
+Каждые 25 секунд
+
+> Every 30 seconds
+Каждые 30 секунд
+
+> Every 45 seconds
+Каждые 45 секунд
+
+> Every 60 seconds
+Каждые 60 секунд
+
+> Cropped height
+Обрезанная высота
+
+>> Backup saved, with {0} accounts
+Копия сохранена, с {0} аккаунтом
+Копия сохранена, с {0} аккаунтами
+Копия сохранена, с {0} аккаунтами
+
+>> Signed in to {0} accounts from the backup.
+Выполнен вход в {0} аккаунт из копии.
+Выполнен вход в {0} аккаунта из копии.
+Выполнен вход в {0} аккаунтов из копии.
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden бесплатный, без рекламы и слежки, и таким останется. Если он тебе полезен, чаевые на Ko-fi помогут его развитию.
+

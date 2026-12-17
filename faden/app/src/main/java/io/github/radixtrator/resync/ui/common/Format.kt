@@ -46,10 +46,10 @@ object Format {
         else -> oneDecimal(n / 1_000_000.0, "m")
     }
 
-    /** "1.2k", or "1,2k" in German (decimal comma); a ".0" is dropped ("5k"). */
+    /** "1.2k", or "1,2k" where the language writes a decimal comma; a ".0" is dropped ("5k"). */
     private fun oneDecimal(value: Double, unit: String): String {
         val text = String.format(Locale.ROOT, "%.1f", value).removeSuffix(".0")
-        val decimal = if (I18n.locale.language == Locale.GERMAN.language) text.replace('.', ',') else text
+        val decimal = text.replace('.', java.text.DecimalFormatSymbols.getInstance(I18n.locale).decimalSeparator)
         return decimal + unit
     }
 

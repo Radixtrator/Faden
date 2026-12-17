@@ -1,0 +1,3422 @@
+> Drag handle
+Draghandtag
+
+> Seek bar
+Tidslinje
+
+## Composer
+
+> Couldn't send
+Kunde inte skicka
+
+> Reply to "{0}"
+Svar till ”{0}”
+
+> Reply
+Svara
+
+> Edit in "{0}"
+Redigering i ”{0}”
+
+> Edit
+Redigera
+
+> Message
+Meddelande
+
+> Message to {0}
+Meddelande till {0}
+
+> Message to u/{0}
+Meddelande till u/{0}
+
+> Discard
+Släng
+
+> New message
+Nytt meddelande
+
+> Send
+Skicka
+
+> To
+Till
+
+> Subject
+Ämne
+
+> Write something (markdown)
+Skriv något (Markdown)
+
+## Markdown toolbar
+
+> text
+text
+
+> image
+bild
+
+> Couldn't read that image
+Kunde inte läsa bilden
+
+> Couldn't upload the image: {0}
+Kunde inte ladda upp bilden: {0}
+
+> unknown error
+okänt fel
+
+> Preview
+Förhandsvisning
+
+> Drafts
+Utkast
+
+> Image
+Bild
+
+> Link
+Länk
+
+> Quote
+Citat
+
+> Code
+Kod
+
+> Spoiler
+Spoiler
+
+> List
+Lista
+
+> Sup
+Upph
+
+> Block
+Block
+
+> Rule
+Linje
+
+> Info
+Info
+
+> bold
+fet
+
+> italic
+kursiv
+
+> strikethrough
+genomstruken
+
+> spoiler
+spoiler
+
+> superscript
+upphöjd
+
+> inline code
+kod i text
+
+> link
+länk
+
+> quote
+citat
+
+> bulleted list
+punktlista
+
+> numbered list
+numrerad lista
+
+> heading
+rubrik
+
+> code block (4 spaces)
+kodblock (4 mellanslag)
+
+> horizontal rule
+horisontell linje
+
+> community and user links
+länkar till subreddits och användare
+
+> table
+tabell
+
+> two spaces at line end
+två mellanslag i slutet av raden
+
+> line break; a blank line starts a paragraph
+radbrytning; en tom rad startar ett nytt stycke
+
+> Formatting help
+Formateringshjälp
+
+> Close
+Stäng
+
+> Nothing to preview
+Inget att förhandsvisa
+
+> No saved drafts
+Inga sparade utkast
+
+> Draft
+Utkast
+
+> Delete draft
+Radera utkast
+
+## Submit
+
+> Log in to post
+Logga in för att posta
+
+> Couldn't post
+Kunde inte posta
+
+> Posted. Reddit is still processing the photo; check your profile
+Postat. Reddit bearbetar fortfarande bilden; kolla din profil
+
+> Create post
+Skapa inlägg
+
+> Community
+Subreddit
+
+> Flair: {0}
+Flair: {0}
+
+> Add flair
+Lägg till flair
+
+> Community rules
+Subredditens regler
+
+> Text
+Text
+
+> Photo
+Bild
+
+> Title
+Titel
+
+> Choose photos
+Välj bilder
+
+> Add more photos ({0}/{1})
+Lägg till fler bilder ({0}/{1})
+
+> Picture {0}
+Bild {0}
+
+> Remove picture {0}
+Ta bort bild {0}
+
+> {0} pictures make a gallery post
+{0} bilder blir ett galleriinlägg
+
+> Choose a video
+Välj en video
+
+> Choose another video
+Välj en annan video
+
+> Remove video
+Ta bort video
+
+> Up to 15 minutes and 1 GB
+Upp till 15 minuter och 1 GB
+
+> Couldn't read that video
+Kunde inte läsa videon
+
+> Videos can be at most 15 minutes long
+Videor får vara högst 15 minuter långa
+
+> Videos can be at most 1 GB
+Videor får vara högst 1 GB
+
+> That doesn't look like a playable video
+Det ser inte ut som en spelbar video
+
+> Uploading video… {0}%
+Laddar upp video… {0} %
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+Postat. Reddit bearbetar fortfarande videon; den dyker upp bland dina inlägg när den är klar
+
+> Body (optional, markdown)
+Brödtext (valfritt, Markdown)
+
+> NSFW
+NSFW
+
+> Post
+Posta
+
+> Send replies to my inbox
+Skicka svar till min inkorg
+
+> Flair
+Flair
+
+> r/{0} has no flairs you can pick
+r/{0} har inga flairs som du kan välja
+
+> No flair
+Ingen flair
+
+> Couldn't load flairs: {0}
+Kunde inte ladda flairs: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+Kunde inte markera allt som läst: {0}
+
+> Inbox
+Inkorg
+
+> Mark all as read
+Markera allt som läst
+
+> Log in to see your inbox
+Logga in för att se din inkorg
+
+> Log in
+Logga in
+
+> No messages
+Inga meddelanden
+
+> Messages
+Meddelanden
+
+> {0} in r/{1}
+{0} i r/{1}
+
+> to u/{0}
+till u/{0}
+
+> from u/{0}
+från u/{0}
+
+> Context
+Sammanhang
+
+## Mod mail
+
+> Couldn't load this conversation
+Kunde inte ladda konversationen
+
+> Couldn't send the reply
+Kunde inte skicka svaret
+
+> Archived
+Arkiverad
+
+> Unarchived
+Inte längre arkiverad
+
+> Couldn't do that
+Det gick inte
+
+> Back
+Tillbaka
+
+> Mod mail
+Modmail
+
+> Unarchive
+Avarkivera
+
+> Archive
+Arkivera
+
+> Retry
+Försök igen
+
+> mod
+mod
+
+> as subreddit
+som subreddit
+
+> private note
+privat anteckning
+
+> All communities
+Alla subreddits
+
+> All
+Alla
+
+> No mod mail in {0}
+Ingen modmail i {0}
+
+> (no subject)
+(inget ämne)
+
+> archived
+arkiverad
+
+## Profile
+
+> Blocked u/{0}
+Blockerade u/{0}
+
+> Log in again to let Faden block users
+Logga in igen så att Faden kan blockera användare
+
+> Couldn't block u/{0}: {1}
+Kunde inte blockera u/{0}: {1}
+
+> Nothing to show
+Inget att visa
+
+> {0} karma
+{0} karma
+
+> About
+Om
+
+> Trophies
+Troféer
+
+> Tag user
+Tagga användare
+
+> Share
+Dela
+
+> Block u/{0}?
+Blockera u/{0}?
+
+> You won't see their posts and comments, and they can't message you.
+Du ser inte längre personens inlägg och kommentarer, och personen kan inte skicka meddelanden till dig.
+
+> Cancel
+Avbryt
+
+> Sort
+Sortera
+
+> This user has no public description
+Den här användaren har ingen offentlig beskrivning
+
+> Couldn't load trophies: {0}
+Kunde inte ladda troféer: {0}
+
+> No trophies yet
+Inga troféer än
+
+## Login
+
+> Login failed: state mismatch. Try again.
+Inloggningen misslyckades: state stämmer inte. Försök igen.
+
+> Reddit said: {0}
+Reddit svarade: {0}
+
+> Reddit didn't return a login code.
+Reddit skickade ingen inloggningskod.
+
+> Login failed
+Inloggningen misslyckades
+
+> Log in to Reddit
+Logga in på Reddit
+
+## Setup
+
+> Reddit API
+Reddit-API
+
+> Connect to Reddit
+Anslut till Reddit
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+Den 31 oktober 2026 stängde Reddit av alla API-appar som inte är registrerade på deras officiella Developer Platform. Appar som folk skapat åt sig själva fungerar inte längre, och du kan inte skapa en ny. Faden använder ett klient-ID som du anger. Det sparas bara på den här enheten.
+
+> Where to get one
+Var du hittar ett
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+RedReaders klient-ID stöds fortfarande av Reddit, så du kan använda det.
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Följ API-guiden från Boost for Reddit (länk nedan).
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. Logga in i RedReader en gång. Reddit mejlar dig ”App ID: …”.
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. Klistra in hela raden nedan. Behåll standardvärdena för omdirigerings-URI och user agent.
+
+> Open the API setup guide
+Öppna API-guiden
+
+> Client ID
+Klient-ID
+
+> That doesn't look like a client ID
+Det ser inte ut som ett klient-ID
+
+> Will use: {0}
+Används: {0}
+
+> Redirect URI
+Omdirigerings-URI
+
+> Must match the app the client ID belongs to exactly
+Måste exakt matcha appen som klient-ID:t hör till
+
+> User agent
+User agent
+
+> Save
+Spara
+
+> Debug: browse bundled demo data instead
+Debug: bläddra i medföljande demodata i stället
+
+## Media
+
+> Image resolution: {0}x{1}
+Bildupplösning: {0}x{1}
+
+> File size: {0}
+Filstorlek: {0}
+
+> Download
+Ladda ner
+
+> Couldn't load image
+Kunde inte ladda bilden
+
+> Comments
+Kommentarer
+
+> Open in browser
+Öppna i webbläsare
+
+> Link copied
+Länk kopierad
+
+> Share image file
+Dela bildfil
+
+> Share video file
+Dela videofil
+
+> Share link
+Dela länk
+
+> Copy link
+Kopiera länk
+
+> Saving needs storage access
+Faden behöver lagringsåtkomst för att spara
+
+> Couldn't reach {0}
+Kunde inte nå {0}
+
+> This Streamable clip was removed
+Det här Streamable-klippet har tagits bort
+
+> Streamable sent no video
+Streamable skickade ingen video
+
+> Streamable is still processing this clip
+Streamable bearbetar fortfarande klippet
+
+> Can't play this video ({0})
+Kan inte spela upp videon ({0})
+
+> Restart
+Starta om
+
+> Pause
+Pausa
+
+> Play
+Spela upp
+
+> Unmute
+Slå på ljud
+
+> Mute
+Stäng av ljud
+
+> More
+Mer
+
+> Slower
+Långsammare
+
+> Faster
+Snabbare
+
+>> {0} messages
+{0} meddelande
+{0} meddelanden
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+Ingen kraschrapport sparades.
+
+> Faden crashed
+Faden kraschade
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+Skicka gärna den här rapporten till utvecklaren (Dela eller Kopiera nedan). Den visar vad som gick fel.
+
+> Copied
+Kopierat
+
+> Faden crash report
+Kraschrapport för Faden
+
+> Share crash report
+Dela kraschrapport
+
+> Reopen
+Öppna igen
+
+> Best
+Bäst
+
+> Hot
+Hett
+
+> New
+Nytt
+
+> Rising
+På uppgång
+
+> Top
+Topp
+
+> Controversial
+Kontroversiellt
+
+> Hour
+Timme
+
+> Day
+Dag
+
+> Week
+Vecka
+
+> Month
+Månad
+
+> Year
+År
+
+> Overview
+Översikt
+
+> Submitted
+Postat
+
+> Upvoted
+Uppröstat
+
+> Downvoted
+Nedröstat
+
+> Saved
+Sparat
+
+> Hidden
+Dolt
+
+> Top: this week
+Topp: den här veckan
+
+> Top: all time
+Topp: genom tiderna
+
+> Unread
+Oläst
+
+> DMs
+DM
+
+> Sent
+Skickat
+
+> Comment replies
+Kommentarssvar
+
+> Post replies
+Inläggssvar
+
+> Mentions
+Omnämnanden
+
+> Mod
+Mod
+
+> Mod unread
+Mod oläst
+
+> Relevance
+Relevans
+
+> Search
+Sök
+
+> Subreddit
+Subreddit
+
+> Community, e.g. pics
+Subreddit, t.ex. pics
+
+> Custom feed
+Eget flöde
+
+> Multireddit, e.g. username/feedname
+Multireddit, t.ex. användarnamn/flödesnamn
+
+> Profile
+Profil
+
+> Username
+Användarnamn
+
+> Domain
+Domän
+
+> Domain, e.g. imgur.com
+Domän, t.ex. imgur.com
+
+> Old
+Äldst
+
+> Q&A
+Frågor & svar
+
+> Modqueue
+Modkö
+
+> Reports
+Rapporter
+
+> Spam
+Spam
+
+> Edited
+Redigerat
+
+> Unmoderated
+Omodererat
+
+> In progress
+Pågår
+
+> Favorites
+Favoriter
+
+> Feeds
+Flöden
+
+> Custom feeds
+Egna flöden
+
+> Subscriptions
+Prenumerationer
+
+> Follows
+Följer
+
+> Moderated
+Modererar
+
+> Most visited
+Mest besökta
+
+> Downloading…
+Laddar ner…
+
+> Saved to {0}
+Sparad i {0}
+
+> Download failed: {0}
+Nedladdningen misslyckades: {0}
+
+> Getting the file ready…
+Förbereder filen…
+
+> Couldn't share the file: {0}
+Kunde inte dela filen: {0}
+
+> no video in the DASH playlist
+ingen video i DASH-spellistan
+
+> couldn't create the file
+kunde inte skapa filen
+
+> couldn't open the file
+kunde inte öppna filen
+
+> This RedGifs clip was removed
+Det här RedGifs-klippet har tagits bort
+
+> RedGifs sent no video
+RedGifs skickade ingen video
+
+> RedGifs sent no token
+RedGifs skickade ingen token
+
+> Reddit API isn't set up yet
+Reddit-API:t är inte konfigurerat än
+
+> Reddit didn't return a refresh token
+Reddit skickade ingen refresh-token
+
+> Couldn't read the account name
+Kunde inte läsa kontonamnet
+
+> Reddit didn't offer an upload
+Reddit erbjöd ingen uppladdning
+
+> Reddit's upload form had no key
+Reddits uppladdningsformulär saknade nyckel
+
+> Image upload failed ({0})
+Bilduppladdningen misslyckades ({0})
+
+> Reddit didn't return an access token
+Reddit skickade ingen åtkomsttoken
+
+> u/{0} isn't signed in any more
+u/{0} är inte längre inloggad
+
+> Demo data is only bundled in debug builds
+Demodata finns bara i debug-byggen
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit avvisade inloggningen (401). Försök logga in igen.
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit nekade förfrågan (403). Den kan vara privat, i karantän eller blockerad för det här klient-ID:t.
+
+> Not found (404).
+Hittades inte (404).
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Begränsad av Reddit (429). Vänta en minut.
+
+> Reddit is having trouble ({0}).
+Reddit har problem ({0}).
+
+> Request failed ({0}).
+Förfrågan misslyckades ({0}).
+
+> Login expired or was revoked. Log in again.
+Inloggningen har gått ut eller återkallats. Logga in igen.
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit avvisade klient-ID:t. Kontrollera det i Inställningar.
+
+> Couldn't get a Reddit token ({0}).
+Kunde inte hämta en Reddit-token ({0}).
+
+> No user data
+Inga användardata
+
+> Reddit didn't return the new post
+Reddit skickade inte det nya inlägget
+
+> Reddit didn't return the conversation
+Reddit skickade inte konversationen
+
+> Comment page has no post
+Kommentarssidan har inget inlägg
+
+> r/{0} has no wiki page "{1}"
+r/{0} har ingen wikisida ”{1}”
+
+> No info for r/{0}
+Ingen info om r/{0}
+
+> New messages and replies in your inbox
+Nya meddelanden och svar i din inkorg
+
+> Reply to u/{0}
+Svar till u/{0}
+
+> Mark read
+Markera som läst
+
+> Reply sent
+Svar skickat
+
+> Marked read
+Markerat som läst
+
+> Couldn't reach Reddit: {0}
+Kunde inte nå Reddit: {0}
+
+> Watched posts
+Bevakade inlägg
+
+> New comments on posts you watch
+Nya kommentarer på inlägg du bevakar
+
+> Watched communities
+Bevakade subreddits
+
+> New posts in communities you watch
+Nya inlägg i subreddits du bevakar
+
+> Stop watching
+Sluta bevaka
+
+> Stopped watching r/{0}
+Du bevakar inte längre r/{0}
+
+> Stopped watching the post
+Du bevakar inte längre inlägget
+
+> Reported
+Rapporterat
+
+> Couldn't report: {0}
+Kunde inte rapportera: {0}
+
+> couldn't save a copy of the current data
+kunde inte spara en kopia av aktuella data
+
+> Text-to-speech isn't available
+Talsyntes är inte tillgänglig
+
+>> {0} new comments
+{0} ny kommentar
+{0} nya kommentarer
+
+> Offline – showing saved copy
+Offline – visar sparad kopia
+
+> Add r/{0} to a multi
+Lägg till r/{0} i en multi
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+Du har inga egna flöden än. Skapa ett under Utforska › Egna flöden och lägg sedan till subreddits här.
+
+> Removed from {0}
+Borttagen från {0}
+
+> Added to {0}
+Tillagd i {0}
+
+> Couldn't change the feed
+Kunde inte ändra flödet
+
+> Couldn't load your custom feeds: {0}
+Kunde inte ladda dina egna flöden: {0}
+
+> Flair cleared
+Flair borttagen
+
+> Flair set
+Flair satt
+
+> Couldn't set the flair
+Kunde inte sätta flair
+
+> Edit flair
+Redigera flair
+
+> Log in to edit your flair
+Logga in för att redigera din flair
+
+> r/{0} doesn't let you pick a flair
+I r/{0} kan du inte välja flair
+
+> Watching r/{0}: you'll get a notification for each new post
+Bevakar r/{0}: du får en avisering för varje nytt inlägg
+
+> Allow notifications to watch communities
+Tillåt aviseringar för att bevaka subreddits
+
+> Back to {0}
+Tillbaka till {0}
+
+> Pages
+Sidor
+
+> Contents
+Innehåll
+
+> Couldn't load the wiki: {0}
+Kunde inte ladda wikin: {0}
+
+> Post flairs
+Inläggsflairs
+
+> r/{0} has no post flairs
+r/{0} har inga inläggsflairs
+
+> Couldn't load post flairs: {0}
+Kunde inte ladda inläggsflairs: {0}
+
+> Rules
+Regler
+
+> r/{0} has no rules listed
+r/{0} har inga regler angivna
+
+> Couldn't load the rules: {0}
+Kunde inte ladda reglerna: {0}
+
+> Moderators
+Moderatorer
+
+> Couldn't load the moderators: {0}
+Kunde inte ladda moderatorerna: {0}
+
+> No comments here
+Inga kommentarer här
+
+> No posts here
+Inga inlägg här
+
+> Settings
+Inställningar
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+Sorterat efter {0} för tillfället. Slå på ”Fråga om ny sortering ska behållas” för att behålla sorteringar.
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+Frågar inte igen. Inställningar › Inläggsalternativ › ”Fråga om ny sortering ska behållas” slår på det igen.
+
+> Always use {0}?
+Alltid använda {0}?
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+Öppna {0} sorterat efter {1} från och med nu? Frågan ställs bara en gång; du kan slå på den igen under Inställningar › Inläggsalternativ.
+
+> Always
+Alltid
+
+> Just this time
+Bara den här gången
+
+> Joined
+Gått med
+
+> Join
+Gå med
+
+> Wiki
+Wiki
+
+> Flairs
+Flairs
+
+> Watching
+Bevakar
+
+> Watch
+Bevaka
+
+> Change view
+Byt vy
+
+> Random
+Slumpa
+
+> [score hidden]
+[poäng dold]
+
+> Subreddit sort
+Subreddit-sortering
+
+> Customize view
+Anpassa vy
+
+> Couldn't load community info: {0}
+Kunde inte ladda info om subredditen: {0}
+
+> Couldn't update subscription: {0}
+Kunde inte uppdatera prenumerationen: {0}
+
+> Moderator
+Moderator
+
+> Nothing in {0}
+Inget i {0}
+
+> Approve
+Godkänn
+
+> Remove
+Ta bort
+
+> Name
+Namn
+
+> Delete {0}?
+Radera {0}?
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+Det egna flödet raderas från ditt Reddit-konto. Du är kvar som medlem i dess subreddits.
+
+> Delete
+Radera
+
+> Couldn't add r/{0}: {1}
+Kunde inte lägga till r/{0}: {1}
+
+> Couldn't remove r/{0}: {1}
+Kunde inte ta bort r/{0}: {1}
+
+> Add a community
+Lägg till en subreddit
+
+> Add
+Lägg till
+
+> No communities yet
+Inga subreddits än
+
+> Remove r/{0}
+Ta bort r/{0}
+
+> View wiki
+Visa wiki
+
+> Filter by flair
+Filtrera efter flair
+
+> View rules
+Visa regler
+
+> Add to multi
+Lägg till i multi
+
+> Message mods
+Skriv till moddarna
+
+> View mods
+Visa moddar
+
+> Mod tools
+Modverktyg
+
+> Favorite
+Favoritmarkera
+
+> Switch feed
+Byt flöde
+
+> This sub has no posts
+Den här subredditen har inga inlägg
+
+> Gallery
+Galleri
+
+> Play video
+Spela upp video
+
+> Open link
+Öppna länk
+
+> Upvote
+Rösta upp
+
+> Downvote
+Rösta ner
+
+> Unsave
+Sluta spara
+
+> Post options
+Inläggsalternativ
+
+> Hide read
+Dölj lästa
+
+> Submit
+Posta
+
+> YouTube video
+YouTube-video
+
+> Dark mode
+Mörkt läge
+
+> Swipe mode
+Svepläge
+
+> Refresh
+Uppdatera
+
+> Dark overlay
+Mörk överlagring
+
+> Data saving
+Datasparläge
+
+> Explore
+Utforska
+
+> Filters
+Filter
+
+> Random nsfw
+Slumpa NSFW
+
+> Recently viewed
+Nyligen visade
+
+> Scroll to top
+Till toppen
+
+> Toggle account
+Byt konto
+
+> Watched
+Bevakade
+
+> Switched to u/{0}
+Bytte till u/{0}
+
+> Switch to u/{0}
+Byt till u/{0}
+
+> More actions
+Fler åtgärder
+
+> Posts
+Inlägg
+
+> More actions options
+Alternativ för fler åtgärder
+
+> Action visibility
+Synliga åtgärder
+
+> Show all actions
+Visa alla åtgärder
+
+> Anonymous
+Anonym
+
+> Accounts
+Konton
+
+> Account
+Konto
+
+> Log out
+Logga ut
+
+> Add account
+Lägg till konto
+
+> Log out u/{0}?
+Logga ut u/{0}?
+
+> Faden forgets this account on this device.
+Faden glömmer det här kontot på den här enheten.
+
+> that name is taken
+namnet är upptaget
+
+> Recently searched & visited
+Nyligen sökta & besökta
+
+> New custom feed
+Nytt eget flöde
+
+> Create
+Skapa
+
+> Couldn't create {0}
+Kunde inte skapa {0}
+
+> Rename custom feed
+Byt namn på eget flöde
+
+> Rename
+Byt namn
+
+> Couldn't rename {0}
+Kunde inte byta namn på {0}
+
+> Couldn't delete {0}
+Kunde inte radera {0}
+
+> Deleted {0}
+Raderade {0}
+
+> Search all
+Sök överallt
+
+> Search r/{0}
+Sök i r/{0}
+
+> Subscribed
+Prenumererar
+
+> Suggested subreddit results
+Föreslagna subreddits
+
+> Search all subs
+Sök bland alla subreddits
+
+> {0} subs
+{0} subreddits
+
+> Actions
+Åtgärder
+
+> Open u/{0}
+Öppna u/{0}
+
+> Open r/{0}
+Öppna r/{0}
+
+> Collapse {0}
+Fäll ihop {0}
+
+> Expand {0}
+Fäll ut {0}
+
+> Default
+Standard
+
+> Empty
+Tom
+
+> Options for {0}
+Alternativ för {0}
+
+> Unfavorite
+Ta bort favorit
+
+> Set as default
+Ange som standard
+
+> Manage communities
+Hantera subreddits
+
+> Move up
+Flytta upp
+
+> Move down
+Flytta ner
+
+> Unsubscribe
+Avsluta prenumeration
+
+> Reset viewed
+Nollställ besökta
+
+> "{0}"
+”{0}”
+
+> "{0}" in /r/{1}
+”{0}” i /r/{1}
+
+> Explore options
+Alternativ för Utforska
+
+> Show {0}
+Visa {0}
+
+> Duplicate favorites
+Visa favoriter även i prenumerationer
+
+> Reload subscriptions
+Ladda om prenumerationer
+
+> Clear search history
+Rensa sökhistorik
+
+> Clear most visited
+Rensa mest besökta
+
+> Search...
+Sök…
+
+> Clear
+Rensa
+
+> Faden was updated
+Faden har uppdaterats
+
+> Nothing listed for this version.
+Inget listat för den här versionen.
+
+> Version {0}
+Version {0}
+
+> OK
+OK
+
+> View release
+Visa release
+
+> Faden {0} is out
+Faden {0} är här
+
+> A new version is available on GitHub.
+En ny version finns på GitHub.
+
+> What's new:
+Nyheter:
+
+> Later
+Senare
+
+> Search Reddit
+Sök på Reddit
+
+> Communities
+Subreddits
+
+> Search for posts
+Sök efter inlägg
+
+> No posts found
+Inga inlägg hittades
+
+> Options
+Alternativ
+
+> Only in r/{0}
+Bara i r/{0}
+
+> Search for communities
+Sök efter subreddits
+
+> No communities found
+Inga subreddits hittades
+
+> Subreddit name
+Subredditens namn
+
+> username/feedname
+användarnamn/flödesnamn
+
+> Search subs
+Sök subreddits
+
+> Search communities
+Sök bland subreddits
+
+> example.com
+exempel.se
+
+> Edit current
+Redigera sökning
+
+> Change
+Ändra
+
+> No app can open {0}
+Ingen app kan öppna {0}
+
+> Show posts with this flair
+Visa inlägg med den här flairen
+
+> Couldn't find a random community
+Kunde inte hitta en slumpad subreddit
+
+> Finding a random community…
+Letar efter en slumpad subreddit…
+
+> Next random
+Nästa slumpade
+
+> Nothing here yet
+Inget här än
+
+> You've reached the end
+Du har nått slutet
+
+> Couldn't load this
+Kunde inte ladda det här
+
+> Something went wrong
+Något gick fel
+
+> Log in first
+Logga in först
+
+> Vote failed: {0}
+Röstningen misslyckades: {0}
+
+> Save failed: {0}
+Det gick inte att spara: {0}
+
+> Post hidden
+Inlägget doldes
+
+> Hide failed: {0}
+Det gick inte att dölja: {0}
+
+> Delete failed: {0}
+Det gick inte att radera: {0}
+
+> Exit Faden?
+Avsluta Faden?
+
+> Don't ask again
+Fråga inte igen
+
+> Exit
+Avsluta
+
+>> {0} points
+{0} poäng
+{0} poäng
+
+>> {0} comments
+{0} kommentar
+{0} kommentarer
+
+>> {0} members
+{0} medlem
+{0} medlemmar
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+Inlägg
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · Live
+
+> Search comments
+Sök i kommentarer
+
+> Sort comments
+Sortera kommentarer
+
+> Comment actions
+Kommentarsåtgärder
+
+> Previous comment
+Föregående kommentar
+
+> Next comment
+Nästa kommentar
+
+> Reply to post
+Svara på inlägget
+
+> Viewing a single thread
+Du ser en enskild tråd
+
+> View all comments
+Visa alla kommentarer
+
+> No comments yet
+Inga kommentarer än
+
+> Comments ({0})
+Kommentarer ({0})
+
+## Comment actions sheet
+
+> Collapse all
+Fäll ihop alla
+
+> Recents
+Senaste
+
+> Sports mode
+Sportläge
+
+> Read aloud
+Läs upp
+
+> Other discussions
+Andra diskussioner
+
+> View images
+Visa bilder
+
+> Translate
+Översätt
+
+> Couldn't load r/{0}: {1}
+Kunde inte ladda r/{0}: {1}
+
+## Post header
+
+> {0}% upvoted
+{0} % uppröstat
+
+## Comments
+
+> [pinned]
+[fäst]
+
+> Pinned
+Fäst
+
+> Go to parent
+Gå till föregående nivå
+
+> Comment options
+Kommentarsalternativ
+
+> Continue this thread
+Fortsätt tråden
+
+> View more ({0})
+Visa fler ({0})
+
+> Comment sort
+Kommentarssortering
+
+> Copy
+Kopiera
+
+> Copy text
+Kopiera text
+
+> Copy permalink
+Kopiera permalänk
+
+> Copy username
+Kopiera användarnamn
+
+> Select text
+Markera text
+
+> Copy...
+Kopiera…
+
+> Report
+Rapportera
+
+> Stop reading
+Sluta läsa upp
+
+> Done
+Klar
+
+> Delete comment?
+Radera kommentaren?
+
+> No matching comments
+Inga matchande kommentarer
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+Sportläge · nya kommentarer var {0} s
+
+> Refresh now
+Uppdatera nu
+
+> Stop sports mode
+Avsluta sportläge
+
+> Reading {0} of {1}
+Läser {0} av {1}
+
+> Previous
+Föregående
+
+> Next
+Nästa
+
+> Reader options
+Uppläsningsalternativ
+
+> Read replies
+Läs upp svar
+
+> Speed
+Hastighet
+
+> No recently viewed posts
+Inga nyligen visade inlägg
+
+> u/{0} · reply
+u/{0} · svar
+
+> {0} replies.
+{0} svarar.
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+Kunde inte ladda svar: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+Bevakar: du får en avisering när nya kommentarer kommer
+
+> Allow notifications to watch posts
+Tillåt aviseringar för att bevaka inlägg
+
+> Include title
+Ta med titeln
+
+> Post preview
+Förhandsvisning av inlägg
+
+> Image file
+Bildfil
+
+> Video file
+Videofil
+
+> Post comments
+Inläggets kommentarer
+
+> Copy title
+Kopiera titel
+
+> Filter
+Filtrera
+
+> Filter /r/{0}
+Filtrera /r/{0}
+
+> Filtered r/{0}
+Filtrerade r/{0}
+
+> Filter /u/{0}
+Filtrera /u/{0}
+
+> Filtered u/{0}
+Filtrerade u/{0}
+
+> Filter flair ({0})
+Filtrera flair ({0})
+
+> Filtered flair {0}
+Filtrerade flair {0}
+
+> Filter domain ({0})
+Filtrera domän ({0})
+
+> Filtered {0}
+Filtrerade {0}
+
+> Hide
+Dölj
+
+> Mark as read
+Markera som läst
+
+> Share as…
+Dela som…
+
+> Stopped watching
+Bevakning avslutad
+
+> Explore domain ({0})
+Utforska domän ({0})
+
+> Filter...
+Filtrera…
+
+> Add r/{0} to multi...
+Lägg till r/{0} i multi…
+
+> Delete post?
+Radera inlägget?
+
+> This can't be undone.
+Det går inte att ångra.
+
+## Post layouts
+
+> Collapse
+Fäll ihop
+
+> Expand
+Fäll ut
+
+> [locked]
+[låst]
+
+> Locked
+Låst
+
+> [you]
+[du]
+
+> * (last edited {0})
+* (senast redigerad {0})
+
+> Admin
+Admin
+
+> You
+Du
+
+> Video
+Video
+
+> [spoiler]
+[spoiler]
+
+## Format: feed names and relative times
+
+> Frontpage
+Startsida
+
+> Popular
+Populärt
+
+> just now
+nyss
+
+> {0}m
+{0} min
+
+> {0}h
+{0} h
+
+> {0}d
+{0} d
+
+> {0}mo
+{0} mån
+
+> {0}y
+{0} år
+
+## Reporting and user tags
+
+> Report reasons
+Rapporteringsorsaker
+
+> Couldn't load r/{0}'s rules: {1}
+Kunde inte ladda reglerna för r/{0}: {1}
+
+> Other
+Annat
+
+> Report this comment?
+Rapportera kommentaren?
+
+> Report this post?
+Rapportera inlägget?
+
+> Reason
+Orsak
+
+> Tag u/{0}
+Tagga u/{0}
+
+> Tag
+Tagg
+
+> Tag name must not be empty.
+Taggen får inte vara tom.
+
+> Tag color {0}
+Taggfärg {0}
+
+> Default tag color
+Standardfärg för tagg
+
+> Tag added: {0}
+Tagg tillagd: {0}
+
+> Tag removed
+Tagg borttagen
+
+> Remove tag
+Ta bort tagg
+
+## Crossposts
+
+> crossposted from r/{0}
+crosspostat från r/{0}
+
+> Crossposted from r/{0}
+Crosspostat från r/{0}
+
+> by u/{0} · see the original comments
+av u/{0} · se de ursprungliga kommentarerna
+
+> Open the original post
+Öppna originalinlägget
+
+## Polls
+
+> Poll
+Omröstning
+
+> Voting closed
+Omröstningen är stängd
+
+> Voting ends in {0}
+Omröstningen stänger om {0}
+
+> Vote on reddit.com
+Rösta på reddit.com
+
+> Your vote
+Din röst
+
+## Reminders
+
+> Remind me
+Påminn mig
+
+> Remind me...
+Påminn mig…
+
+> Reminder
+Påminnelse
+
+> Reminders
+Påminnelser
+
+> Posts you asked to be reminded of
+Inlägg som du ville bli påmind om
+
+> Cancel reminder
+Avbryt påminnelse
+
+> Reminder canceled
+Påminnelsen avbröts
+
+> Reminder in {0}
+Påminnelse om {0}
+
+> Reminder set: {0}
+Påminnelse satt: {0}
+
+> In 1 hour
+Om 1 timme
+
+> In 3 hours
+Om 3 timmar
+
+> Tomorrow
+I morgon
+
+> In 3 days
+Om 3 dagar
+
+> In a week
+Om en vecka
+
+## Labels on saved posts and comments
+
+> Labels
+Etiketter
+
+> Labels...
+Etiketter…
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+Etiketter sorterar dina sparade inlägg och kommentarer, som mappar. De stannar på den här telefonen.
+
+> New label
+Ny etikett
+
+> Add label
+Lägg till etikett
+
+> All labels
+Alla etiketter
+
+> Nothing saved with this label
+Inget sparat med den här etiketten
+
+## Launcher shortcuts
+
+> New post
+Nytt inlägg
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+Moderera…
+
+> Moderate r/{0}
+Moderera r/{0}
+
+> Remove as spam
+Ta bort som spam
+
+> Lock
+Lås
+
+> Unlock
+Lås upp
+
+> Sticky
+Fäst
+
+> Unsticky
+Lossa
+
+> Sticky (slot 1)
+Fäst (plats 1)
+
+> Sticky (slot 2)
+Fäst (plats 2)
+
+> Distinguish as mod
+Markera som mod
+
+> Undistinguish
+Ta bort mod-markering
+
+> Mark NSFW
+Markera som NSFW
+
+> Unmark NSFW
+Ta bort NSFW-markering
+
+> Mark as spoiler
+Markera som spoiler
+
+> Unmark spoiler
+Ta bort spoiler-markering
+
+> Ignore reports
+Ignorera rapporter
+
+> Unignore reports
+Sluta ignorera rapporter
+
+> Ban u/{0}...
+Banna u/{0}…
+
+> Mute u/{0}
+Tysta u/{0}
+
+> Mute u/{0}?
+Tysta u/{0}?
+
+> They won't be able to message r/{0}'s moderators for a while.
+Personen kan inte skicka meddelanden till moderatorerna i r/{0} på ett tag.
+
+> Ban u/{0} from r/{1}
+Banna u/{0} från r/{1}
+
+> Length
+Längd
+
+> Permanent
+Permanent
+
+> 1 day
+1 dag
+
+> {0} days
+{0} dagar
+
+> Reason (seen by mods)
+Orsak (syns bara för moddar)
+
+> Message to u/{0} (optional)
+Meddelande till u/{0} (valfritt)
+
+> Ban
+Banna
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+Godkänt
+
+> Removed
+Borttaget
+
+> Removed as spam
+Borttaget som spam
+
+> Unlocked
+Upplåst
+
+> Marked NSFW
+Markerat som NSFW
+
+> Unmarked NSFW
+NSFW-markering borttagen
+
+> Marked as spoiler
+Markerat som spoiler
+
+> Unmarked spoiler
+Spoiler-markering borttagen
+
+> Ignoring reports
+Rapporter ignoreras
+
+> Reports back on
+Rapporter på igen
+
+> Stickied
+Fäst
+
+> Unstickied
+Lossad
+
+> Distinguished
+Markerat som mod
+
+> Undistinguished
+Mod-markering borttagen
+
+> Moderation failed: {0}
+Modereringen misslyckades: {0}
+
+> Banned u/{0}
+Bannade u/{0}
+
+> Couldn't ban: {0}
+Kunde inte banna: {0}
+
+> Muted u/{0}
+Tystade u/{0}
+
+> Couldn't mute: {0}
+Kunde inte tysta: {0}
+
+>> {0} votes
+{0} röst
+{0} röster
+
+> Language
+Språk
+
+> System default
+Systemets standard
+
+> AI-translated
+AI-översatt
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+Den här översättningen är gjord av AI och har inte granskats av en människa, så en del kan vara fel eller låta konstigt.
+
+## Settings screen and search
+
+> Search settings
+Sök i inställningar
+
+> Recent searches
+Senaste sökningar
+
+> No settings match "{0}"
+Inga inställningar matchar ”{0}”
+
+> Navigation
+Navigering
+
+> Drawer navigation
+Sidomeny
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+En sidomeny som öppnas från din avatar ersätter nedre fältet
+
+> Confirm exit
+Bekräfta avslut
+
+> Ask before back closes the app
+Fråga innan Tillbaka stänger appen
+
+> Gestures
+Gester
+
+> Slide to go back
+Svep för att gå tillbaka
+
+> Drag a page to the right to close it
+Dra en sida åt höger för att stänga den
+
+> Fonts
+Typsnitt
+
+> Default search scope
+Standardområde för sökning
+
+> All of Reddit
+Hela Reddit
+
+> Current community
+Aktuell subreddit
+
+> Typeface
+Typsnitt
+
+> Base font size
+Grundstorlek för text
+
+> Tablet mode
+Surfplatteläge
+
+> On wide screens, a navigation rail replaces the bottom bar
+På breda skärmar ersätts nedre fältet av en sidolist
+
+> Navigation on the right
+Navigering till höger
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+På breda skärmar, som en vikbar telefons inre skärm, flyttas nedre fältet till en list vid högerkanten för enhandsanvändning
+
+> Dual pane (landscape)
+Två kolumner (liggande)
+
+> Show comments next to posts in landscape
+Visa kommentarer bredvid inlägg i liggande läge
+
+> Dual pane (portrait)
+Två kolumner (stående)
+
+> The same in portrait, on wide screens
+Samma sak i stående läge, på breda skärmar
+
+> Tabbed comments
+Kommentarer i flikar
+
+> Show a post and its comments as tabs
+Visa ett inlägg och dess kommentarer som flikar
+
+> Material You colors
+Material You-färger
+
+> Use your wallpaper's colors
+Använd färgerna från din bakgrundsbild
+
+> Theme color
+Temafärg
+
+> Extra colorful
+Extra färgglatt
+
+> Tint backgrounds and cards with the accent too
+Färga även bakgrunder och kort med accentfärgen
+
+> Saved themes
+Sparade teman
+
+> Preview, save, share and load themes
+Förhandsvisa, spara, dela och ladda teman
+
+> Theme
+Tema
+
+> Default post layout
+Standardlayout för inlägg
+
+> All layouts
+Alla layouter
+
+> Post media preview size
+Storlek på medieförhandsvisning i inlägg
+
+> Show user flair
+Visa användarflair
+
+> Show profile pictures
+Visa profilbilder
+
+> Authors' avatars in comment headers
+Skribenternas avatarer i kommentarshuvuden
+
+> Mark new comments
+Markera nya kommentarer
+
+> Label comments posted since you last opened the thread
+Märk kommentarer som postats sedan du senast öppnade tråden
+
+> Hide AutoMod comments
+Dölj AutoMod-kommentarer
+
+> And the replies to them
+Och svaren på dem
+
+> Live comments refresh rate
+Uppdateringsintervall för livekommentarer
+
+> NSFW posts
+NSFW-inlägg
+
+> Blur NSFW only on Frontpage, Popular & All
+Sudda NSFW bara på Startsida, Populärt & Alla
+
+> Double tap to open NSFW posts
+Dubbeltryck för att öppna NSFW-inlägg
+
+> On Frontpage, Popular & All
+På Startsida, Populärt & Alla
+
+> Double tap to open NSFW posts is on: tap twice quickly
+Dubbeltryck för att öppna NSFW-inlägg är på: tryck två gånger snabbt
+
+> Show NSFW previews unblurred everywhere else
+Visa NSFW-förhandsvisningar osuddade överallt annars
+
+> Blur spoiler previews
+Sudda spoiler-förhandsvisningar
+
+> Show post flair
+Visa inläggsflair
+
+> Flair chips on posts in feeds
+Flair-etiketter på inlägg i flöden
+
+> Show post author
+Visa inläggets skribent
+
+> In feeds
+I flöden
+
+> Display short scores
+Visa korta poängtal
+
+> 10.6k instead of 10,600
+10,6k i stället för 10 600
+
+> Ask to keep a new sort
+Fråga om ny sortering ska behållas
+
+> When you change a feed's sort, ask whether to always open it that way
+När du ändrar ett flödes sortering, fråga om det alltid ska öppnas så
+
+> Swipe actions
+Svepåtgärder
+
+> Swipe posts
+Svep inlägg
+
+> Drag a post left; drag further for the next action
+Dra ett inlägg åt vänster; dra längre för nästa åtgärd
+
+> Default comment sort
+Standardsortering för kommentarer
+
+> Collapse all threads by default
+Fäll ihop alla trådar som standard
+
+> The first time you open a post
+Första gången du öppnar ett inlägg
+
+> Initial comment count
+Antal kommentarer från början
+
+> Tap to collapse
+Tryck för att fälla ihop
+
+> Tap a comment to collapse it; hold it for options
+Tryck på en kommentar för att fälla ihop den; håll in för alternativ
+
+> Hold a comment to collapse it; tap it for options
+Håll in en kommentar för att fälla ihop den; tryck för alternativ
+
+> Comment navigation buttons
+Navigeringsknappar för kommentarer
+
+> Jump between top-level comments
+Hoppa mellan kommentarer på översta nivån
+
+> Volume key navigation
+Navigering med volymknappar
+
+> Volume buttons jump between top-level comments
+Volymknapparna hoppar mellan kommentarer på översta nivån
+
+> Remember comment position
+Kom ihåg kommentarsposition
+
+> Reopen posts where you left off, threads folded as you left them
+Öppna inlägg där du slutade, med trådarna hopfällda som du lämnade dem
+
+> Swipe comments
+Svep kommentarer
+
+> Drag a comment left; drag further for the next action
+Dra en kommentar åt vänster; dra längre för nästa åtgärd
+
+> Close images by
+Stäng bilder med
+
+> Single tap
+Ett tryck
+
+> Single tap, hold for the bar
+Ett tryck, håll in för fältet
+
+> Swiping up or down
+Svep uppåt eller nedåt
+
+> Swipe to close
+Svep för att stänga
+
+> Always show download button
+Visa alltid nedladdningsknapp
+
+> Keep a download button on screen while viewing an image
+Behåll en nedladdningsknapp på skärmen när du tittar på en bild
+
+> View in feed
+Visa i flödet
+
+> Back to settings
+Tillbaka till inställningar
+
+> Fling videos up or down, and images down, to close them
+Snärta videor uppåt eller nedåt, och bilder nedåt, för att stänga dem
+
+> Fling videos up or down to close them
+Snärta videor uppåt eller nedåt för att stänga dem
+
+> Fling images and videos up or down to close them
+Snärta bilder och videor uppåt eller nedåt för att stänga dem
+
+> Close videos by
+Stäng videor med
+
+> Swiping up or down, or a single tap
+Svep uppåt eller nedåt, eller ett tryck
+
+> Hold to preview
+Håll in för förhandsvisning
+
+> Hold a picture in a feed to see it full screen until you let go
+Håll in en bild i ett flöde för att se den i helskärm tills du släpper
+
+> Unblur NSFW previews
+Avsudda NSFW-förhandsvisningar
+
+> Holding a blurred NSFW picture shows it unblurred
+Håller du in en suddig NSFW-bild visas den osuddad
+
+> Start videos muted
+Starta videor utan ljud
+
+> Display seek bar
+Visa tidslinje
+
+> Display speed controls
+Visa hastighetsreglage
+
+> Open links in the app
+Öppna länkar i appen
+
+> Custom Tabs instead of your browser app
+Custom Tabs i stället för din webbläsarapp
+
+> Link cards
+Länkkort
+
+> Number links and list them under posts and comments
+Numrera länkar och lista dem under inlägg och kommentarer
+
+> Pictures in comments
+Bilder i kommentarer
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+Visa GIF:ar och bilder under kommentarerna som postar eller länkar dem, i stället för länkarna
+
+> Open Reddit links in Faden
+Öppna Reddit-länkar i Faden
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+Lägg till reddit.com och redd.it under ”Öppna som standard” så att länkar från andra appar öppnas här
+
+> Couldn't open the app's link settings
+Kunde inte öppna appens länkinställningar
+
+> Mark posts as read on scroll
+Markera inlägg som lästa när du scrollar
+
+> Posts you scroll past in a feed count as read
+Inlägg som du scrollar förbi i ett flöde räknas som lästa
+
+> Hide read posts
+Dölj lästa inlägg
+
+> Leave out posts you have already opened when a feed loads
+Hoppa över inlägg du redan har öppnat när ett flöde laddas
+
+> Data saving mode
+Datasparläge
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+Datasparläget laddar inte miniatyrer och förhandsvisningar i flöden och öppnar Reddit-videor i SD
+
+> HD Reddit video quality
+HD-kvalitet för Reddit-videor
+
+> Autoplay
+Autouppspelning
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+Videor och GIF:ar spelas upp utan ljud i Kort, Bildspel och Svepläge, en i taget, om inte datasparläget är på. Anpassa vy kan ändra det per vy
+
+> As in Data options
+Som i Dataalternativ
+
+> Per view: Cards, Slides and Swipe mode
+Per vy: Kort, Bildspel och Svepläge
+
+> Client ID, redirect URI, user agent
+Klient-ID, omdirigerings-URI, user agent
+
+> Version
+Version
+
+> What's new
+Nyheter
+
+> What changed in each version
+Vad som ändrats i varje version
+
+> Check for updates
+Sök efter uppdateringar
+
+> Say when a new version is out on GitHub
+Meddela när en ny version finns på GitHub
+
+> Support Faden
+Stöd Faden
+
+> Donate on Ko-fi. Faden stays free either way
+Donera på Ko-fi. Faden förblir gratis i alla fall
+
+> Submit feedback
+Skicka feedback
+
+> Report a bug or suggest an idea on GitHub
+Rapportera en bugg eller föreslå en idé på GitHub
+
+> Enjoying Faden?
+Gillar du Faden?
+
+> Don't show this again
+Visa inte igen
+
+> Donate
+Donera
+
+> Not now
+Inte nu
+
+> Allow notifications to hear about new messages
+Tillåt aviseringar för att få veta om nya meddelanden
+
+> Periodically check for new messages
+Sök efter nya meddelanden regelbundet
+
+> Check now
+Kolla nu
+
+> Look for new messages without waiting for the next check
+Leta efter nya meddelanden utan att vänta på nästa kontroll
+
+> None yet
+Inga än
+
+> Tap Watch on a community to get a notification for each new post
+Tryck på Bevaka i en subreddit för att få en avisering för varje nytt inlägg
+
+> Look for new posts and comments without waiting for the hourly check
+Leta efter nya inlägg och kommentarer utan att vänta på kontrollen varje timme
+
+> Checked every hour
+Kontrolleras varje timme
+
+> Stop watching r/{0}
+Sluta bevaka r/{0}
+
+> r/{0} · new comments are checked every hour
+r/{0} · nya kommentarer kontrolleras varje timme
+
+> First swipe action
+Första svepåtgärd
+
+> Second swipe action
+Andra svepåtgärd
+
+> Third swipe action
+Tredje svepåtgärd
+
+## Settings categories
+
+> Appearance
+Utseende
+
+> General
+Allmänt
+
+> Navigation, gestures, fonts & quick actions
+Navigering, gester, typsnitt & snabbåtgärder
+
+> Tablet
+Surfplatta
+
+> Theme management
+Temahantering
+
+> Colors, saved themes & sharing
+Färger, sparade teman & delning
+
+> Light, dark or auto, and the dark overlay
+Ljust, mörkt eller auto, och den mörka överlagringen
+
+> View type
+Vytyp
+
+> Customize how posts look
+Anpassa hur inlägg ser ut
+
+> Customize how comments look
+Anpassa hur kommentarer ser ut
+
+> Content
+Innehåll
+
+> NSFW, flair, scores, swipe actions & more
+NSFW, flair, poäng, svepåtgärder & mer
+
+> Sorting, navigation, swipe actions & more
+Sortering, navigering, svepåtgärder & mer
+
+> Messaging
+Meddelanden
+
+> Message checks, watched communities & posts
+Meddelandekontroller, bevakade subreddits & inlägg
+
+> Media
+Media
+
+> Closing the viewer & video playback
+Stänga visaren & videouppspelning
+
+> Link handling
+Länkhantering
+
+> In-app browser & link cards
+Webbläsare i appen & länkkort
+
+> History
+Historik
+
+> Marking as read & hiding read posts
+Markera som läst & dölja lästa inlägg
+
+> Data options
+Dataalternativ
+
+> Data saving & video quality
+Datasparläge & videokvalitet
+
+> Post filters
+Inläggsfilter
+
+> Backup
+Säkerhetskopia
+
+> Backup & restore
+Säkerhetskopiering & återställning
+
+> Everything else
+Allt annat
+
+> Reddit API setup & app info
+Reddit-API-inställning & appinfo
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+Flytta nedre fältet till en list vid högerkanten, för enhandsanvändning
+
+> With Tablet mode on: comments next to posts in landscape
+Med Surfplatteläge på: kommentarer bredvid inlägg i liggande läge
+
+> With Tablet mode on: the same in portrait, on wide screens
+Med Surfplatteläge på: samma sak i stående läge, på breda skärmar
+
+> With Tablet mode on: a post and its comments as tabs
+Med Surfplatteläge på: ett inlägg och dess kommentarer som flikar
+
+> Light, dark, black or follow the system
+Ljust, mörkt, svart eller följ systemet
+
+> With Dark overlay on
+Med Mörk överlagring på
+
+> With NSFW posts set to blur
+När NSFW-inlägg suddas
+
+> Post swipe actions
+Svepåtgärder för inlägg
+
+> First, second and third swipe action
+Första, andra och tredje svepåtgärd
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+Tryck på en kommentar för att fälla ihop den och håll in för alternativ, i stället för tvärtom
+
+> Comment swipe actions
+Svepåtgärder för kommentarer
+
+> Look for new messages, posts and comments now
+Leta efter nya meddelanden, inlägg och kommentarer nu
+
+> A notification for each new post
+En avisering för varje nytt inlägg
+
+> New comments are checked every hour
+Nya kommentarer kontrolleras varje timme
+
+> Single tap, with or without holding for the bar, or swiping up or down
+Ett tryck, med eller utan att hålla in för fältet, eller svep uppåt eller nedåt
+
+> Fling videos and images to close them
+Snärta iväg videor och bilder för att stänga dem
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+Med Håll in för förhandsvisning på: håller du in en suddig NSFW-bild visas den osuddad
+
+> Links to reddit.com and redd.it from other apps open here
+Länkar till reddit.com och redd.it från andra appar öppnas här
+
+## Customize view
+
+> Columns on main screen
+Kolumner på huvudskärmen
+
+> Columns on cover screen
+Kolumner på yttre skärmen
+
+> Reset {0} to defaults
+Återställ {0} till standard
+
+> {0} (this screen)
+{0} (den här skärmen)
+
+> Preview options
+Förhandsvisningsalternativ
+
+> Image options
+Bildalternativ
+
+> Fonts and sizing
+Typsnitt och storlekar
+
+> Buttons
+Knappar
+
+> Experimental options
+Experimentella alternativ
+
+> Selftext options
+Textalternativ
+
+> Card options
+Kortalternativ
+
+> Example post
+Exempelinlägg
+
+> Example
+Exempel
+
+> Example text post
+Exempel på textinlägg
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+Så här ser förhandsvisningen av ett textinlägg ut i den här vyn.\n\nResten av inlägget stannar i tråden.
+
+> Show image previews
+Visa bildförhandsvisningar
+
+> Show selftext previews
+Visa textförhandsvisningar
+
+> Show subreddit icons
+Visa subreddit-ikoner
+
+> Shown on Frontpage, All, search etc
+Visas på Startsida, Alla, sök osv.
+
+> Show a border around selftext
+Visa en ram runt texten
+
+> Image above title
+Bild ovanför titeln
+
+> Align thumbnail left
+Miniatyr till vänster
+
+> Thumbnails
+Miniatyrer
+
+> Type indicators
+Typikoner
+
+> Limit title to a single line
+Begränsa titeln till en rad
+
+> Align thumbnail right
+Miniatyr till höger
+
+> Preview full height
+Förhandsvisning i full höjd
+
+> Preview full width
+Förhandsvisning i full bredd
+
+> Preview before title
+Förhandsvisning före titeln
+
+> Full width cards
+Kort i full bredd
+
+> Single column only
+Bara vid en kolumn
+
+> Full height
+Full höjd
+
+> This is only shown for subs you moderate
+Visas bara i subreddits du modererar
+
+> Right aligned voting
+Röstknappar till höger
+
+> Hide all buttons
+Dölj alla knappar
+
+> Title font size
+Textstorlek för titel
+
+> Description font size
+Textstorlek för beskrivning
+
+> Selftext font size
+Textstorlek för inläggstext
+
+> Show a thick divider between posts
+Visa en tjock avdelare mellan inlägg
+
+> Recommended as this improves post viewability
+Rekommenderas eftersom inläggen blir lättare att läsa
+
+## Theme management
+
+> Light
+Ljust
+
+> Black
+Svart
+
+> Dark
+Mörkt
+
+> Automatic
+Automatiskt
+
+> Manual selection
+Manuellt val
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+Följer färgerna i din bakgrundsbild (Material You). Välj en färg nedan för att använda den i stället.
+
+> Using the color you picked below.
+Använder färgen du valt nedan.
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Använder Fadens standardpalett. Automatiskt följer i stället färgerna i din bakgrundsbild.
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Använder Fadens standardpalett: den här Android-versionen har inga bakgrundsbildsfärger.
+
+> Mode
+Läge
+
+> Theme color {0}
+Temafärg {0}
+
+> Default theme color
+Standardtemafärg
+
+> Classic
+Klassisk
+
+> Using the Classic palette, Sync's own colors.
+Använder den klassiska paletten, Syncs egna färger.
+
+> Color intensity
+Färgintensitet
+
+> Dark tweaks
+Mörka justeringar
+
+> Pure black (AMOLED)
+Helsvart (AMOLED)
+
+> Black backgrounds whenever the app is dark
+Svarta bakgrunder när appen är mörk
+
+> Dim the whole app, for reading at night
+Dimma hela appen, för läsning på natten
+
+> Overlay darkness
+Överlagringens mörkhet
+
+> Save the theme you're using to switch back to it later
+Spara temat du använder för att kunna byta tillbaka till det senare
+
+> {0} · In use
+{0} · Används
+
+> Share {0}
+Dela {0}
+
+> Delete {0}
+Radera {0}
+
+> Save current theme
+Spara aktuellt tema
+
+> Extra
+Extra
+
+> View palette
+Visa palett
+
+> The colors the theme in use is built from
+Färgerna som det aktiva temat består av
+
+> Share theme
+Dela tema
+
+> Send the theme you're using as a code to paste
+Skicka temat du använder som en kod att klistra in
+
+> Faden theme
+Faden-tema
+
+> Load theme
+Ladda tema
+
+> Paste a shared theme code
+Klistra in en delad temakod
+
+> Theme {0}
+Tema {0}
+
+> Save theme
+Spara tema
+
+> Replaces the saved theme with this name
+Ersätter det sparade temat med det här namnet
+
+> Theme code
+Temakod
+
+> That isn't a theme code
+Det är ingen temakod
+
+> Unnamed theme
+Namnlöst tema
+
+> Loaded theme
+Laddat tema
+
+> Apply and save
+Använd och spara
+
+> The theme you're using stays as it is.
+Temat du använder förblir som det är.
+
+> Palette
+Palett
+
+> Primary
+Primär
+
+> On primary
+På primär
+
+> Primary container
+Primär behållare
+
+> On primary container
+På primär behållare
+
+> Secondary
+Sekundär
+
+> Secondary container
+Sekundär behållare
+
+> Tertiary
+Tertiär
+
+> Tertiary container
+Tertiär behållare
+
+> Background
+Bakgrund
+
+> Surface
+Yta
+
+> Surface container low
+Ytbehållare låg
+
+> Surface container
+Ytbehållare
+
+> Surface container high
+Ytbehållare hög
+
+> Surface container highest
+Ytbehållare högst
+
+> Surface variant
+Ytvariant
+
+> On surface
+På yta
+
+> On surface variant
+På ytvariant
+
+> Outline
+Kontur
+
+> Outline variant
+Konturvariant
+
+> Default color
+Standardfärg
+
+## Backup
+
+> the saved file doesn't match
+den sparade filen stämmer inte
+
+> Backup saved
+Säkerhetskopia sparad
+
+> Couldn't save the backup: {0}
+Kunde inte spara säkerhetskopian: {0}
+
+> Couldn't read the backup: {0}
+Kunde inte läsa säkerhetskopian: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+Säkerhetskopior innehåller enhetens inställningar, filter, taggar, favoriter, bevakningar, utkast och Reddit-API-inställning. Inloggade konton kan också tas med, skyddade av ett lösenord.
+
+> Backup now
+Säkerhetskopiera nu
+
+> Clear offline cache
+Rensa offlinecache
+
+> Feeds and threads you've opened, kept so they load offline
+Flöden och trådar du har öppnat, sparade så att de laddas offline
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+Flöden och trådar du har öppnat, sparade så att de laddas offline · {0}
+
+> Save a backup file wherever you choose
+Spara en säkerhetskopia var du vill
+
+> Restore from backup
+Återställ från säkerhetskopia
+
+> Replace this device's data with a backup file
+Ersätt enhetens data med en säkerhetskopia
+
+> Undo last restore
+Ångra senaste återställning
+
+> Put back everything as it was before restoring on {0}
+Återställ allt som det var före återställningen den {0}
+
+> Put back everything as it was before restoring
+Återställ allt som det var före återställningen
+
+> Wrong password
+Fel lösenord
+
+> Couldn't restore: {0}
+Kunde inte återställa: {0}
+
+> Undo last restore?
+Ångra senaste återställning?
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+Allt, även konton, blir som det var precis före den senaste återställningen. Faden startar om efteråt.
+
+> Couldn't undo: {0}
+Kunde inte ångra: {0}
+
+> Undo
+Ångra
+
+> Your data is back as it was before the restore.
+Dina data är som de var före återställningen.
+
+> The backup was restored.
+Säkerhetskopian har återställts.
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+Den återställda API-inställningen använder ett annat klient-ID, så kontona som fanns här loggades ut.
+
+> You can undo this from Settings › Backup.
+Du kan ångra det under Inställningar › Säkerhetskopia.
+
+> Restore undone
+Återställning ångrad
+
+> Backup restored
+Säkerhetskopia återställd
+
+> {0} Faden restarts to load it.
+{0} Faden startar om för att ladda den.
+
+> At least {0} characters
+Minst {0} tecken
+
+> The passwords don't match
+Lösenorden stämmer inte överens
+
+> Include signed-in accounts
+Ta med inloggade konton
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+Vid återställning loggas du in direkt igen. Inloggningarna krypteras med ett lösenord som du behöver för att återställa dem; det går inte att få tillbaka om du glömmer det.
+
+> Password
+Lösenord
+
+> Confirm password
+Bekräfta lösenord
+
+> Choose location
+Välj plats
+
+> Restore from backup?
+Återställa från säkerhetskopia?
+
+> Backup from {0}
+Säkerhetskopia från {0}
+
+> Replace on this device:
+Ersätt på den här enheten:
+
+> Reddit API setup
+Reddit-API-inställning
+
+> Needed for the backed-up accounts' sign-ins
+Behövs för de säkerhetskopierade kontonas inloggningar
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+Klient-ID, omdirigerings-URI och user agent. Ett annat klient-ID loggar ut kontona på den här enheten.
+
+> Signed-in accounts
+Inloggade konton
+
+> Signs in as {0}
+Loggar in som {0}
+
+> Signs in to the backed-up accounts
+Loggar in på de säkerhetskopierade kontona
+
+> Backup password
+Lösenord för säkerhetskopia
+
+> Accounts on this device stay signed in.
+Konton på den här enheten förblir inloggade.
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+Det som finns här nu sparas först, så att du kan ångra återställningen. Faden startar om för att ladda säkerhetskopian.
+
+> Restore
+Återställ
+
+> Wrong password, or the backup is damaged
+Fel lösenord, eller så är säkerhetskopian skadad
+
+> That file isn't a Faden backup
+Filen är ingen Faden-säkerhetskopia
+
+> That backup has no version
+Säkerhetskopian saknar version
+
+> That backup's version ({0}) isn't valid
+Säkerhetskopians version ({0}) är ogiltig
+
+> That backup is from a newer Faden; update the app to restore it
+Säkerhetskopian kommer från en nyare Faden; uppdatera appen för att återställa den
+
+> That backup has no data
+Säkerhetskopian innehåller inga data
+
+> couldn't write the restored data
+kunde inte skriva de återställda data
+
+> The saved copy is damaged
+Den sparade kopian är skadad
+
+> couldn't write the saved copy
+kunde inte skriva den sparade kopian
+
+> Favorites, defaults and recently visited
+Favoriter, standardval och nyligen besökta
+
+> User tags
+Användartaggar
+
+> Labels on saved posts
+Etiketter på sparade inlägg
+
+> Watched communities and posts
+Bevakade subreddits och inlägg
+
+> Read posts
+Lästa inlägg
+
+> Comment positions
+Kommentarspositioner
+
+> Recently viewed posts
+Nyligen visade inlägg
+
+> Messages already notified about
+Meddelanden som redan aviserats
+
+## Filters
+
+> Remove all
+Ta bort alla
+
+> Stop filtering {0}
+Sluta filtrera {0}
+
+> Remove all?
+Ta bort alla?
+
+> Every entry in {0} will be removed.
+Alla poster i {0} tas bort.
+
+> Keyword filters
+Nyckelordsfilter
+
+> Hide posts by title keywords
+Dölj inlägg efter nyckelord i titeln
+
+> Word or phrase in the title
+Ord eller fras i titeln
+
+> No keyword filters
+Inga nyckelordsfilter
+
+> Domain filters
+Domänfilter
+
+> Hide posts by domain
+Dölj inlägg efter domän
+
+> Domain, like example.com
+Domän, t.ex. example.com
+
+> No domain filters
+Inga domänfilter
+
+> Subreddit filters
+Subreddit-filter
+
+> Hide posts by subreddit
+Dölj inlägg efter subreddit
+
+> Community name
+Subredditens namn
+
+> No subreddit filters
+Inga subreddit-filter
+
+> User filters
+Användarfilter
+
+> Hide posts by users
+Dölj inlägg efter användare
+
+> No user filters
+Inga användarfilter
+
+> Flair filters
+Flairfilter
+
+> Hide posts by flair (user and link)
+Dölj inlägg efter flair (användare och inlägg)
+
+> Flair text, exactly
+Flairtext, exakt
+
+> No flair filters
+Inga flairfilter
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+Följ systemet
+
+> Black (AMOLED)
+Svart (AMOLED)
+
+> Compact
+Kompakt
+
+> Smaller cards
+Mindre kort
+
+> Small cards
+Små kort
+
+> Cards
+Kort
+
+> Slides
+Bildspel
+
+> Smallest
+Minst
+
+> Smaller
+Mindre
+
+> Normal
+Normal
+
+> Larger
+Större
+
+> Largest
+Störst
+
+> Sans serif (system)
+Sans serif (system)
+
+> Serif
+Serif
+
+> Auto
+Auto
+
+> Small
+Liten
+
+> Large
+Stor
+
+> Hide NSFW posts
+Dölj NSFW-inlägg
+
+> Blur previews
+Sudda förhandsvisningar
+
+> Show
+Visa
+
+> Off
+Av
+
+> Every 15 minutes
+Var 15:e minut
+
+> Every 30 minutes
+Var 30:e minut
+
+> Every 60 minutes
+Var 60:e minut
+
+> Every 3 hours
+Var 3:e timme
+
+> Every 6 hours
+Var 6:e timme
+
+> Every 12 hours
+Var 12:e timme
+
+> Every 24 hours
+Var 24:e timme
+
+> On launch
+Vid start
+
+> WiFi only
+Bara wifi
+
+> Never
+Aldrig
+
+> On mobile data
+Med mobildata
+
+> All (up to 500)
+Alla (upp till 500)
+
+> Every 2 seconds
+Varannan sekund
+
+> Every 5 seconds
+Var 5:e sekund
+
+> Every 10 seconds
+Var 10:e sekund
+
+> Every 15 seconds
+Var 15:e sekund
+
+> Every 20 seconds
+Var 20:e sekund
+
+> Every 25 seconds
+Var 25:e sekund
+
+> Every 30 seconds
+Var 30:e sekund
+
+> Every 45 seconds
+Var 45:e sekund
+
+> Every 60 seconds
+Var 60:e sekund
+
+> Cropped height
+Beskuren höjd
+
+>> Backup saved, with {0} accounts
+Säkerhetskopia sparad, med {0} konto
+Säkerhetskopia sparad, med {0} konton
+
+>> Signed in to {0} accounts from the backup.
+Inloggad på {0} konto från säkerhetskopian.
+Inloggad på {0} konton från säkerhetskopian.
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden är gratis, utan annonser eller spårning, och det förblir så. Om du har nytta av den hjälper ett bidrag på Ko-fi till att hålla den igång.
+

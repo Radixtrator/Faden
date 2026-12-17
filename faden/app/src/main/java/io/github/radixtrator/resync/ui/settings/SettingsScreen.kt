@@ -356,11 +356,26 @@ private fun CategoryRows(container: AppContainer, category: SettingsCategory, se
     when (category) {
         SettingsCategory.GENERAL -> {
             Section(t("Language"), divider = false)
-            Choice(t("Language"), AppLanguage.entries, settings.language, { if (it == AppLanguage.SYSTEM) t("System default") else it.nativeName }) { v ->
+            Choice(t("Language"), AppLanguage.entries, settings.language, {
+                when {
+                    it == AppLanguage.SYSTEM -> t("System default")
+                    it.aiTranslated -> "${it.nativeName} · ${t("AI-translated")}"
+                    else -> it.nativeName
+                }
+            }) { v ->
                 update { it.copy(language = v) }
                 I18n.use(v)
                 // Screens read their text as they're built, so a restart shows the new language everywhere.
                 (context as? android.app.Activity)?.recreate()
+            }
+            // The language actually shown, so "System default" on a Spanish phone says it too.
+            if (I18n.language.aiTranslated) {
+                Text(
+                    t("This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd."),
+                    style = MaterialTheme.typography.bodySmall,
+                    color = MaterialTheme.colorScheme.onSurfaceVariant,
+                    modifier = Modifier.padding(start = 16.dp, end = 16.dp, bottom = 8.dp),
+                )
             }
             Section(t("Navigation"))
             Toggle(t("Drawer navigation"), t("A side drawer, opened from your avatar, replaces the bottom bar"), settings.drawerNavigation) { v -> update { it.copy(drawerNavigation = v) } }

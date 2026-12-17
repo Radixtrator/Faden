@@ -5,11 +5,28 @@ import java.util.Locale
 /**
  * Settings › General › "Language". [SYSTEM] follows the device (or Android 13+'s per-app language), falling back to
  * English for languages Faden has no translation for. Names are persisted, so entries keep theirs.
+ *
+ * [aiTranslated] languages were translated by AI from the English, unreviewed: their catalogs are text files in
+ * resources/i18n (see [Catalog]), and Settings says so under the Language row. [tag] is the BCP 47 tag dates and
+ * numbers are formatted in.
  */
-enum class AppLanguage(val code: String?, val nativeName: String) {
+enum class AppLanguage(val code: String?, val nativeName: String, val aiTranslated: Boolean = false, val tag: String? = code) {
     SYSTEM(null, "System"),
     ENGLISH("en", "English"),
-    GERMAN("de", "Deutsch"),
+    /** Plain German, AI-translated. Was the ich_iel German before that became [ICH_IEL]; the persisted name stays. */
+    GERMAN("de", "Deutsch", aiTranslated = true),
+    /** German in r/ich_iel's Zangendeutsch (Pfosten, Lases, Hochwähli): the [German] catalog. Never picked by SYSTEM. */
+    ICH_IEL("de", "ich_iel", tag = "de"),
+    SPANISH("es", "Español", aiTranslated = true),
+    PORTUGUESE("pt", "Português (Brasil)", aiTranslated = true, tag = "pt-BR"),
+    FRENCH("fr", "Français", aiTranslated = true),
+    ITALIAN("it", "Italiano", aiTranslated = true),
+    DUTCH("nl", "Nederlands", aiTranslated = true),
+    POLISH("pl", "Polski", aiTranslated = true),
+    SWEDISH("sv", "Svenska", aiTranslated = true),
+    TURKISH("tr", "Türkçe", aiTranslated = true),
+    RUSSIAN("ru", "Русский", aiTranslated = true),
+    JAPANESE("ja", "日本語", aiTranslated = true),
 }
 
 /**
@@ -28,7 +45,7 @@ object I18n {
     /** Picks the catalog for [choice]; [AppLanguage.SYSTEM] resolves to a translated language or English. */
     fun use(choice: AppLanguage, systemLocale: Locale = Locale.getDefault()) {
         language = when (choice) {
-            AppLanguage.SYSTEM -> AppLanguage.entries.firstOrNull { it.code != null && it.code == systemLocale.language }
+            AppLanguage.SYSTEM -> AppLanguage.entries.firstOrNull { it.code != null && it != AppLanguage.ICH_IEL && it.code == systemLocale.language }
                 ?: AppLanguage.ENGLISH
             else -> choice
         }
@@ -37,18 +54,48 @@ object I18n {
     /** The locale to format dates and numbers in, matching the text. */
     val locale: Locale
         get() = when (language) {
-            AppLanguage.GERMAN -> Locale.GERMAN
-            else -> Locale.ENGLISH
+            AppLanguage.SYSTEM, AppLanguage.ENGLISH -> Locale.ENGLISH
+            AppLanguage.GERMAN, AppLanguage.ICH_IEL -> Locale.GERMAN
+            else -> Locale.forLanguageTag(language.tag!!)
         }
 
     internal fun lookup(english: String): String = when (language) {
-        AppLanguage.GERMAN -> German.strings[english] ?: english
-        else -> english
+        AppLanguage.SYSTEM, AppLanguage.ENGLISH -> english
+        AppLanguage.ICH_IEL -> German.strings[english] ?: english
+        else -> Catalog.of(language).strings[english] ?: english
     }
 
-    internal fun lookupPlural(one: String, other: String): Pair<String, String> = when (language) {
-        AppLanguage.GERMAN -> German.plurals[other] ?: (one to other)
-        else -> one to other
+    /** The form of a plural for [count]: [one]/[other] in English and German, the catalog's forms elsewhere. */
+    internal fun lookupPlural(count: Long, one: String, other: String): String = when (language) {
+        AppLanguage.SYSTEM, AppLanguage.ENGLISH -> if (count == 1L) one else other
+        AppLanguage.ICH_IEL -> (German.plurals[other] ?: (one to other)).let { if (count == 1L) it.first else it.second }
+        else -> Catalog.of(language).plurals[other]?.let { forms -> forms[pluralForm(language, count).coerceAtMost(forms.size - 1)] }
+            ?: if (count == 1L) one else other
+    }
+}
+
+/**
+ * Which of a catalog's plural forms [count] takes in [language], in CLDR's order (one, few, many / other). Japanese
+ * has one form; French and Brazilian Portuguese use the singular for 0 too; Polish and Russian have three.
+ */
+internal fun pluralForm(language: AppLanguage, count: Long): Int {
+    val n = if (count < 0) -count else count
+    val mod10 = n % 10
+    val mod100 = n % 100
+    return when (language) {
+        AppLanguage.JAPANESE -> 0
+        AppLanguage.FRENCH, AppLanguage.PORTUGUESE -> if (n <= 1) 0 else 1
+        AppLanguage.POLISH -> when {
+            n == 1L -> 0
+            mod10 in 2..4 && mod100 !in 12..14 -> 1
+            else -> 2
+        }
+        AppLanguage.RUSSIAN -> when {
+            mod10 == 1L && mod100 != 11L -> 0
+            mod10 in 2..4 && mod100 !in 12..14 -> 1
+            else -> 2
+        }
+        else -> if (n == 1L) 0 else 1
     }
 }
 
@@ -65,12 +112,9 @@ fun tc(context: String, english: String, vararg args: Any?): String =
 
 /**
  * The [one] or [other] form for [count], in the current language, with `{0}`, `{1}`, … replaced by [args].
- * Translations are keyed by [other]. English and German both use [one] only for exactly 1.
+ * Translations are keyed by [other]; each language picks its own form for [count] (see [pluralForm]).
  */
-fun tn(count: Long, one: String, other: String, vararg args: Any?): String {
-    val (singular, plural) = I18n.lookupPlural(one, other)
-    return fill(if (count == 1L) singular else plural, args)
-}
+fun tn(count: Long, one: String, other: String, vararg args: Any?): String = fill(I18n.lookupPlural(count, one, other), args)
 
 fun tn(count: Int, one: String, other: String, vararg args: Any?): String = tn(count.toLong(), one, other, *args)
 

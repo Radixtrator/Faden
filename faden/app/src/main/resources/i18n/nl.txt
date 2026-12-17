@@ -1,0 +1,3421 @@
+> Drag handle
+Sleepgreep
+
+> Seek bar
+Tijdbalk
+
+## Composer
+
+> Couldn't send
+Kon niet verzenden
+
+> Reply to "{0}"
+Reageren op "{0}"
+
+> Reply
+Reageren
+
+> Edit in "{0}"
+Bewerken in "{0}"
+
+> Edit
+Bewerken
+
+> Message
+Bericht
+
+> Message to {0}
+Bericht aan {0}
+
+> Message to u/{0}
+Bericht aan u/{0}
+
+> Discard
+Weggooien
+
+> New message
+Nieuw bericht
+
+> Send
+Verzenden
+
+> To
+Aan
+
+> Subject
+Onderwerp
+
+> Write something (markdown)
+Schrijf iets (markdown)
+
+## Markdown toolbar
+
+> text
+tekst
+
+> image
+afbeelding
+
+> Couldn't read that image
+Kon die afbeelding niet lezen
+
+> Couldn't upload the image: {0}
+Kon de afbeelding niet uploaden: {0}
+
+> unknown error
+onbekende fout
+
+> Preview
+Voorbeeld
+
+> Drafts
+Concepten
+
+> Image
+Afbeelding
+
+> Link
+Link
+
+> Quote
+Citaat
+
+> Code
+Code
+
+> Spoiler
+Spoiler
+
+> List
+Lijst
+
+> Sup
+Sup
+
+> Block
+Blok
+
+> Rule
+Lijn
+
+> Info
+Info
+
+> bold
+vet
+
+> italic
+cursief
+
+> strikethrough
+doorgehaald
+
+> spoiler
+spoiler
+
+> superscript
+superscript
+
+> inline code
+inline code
+
+> link
+link
+
+> quote
+citaat
+
+> bulleted list
+opsommingslijst
+
+> numbered list
+genummerde lijst
+
+> heading
+kop
+
+> code block (4 spaces)
+codeblok (4 spaties)
+
+> horizontal rule
+horizontale lijn
+
+> community and user links
+links naar community's en gebruikers
+
+> table
+tabel
+
+> two spaces at line end
+twee spaties aan het eind van de regel
+
+> line break; a blank line starts a paragraph
+regeleinde; een lege regel begint een nieuwe alinea
+
+> Formatting help
+Opmaakhulp
+
+> Close
+Sluiten
+
+> Nothing to preview
+Niets om te bekijken
+
+> No saved drafts
+Geen opgeslagen concepten
+
+> Draft
+Concept
+
+> Delete draft
+Concept verwijderen
+
+## Submit
+
+> Log in to post
+Log in om te posten
+
+> Couldn't post
+Kon niet posten
+
+> Posted. Reddit is still processing the photo; check your profile
+Gepost. Reddit verwerkt de foto nog; kijk op je profiel
+
+> Create post
+Post maken
+
+> Community
+Community
+
+> Flair: {0}
+Flair: {0}
+
+> Add flair
+Flair toevoegen
+
+> Community rules
+Communityregels
+
+> Text
+Tekst
+
+> Photo
+Foto
+
+> Title
+Titel
+
+> Choose photos
+Foto's kiezen
+
+> Add more photos ({0}/{1})
+Meer foto's toevoegen ({0}/{1})
+
+> Picture {0}
+Afbeelding {0}
+
+> Remove picture {0}
+Afbeelding {0} verwijderen
+
+> {0} pictures make a gallery post
+{0} afbeeldingen worden een galerijpost
+
+> Choose a video
+Kies een video
+
+> Choose another video
+Kies een andere video
+
+> Remove video
+Video verwijderen
+
+> Up to 15 minutes and 1 GB
+Maximaal 15 minuten en 1 GB
+
+> Couldn't read that video
+Kon die video niet lezen
+
+> Videos can be at most 15 minutes long
+Video's mogen maximaal 15 minuten lang zijn
+
+> Videos can be at most 1 GB
+Video's mogen maximaal 1 GB groot zijn
+
+> That doesn't look like a playable video
+Dat lijkt geen afspeelbare video
+
+> Uploading video… {0}%
+Video uploaden… {0}%
+
+> Posted. Reddit is still processing the video; it shows up in your posts when it's ready
+Gepost. Reddit verwerkt de video nog; hij verschijnt bij je posts zodra hij klaar is
+
+> Body (optional, markdown)
+Tekst (optioneel, markdown)
+
+> NSFW
+NSFW
+
+> Post
+Posten
+
+> Send replies to my inbox
+Reacties naar mijn inbox sturen
+
+> Flair
+Flair
+
+> r/{0} has no flairs you can pick
+r/{0} heeft geen flairs die je kunt kiezen
+
+> No flair
+Geen flair
+
+> Couldn't load flairs: {0}
+Kon flairs niet laden: {0}
+
+## Inbox
+
+> Couldn't mark all read: {0}
+Kon niet alles als gelezen markeren: {0}
+
+> Inbox
+Inbox
+
+> Mark all as read
+Alles als gelezen markeren
+
+> Log in to see your inbox
+Log in om je inbox te zien
+
+> Log in
+Inloggen
+
+> No messages
+Geen berichten
+
+> Messages
+Berichten
+
+> {0} in r/{1}
+{0} in r/{1}
+
+> to u/{0}
+aan u/{0}
+
+> from u/{0}
+van u/{0}
+
+> Context
+Context
+
+## Mod mail
+
+> Couldn't load this conversation
+Kon dit gesprek niet laden
+
+> Couldn't send the reply
+Kon de reactie niet verzenden
+
+> Archived
+Gearchiveerd
+
+> Unarchived
+Uit archief gehaald
+
+> Couldn't do that
+Dat lukte niet
+
+> Back
+Terug
+
+> Mod mail
+Modmail
+
+> Unarchive
+Uit archief halen
+
+> Archive
+Archiveren
+
+> Retry
+Opnieuw proberen
+
+> mod
+mod
+
+> as subreddit
+als subreddit
+
+> private note
+privénotitie
+
+> All communities
+Alle community's
+
+> All
+Alles
+
+> No mod mail in {0}
+Geen modmail in {0}
+
+> (no subject)
+(geen onderwerp)
+
+> archived
+gearchiveerd
+
+## Profile
+
+> Blocked u/{0}
+u/{0} geblokkeerd
+
+> Log in again to let Faden block users
+Log opnieuw in zodat Faden gebruikers kan blokkeren
+
+> Couldn't block u/{0}: {1}
+Kon u/{0} niet blokkeren: {1}
+
+> Nothing to show
+Niets om te tonen
+
+> {0} karma
+{0} karma
+
+> About
+Over
+
+> Trophies
+Trofeeën
+
+> Tag user
+Gebruiker taggen
+
+> Share
+Delen
+
+> Block u/{0}?
+u/{0} blokkeren?
+
+> You won't see their posts and comments, and they can't message you.
+Je ziet hun posts en reacties niet meer, en ze kunnen je geen berichten sturen.
+
+> Cancel
+Annuleren
+
+> Sort
+Sorteren
+
+> This user has no public description
+Deze gebruiker heeft geen openbare beschrijving
+
+> Couldn't load trophies: {0}
+Kon trofeeën niet laden: {0}
+
+> No trophies yet
+Nog geen trofeeën
+
+## Login
+
+> Login failed: state mismatch. Try again.
+Inloggen mislukt: status komt niet overeen. Probeer het opnieuw.
+
+> Reddit said: {0}
+Reddit zei: {0}
+
+> Reddit didn't return a login code.
+Reddit gaf geen inlogcode terug.
+
+> Login failed
+Inloggen mislukt
+
+> Log in to Reddit
+Inloggen bij Reddit
+
+## Setup
+
+> Reddit API
+Reddit-API
+
+> Connect to Reddit
+Verbinden met Reddit
+
+> On October 31, 2026, Reddit cut off every API app that isn't registered on its official Developer Platform. Apps people made for themselves no longer work, and you can't create a new one. Faden uses a client ID you supply. It's stored only on this device.
+Op 31 oktober 2026 heeft Reddit elke API-app afgesloten die niet op zijn officiële Developer Platform geregistreerd is. Apps die mensen voor zichzelf hebben gemaakt werken niet meer, en je kunt geen nieuwe maken. Faden gebruikt een client-ID die jij opgeeft. Die wordt alleen op dit apparaat opgeslagen.
+
+> Where to get one
+Waar je er een krijgt
+
+> RedReader's client ID is still supported by Reddit, so you can use it.
+De client-ID van RedReader wordt nog door Reddit ondersteund, dus die kun je gebruiken.
+
+> 1. Follow Boost for Reddit's API setup guide (link below).
+1. Volg de API-handleiding van Boost for Reddit (link hieronder).
+
+> 2. Log in to RedReader once. Reddit emails you "App ID: …".
+2. Log één keer in bij RedReader. Reddit mailt je "App ID: …".
+
+> 3. Paste that whole line below. Keep the default redirect URI and user agent.
+3. Plak die hele regel hieronder. Laat de standaard redirect-URI en user agent staan.
+
+> Open the API setup guide
+API-handleiding openen
+
+> Client ID
+Client-ID
+
+> That doesn't look like a client ID
+Dat lijkt geen client-ID
+
+> Will use: {0}
+Wordt gebruikt: {0}
+
+> Redirect URI
+Redirect-URI
+
+> Must match the app the client ID belongs to exactly
+Moet precies overeenkomen met de app waar de client-ID bij hoort
+
+> User agent
+User agent
+
+> Save
+Opslaan
+
+> Debug: browse bundled demo data instead
+Debug: in plaats daarvan meegeleverde demodata bekijken
+
+## Media
+
+> Image resolution: {0}x{1}
+Afbeeldingsresolutie: {0}x{1}
+
+> File size: {0}
+Bestandsgrootte: {0}
+
+> Download
+Downloaden
+
+> Couldn't load image
+Kon afbeelding niet laden
+
+> Comments
+Reacties
+
+> Open in browser
+Openen in browser
+
+> Link copied
+Link gekopieerd
+
+> Share image file
+Afbeeldingsbestand delen
+
+> Share video file
+Videobestand delen
+
+> Share link
+Link delen
+
+> Copy link
+Link kopiëren
+
+> Saving needs storage access
+Opslaan vereist toegang tot opslag
+
+> Couldn't reach {0}
+Kon {0} niet bereiken
+
+> This Streamable clip was removed
+Deze Streamable-clip is verwijderd
+
+> Streamable sent no video
+Streamable stuurde geen video
+
+> Streamable is still processing this clip
+Streamable verwerkt deze clip nog
+
+> Can't play this video ({0})
+Kan deze video niet afspelen ({0})
+
+> Restart
+Opnieuw starten
+
+> Pause
+Pauzeren
+
+> Play
+Afspelen
+
+> Unmute
+Geluid aan
+
+> Mute
+Dempen
+
+> More
+Meer
+
+> Slower
+Langzamer
+
+> Faster
+Sneller
+
+>> {0} messages
+{0} bericht
+{0} berichten
+
+## Crash report screen (CrashReporter.kt)
+
+> No crash report was saved.
+Er is geen crashrapport opgeslagen.
+
+> Faden crashed
+Faden is gecrasht
+
+> Please send this report to the developer (Share or Copy below). It says what went wrong.
+Stuur dit rapport naar de ontwikkelaar (Delen of Kopiëren hieronder). Er staat in wat er misging.
+
+> Copied
+Gekopieerd
+
+> Faden crash report
+Faden-crashrapport
+
+> Share crash report
+Crashrapport delen
+
+> Reopen
+Opnieuw openen
+
+> Best
+Beste
+
+> Hot
+Hot
+
+> New
+Nieuw
+
+> Rising
+Stijgend
+
+> Top
+Top
+
+> Controversial
+Controversieel
+
+> Hour
+Uur
+
+> Day
+Dag
+
+> Week
+Week
+
+> Month
+Maand
+
+> Year
+Jaar
+
+> Overview
+Overzicht
+
+> Submitted
+Gepost
+
+> Upvoted
+Geüpvote
+
+> Downvoted
+Gedownvote
+
+> Saved
+Opgeslagen
+
+> Hidden
+Verborgen
+
+> Top: this week
+Top: deze week
+
+> Top: all time
+Top: altijd
+
+> Unread
+Ongelezen
+
+> DMs
+DM's
+
+> Sent
+Verzonden
+
+> Comment replies
+Reacties op reacties
+
+> Post replies
+Reacties op posts
+
+> Mentions
+Vermeldingen
+
+> Mod
+Mod
+
+> Mod unread
+Mod ongelezen
+
+> Relevance
+Relevantie
+
+> Search
+Zoeken
+
+> Subreddit
+Subreddit
+
+> Community, e.g. pics
+Community, bijv. pics
+
+> Custom feed
+Eigen feed
+
+> Multireddit, e.g. username/feedname
+Multireddit, bijv. gebruikersnaam/feednaam
+
+> Profile
+Profiel
+
+> Username
+Gebruikersnaam
+
+> Domain
+Domein
+
+> Domain, e.g. imgur.com
+Domein, bijv. imgur.com
+
+> Old
+Oud
+
+> Q&A
+V&A
+
+> Modqueue
+Modqueue
+
+> Reports
+Rapporten
+
+> Spam
+Spam
+
+> Edited
+Bewerkt
+
+> Unmoderated
+Niet gemodereerd
+
+> In progress
+Bezig
+
+> Favorites
+Favorieten
+
+> Feeds
+Feeds
+
+> Custom feeds
+Eigen feeds
+
+> Subscriptions
+Abonnementen
+
+> Follows
+Gevolgde profielen
+
+> Moderated
+Gemodereerd
+
+> Most visited
+Meest bezocht
+
+> Downloading…
+Downloaden…
+
+> Saved to {0}
+Opgeslagen in {0}
+
+> Download failed: {0}
+Download mislukt: {0}
+
+> Getting the file ready…
+Bestand voorbereiden…
+
+> Couldn't share the file: {0}
+Kon het bestand niet delen: {0}
+
+> no video in the DASH playlist
+geen video in de DASH-playlist
+
+> couldn't create the file
+kon het bestand niet aanmaken
+
+> couldn't open the file
+kon het bestand niet openen
+
+> This RedGifs clip was removed
+Deze RedGifs-clip is verwijderd
+
+> RedGifs sent no video
+RedGifs stuurde geen video
+
+> RedGifs sent no token
+RedGifs stuurde geen token
+
+> Reddit API isn't set up yet
+De Reddit-API is nog niet ingesteld
+
+> Reddit didn't return a refresh token
+Reddit gaf geen refresh-token terug
+
+> Couldn't read the account name
+Kon de accountnaam niet lezen
+
+> Reddit didn't offer an upload
+Reddit bood geen upload aan
+
+> Reddit's upload form had no key
+Het uploadformulier van Reddit had geen sleutel
+
+> Image upload failed ({0})
+Afbeelding uploaden mislukt ({0})
+
+> Reddit didn't return an access token
+Reddit gaf geen toegangstoken terug
+
+> u/{0} isn't signed in any more
+u/{0} is niet meer ingelogd
+
+> Demo data is only bundled in debug builds
+Demodata zit alleen in debug-builds
+
+> Reddit rejected the login (401). Try logging in again.
+Reddit heeft de login geweigerd (401). Probeer opnieuw in te loggen.
+
+> Reddit refused the request (403). It may be private, quarantined, or blocked for this client ID.
+Reddit weigerde het verzoek (403). Het is misschien privé, in quarantaine of geblokkeerd voor deze client-ID.
+
+> Not found (404).
+Niet gevonden (404).
+
+> Rate limited by Reddit (429). Slow down for a minute.
+Afgeremd door Reddit (429). Doe het een minuutje rustiger aan.
+
+> Reddit is having trouble ({0}).
+Reddit heeft problemen ({0}).
+
+> Request failed ({0}).
+Verzoek mislukt ({0}).
+
+> Login expired or was revoked. Log in again.
+Login verlopen of ingetrokken. Log opnieuw in.
+
+> Reddit rejected the client ID. Check it in Settings.
+Reddit heeft de client-ID geweigerd. Controleer hem in Instellingen.
+
+> Couldn't get a Reddit token ({0}).
+Kon geen Reddit-token ophalen ({0}).
+
+> No user data
+Geen gebruikersgegevens
+
+> Reddit didn't return the new post
+Reddit gaf de nieuwe post niet terug
+
+> Reddit didn't return the conversation
+Reddit gaf het gesprek niet terug
+
+> Comment page has no post
+Reactiepagina heeft geen post
+
+> r/{0} has no wiki page "{1}"
+r/{0} heeft geen wikipagina "{1}"
+
+> No info for r/{0}
+Geen info voor r/{0}
+
+> New messages and replies in your inbox
+Nieuwe berichten en reacties in je inbox
+
+> Reply to u/{0}
+Reageren op u/{0}
+
+> Mark read
+Markeren als gelezen
+
+> Reply sent
+Reactie verzonden
+
+> Marked read
+Gemarkeerd als gelezen
+
+> Couldn't reach Reddit: {0}
+Kon Reddit niet bereiken: {0}
+
+> Watched posts
+Gevolgde posts
+
+> New comments on posts you watch
+Nieuwe reacties op posts die je volgt
+
+> Watched communities
+Gevolgde community's
+
+> New posts in communities you watch
+Nieuwe posts in community's die je volgt
+
+> Stop watching
+Niet meer volgen
+
+> Stopped watching r/{0}
+Je volgt r/{0} niet meer
+
+> Stopped watching the post
+Je volgt de post niet meer
+
+> Reported
+Gemeld
+
+> Couldn't report: {0}
+Kon niet melden: {0}
+
+> couldn't save a copy of the current data
+kon geen kopie van de huidige gegevens opslaan
+
+> Text-to-speech isn't available
+Tekst-naar-spraak is niet beschikbaar
+
+>> {0} new comments
+{0} nieuwe reactie
+{0} nieuwe reacties
+
+> Offline – showing saved copy
+Offline – opgeslagen kopie
+
+> Add r/{0} to a multi
+r/{0} toevoegen aan een multi
+
+> You have no custom feeds yet. Create one in Explore › Custom feeds, then add communities here.
+Je hebt nog geen eigen feeds. Maak er een via Verkennen › Eigen feeds en voeg dan hier community's toe.
+
+> Removed from {0}
+Verwijderd uit {0}
+
+> Added to {0}
+Toegevoegd aan {0}
+
+> Couldn't change the feed
+Kon de feed niet wijzigen
+
+> Couldn't load your custom feeds: {0}
+Kon je eigen feeds niet laden: {0}
+
+> Flair cleared
+Flair gewist
+
+> Flair set
+Flair ingesteld
+
+> Couldn't set the flair
+Kon de flair niet instellen
+
+> Edit flair
+Flair bewerken
+
+> Log in to edit your flair
+Log in om je flair te bewerken
+
+> r/{0} doesn't let you pick a flair
+In r/{0} kun je geen flair kiezen
+
+> Watching r/{0}: you'll get a notification for each new post
+Je volgt r/{0}: je krijgt een melding bij elke nieuwe post
+
+> Allow notifications to watch communities
+Sta meldingen toe om community's te volgen
+
+> Back to {0}
+Terug naar {0}
+
+> Pages
+Pagina's
+
+> Contents
+Inhoud
+
+> Couldn't load the wiki: {0}
+Kon de wiki niet laden: {0}
+
+> Post flairs
+Postflairs
+
+> r/{0} has no post flairs
+r/{0} heeft geen postflairs
+
+> Couldn't load post flairs: {0}
+Kon postflairs niet laden: {0}
+
+> Rules
+Regels
+
+> r/{0} has no rules listed
+r/{0} heeft geen regels opgegeven
+
+> Couldn't load the rules: {0}
+Kon de regels niet laden: {0}
+
+> Moderators
+Moderators
+
+> Couldn't load the moderators: {0}
+Kon de moderators niet laden: {0}
+
+> No comments here
+Geen reacties hier
+
+> No posts here
+Geen posts hier
+
+> Settings
+Instellingen
+
+> Sorted by {0} for now. To keep sorts, turn on "Ask to keep a new sort".
+Voorlopig gesorteerd op {0}. Zet "Vragen of nieuwe sortering blijft" aan om sorteringen te bewaren.
+
+> Won't ask again. Settings › Post options › "Ask to keep a new sort" turns it back on.
+Wordt niet meer gevraagd. Instellingen › Postopties › "Vragen of nieuwe sortering blijft" zet het weer aan.
+
+> Always use {0}?
+Altijd {0} gebruiken?
+
+> Open {0} sorted by {1} from now on. This is only asked once; you can turn the question back on in Settings › Post options.
+{0} voortaan gesorteerd op {1} openen. Dit wordt maar één keer gevraagd; je kunt de vraag weer aanzetten in Instellingen › Postopties.
+
+> Always
+Altijd
+
+> Just this time
+Alleen deze keer
+
+> Joined
+Lid
+
+> Join
+Lid worden
+
+> Wiki
+Wiki
+
+> Flairs
+Flairs
+
+> Watching
+Volgend
+
+> Watch
+Volgen
+
+> Change view
+Weergave wijzigen
+
+> Random
+Willekeurig
+
+> [score hidden]
+[score verborgen]
+
+> Subreddit sort
+Subredditsortering
+
+> Customize view
+Weergave aanpassen
+
+> Couldn't load community info: {0}
+Kon community-info niet laden: {0}
+
+> Couldn't update subscription: {0}
+Kon abonnement niet bijwerken: {0}
+
+> Moderator
+Moderator
+
+> Nothing in {0}
+Niets in {0}
+
+> Approve
+Goedkeuren
+
+> Remove
+Verwijderen
+
+> Name
+Naam
+
+> Delete {0}?
+{0} verwijderen?
+
+> The custom feed is deleted from your Reddit account. Its communities stay joined.
+De eigen feed wordt uit je Reddit-account verwijderd. Je blijft lid van de community's erin.
+
+> Delete
+Verwijderen
+
+> Couldn't add r/{0}: {1}
+Kon r/{0} niet toevoegen: {1}
+
+> Couldn't remove r/{0}: {1}
+Kon r/{0} niet verwijderen: {1}
+
+> Add a community
+Community toevoegen
+
+> Add
+Toevoegen
+
+> No communities yet
+Nog geen community's
+
+> Remove r/{0}
+r/{0} verwijderen
+
+> View wiki
+Wiki bekijken
+
+> Filter by flair
+Filteren op flair
+
+> View rules
+Regels bekijken
+
+> Add to multi
+Toevoegen aan multi
+
+> Message mods
+Mods een bericht sturen
+
+> View mods
+Mods bekijken
+
+> Mod tools
+Modtools
+
+> Favorite
+Favoriet maken
+
+> Switch feed
+Feed wisselen
+
+> This sub has no posts
+Deze sub heeft geen posts
+
+> Gallery
+Galerij
+
+> Play video
+Video afspelen
+
+> Open link
+Link openen
+
+> Upvote
+Upvote
+
+> Downvote
+Downvote
+
+> Unsave
+Niet meer opslaan
+
+> Post options
+Postopties
+
+> Hide read
+Gelezen verbergen
+
+> Submit
+Posten
+
+> YouTube video
+YouTube-video
+
+> Dark mode
+Donkere modus
+
+> Swipe mode
+Swipemodus
+
+> Refresh
+Vernieuwen
+
+> Dark overlay
+Donkere overlay
+
+> Data saving
+Databesparing
+
+> Explore
+Verkennen
+
+> Filters
+Filters
+
+> Random nsfw
+Willekeurig NSFW
+
+> Recently viewed
+Recent bekeken
+
+> Scroll to top
+Naar boven
+
+> Toggle account
+Account wisselen
+
+> Watched
+Gevolgd
+
+> Switched to u/{0}
+Gewisseld naar u/{0}
+
+> Switch to u/{0}
+Wisselen naar u/{0}
+
+> More actions
+Meer acties
+
+> Posts
+Posts
+
+> More actions options
+Opties voor meer acties
+
+> Action visibility
+Zichtbare acties
+
+> Show all actions
+Alle acties tonen
+
+> Anonymous
+Anoniem
+
+> Accounts
+Accounts
+
+> Account
+Account
+
+> Log out
+Uitloggen
+
+> Add account
+Account toevoegen
+
+> Log out u/{0}?
+u/{0} uitloggen?
+
+> Faden forgets this account on this device.
+Faden vergeet dit account op dit apparaat.
+
+> that name is taken
+die naam is al bezet
+
+> Recently searched & visited
+Recent gezocht en bezocht
+
+> New custom feed
+Nieuwe eigen feed
+
+> Create
+Maken
+
+> Couldn't create {0}
+Kon {0} niet maken
+
+> Rename custom feed
+Eigen feed hernoemen
+
+> Rename
+Hernoemen
+
+> Couldn't rename {0}
+Kon {0} niet hernoemen
+
+> Couldn't delete {0}
+Kon {0} niet verwijderen
+
+> Deleted {0}
+{0} verwijderd
+
+> Search all
+Alles doorzoeken
+
+> Search r/{0}
+r/{0} doorzoeken
+
+> Subscribed
+Geabonneerd
+
+> Suggested subreddit results
+Voorgestelde subreddits
+
+> Search all subs
+Alle subs doorzoeken
+
+> {0} subs
+{0} subs
+
+> Actions
+Acties
+
+> Open u/{0}
+u/{0} openen
+
+> Open r/{0}
+r/{0} openen
+
+> Collapse {0}
+{0} inklappen
+
+> Expand {0}
+{0} uitklappen
+
+> Default
+Standaard
+
+> Empty
+Leeg
+
+> Options for {0}
+Opties voor {0}
+
+> Unfavorite
+Uit favorieten
+
+> Set as default
+Als standaard instellen
+
+> Manage communities
+Community's beheren
+
+> Move up
+Omhoog
+
+> Move down
+Omlaag
+
+> Unsubscribe
+Abonnement opzeggen
+
+> Reset viewed
+Bezocht resetten
+
+> "{0}"
+"{0}"
+
+> "{0}" in /r/{1}
+"{0}" in /r/{1}
+
+> Explore options
+Verkenopties
+
+> Show {0}
+{0} tonen
+
+> Duplicate favorites
+Favorieten ook bij abonnementen
+
+> Reload subscriptions
+Abonnementen herladen
+
+> Clear search history
+Zoekgeschiedenis wissen
+
+> Clear most visited
+Meest bezocht wissen
+
+> Search...
+Zoeken...
+
+> Clear
+Wissen
+
+> Faden was updated
+Faden is bijgewerkt
+
+> Nothing listed for this version.
+Niets vermeld voor deze versie.
+
+> Version {0}
+Versie {0}
+
+> OK
+OK
+
+> View release
+Release bekijken
+
+> Faden {0} is out
+Faden {0} is uit
+
+> A new version is available on GitHub.
+Er is een nieuwe versie beschikbaar op GitHub.
+
+> What's new:
+Wat is er nieuw:
+
+> Later
+Later
+
+> Search Reddit
+Reddit doorzoeken
+
+> Communities
+Community's
+
+> Search for posts
+Zoeken naar posts
+
+> No posts found
+Geen posts gevonden
+
+> Options
+Opties
+
+> Only in r/{0}
+Alleen in r/{0}
+
+> Search for communities
+Zoeken naar community's
+
+> No communities found
+Geen community's gevonden
+
+> Subreddit name
+Naam van subreddit
+
+> username/feedname
+gebruikersnaam/feednaam
+
+> Search subs
+Subs zoeken
+
+> Search communities
+Community's doorzoeken
+
+> example.com
+voorbeeld.nl
+
+> Edit current
+Huidige bewerken
+
+> Change
+Wijzigen
+
+> No app can open {0}
+Geen app kan {0} openen
+
+> Show posts with this flair
+Posts met deze flair tonen
+
+> Couldn't find a random community
+Kon geen willekeurige community vinden
+
+> Finding a random community…
+Willekeurige community zoeken…
+
+> Next random
+Volgende willekeurige
+
+> Nothing here yet
+Hier staat nog niets
+
+> You've reached the end
+Je bent aan het einde
+
+> Couldn't load this
+Kon dit niet laden
+
+> Something went wrong
+Er ging iets mis
+
+> Log in first
+Log eerst in
+
+> Vote failed: {0}
+Stemmen mislukt: {0}
+
+> Save failed: {0}
+Opslaan mislukt: {0}
+
+> Post hidden
+Post verborgen
+
+> Hide failed: {0}
+Verbergen mislukt: {0}
+
+> Delete failed: {0}
+Verwijderen mislukt: {0}
+
+> Exit Faden?
+Faden afsluiten?
+
+> Don't ask again
+Niet meer vragen
+
+> Exit
+Afsluiten
+
+>> {0} points
+{0} punt
+{0} punten
+
+>> {0} comments
+{0} reactie
+{0} reacties
+
+>> {0} members
+{0} lid
+{0} leden
+
+## The noun, as tc("noun", "Post"); a plain t("Post") is the button that posts.
+
+> noun:Post
+Post
+
+## Post screen: top bar and comment navigation
+
+> {0} · Live
+{0} · Live
+
+> Search comments
+Reacties doorzoeken
+
+> Sort comments
+Reacties sorteren
+
+> Comment actions
+Reactieacties
+
+> Previous comment
+Vorige reactie
+
+> Next comment
+Volgende reactie
+
+> Reply to post
+Reageren op post
+
+> Viewing a single thread
+Je bekijkt één thread
+
+> View all comments
+Alle reacties bekijken
+
+> No comments yet
+Nog geen reacties
+
+> Comments ({0})
+Reacties ({0})
+
+## Comment actions sheet
+
+> Collapse all
+Alles inklappen
+
+> Recents
+Recent
+
+> Sports mode
+Sportmodus
+
+> Read aloud
+Voorlezen
+
+> Other discussions
+Andere discussies
+
+> View images
+Afbeeldingen bekijken
+
+> Translate
+Vertalen
+
+> Couldn't load r/{0}: {1}
+Kon r/{0} niet laden: {1}
+
+## Post header
+
+> {0}% upvoted
+{0}% upvotes
+
+## Comments
+
+> [pinned]
+[vastgezet]
+
+> Pinned
+Vastgezet
+
+> Go to parent
+Naar bovenliggende
+
+> Comment options
+Reactieopties
+
+> Continue this thread
+Deze thread voortzetten
+
+> View more ({0})
+Meer bekijken ({0})
+
+> Comment sort
+Reacties sorteren
+
+> Copy
+Kopiëren
+
+> Copy text
+Tekst kopiëren
+
+> Copy permalink
+Permalink kopiëren
+
+> Copy username
+Gebruikersnaam kopiëren
+
+> Select text
+Tekst selecteren
+
+> Copy...
+Kopiëren...
+
+> Report
+Melden
+
+> Stop reading
+Stoppen met voorlezen
+
+> Done
+Klaar
+
+> Delete comment?
+Reactie verwijderen?
+
+> No matching comments
+Geen overeenkomende reacties
+
+## Sports mode and the comment reader
+
+> Sports mode · new comments every {0}s
+Sportmodus · nieuwe reacties elke {0} s
+
+> Refresh now
+Nu vernieuwen
+
+> Stop sports mode
+Sportmodus stoppen
+
+> Reading {0} of {1}
+{0} van {1} voorlezen
+
+> Previous
+Vorige
+
+> Next
+Volgende
+
+> Reader options
+Voorleesopties
+
+> Read replies
+Antwoorden voorlezen
+
+> Speed
+Snelheid
+
+> No recently viewed posts
+Geen recent bekeken posts
+
+> u/{0} · reply
+u/{0} · reactie
+
+> {0} replies.
+{0} reageert.
+
+## Post view model messages
+
+> Couldn't load replies: {0}
+Kon reacties niet laden: {0}
+
+## Post options sheet
+
+> Watching: you'll get a notification when new comments arrive
+Je volgt deze post: je krijgt een melding bij nieuwe reacties
+
+> Allow notifications to watch posts
+Sta meldingen toe om posts te volgen
+
+> Include title
+Titel meesturen
+
+> Post preview
+Postvoorbeeld
+
+> Image file
+Afbeeldingsbestand
+
+> Video file
+Videobestand
+
+> Post comments
+Reacties op post
+
+> Copy title
+Titel kopiëren
+
+> Filter
+Filteren
+
+> Filter /r/{0}
+/r/{0} filteren
+
+> Filtered r/{0}
+r/{0} gefilterd
+
+> Filter /u/{0}
+/u/{0} filteren
+
+> Filtered u/{0}
+u/{0} gefilterd
+
+> Filter flair ({0})
+Flair filteren ({0})
+
+> Filtered flair {0}
+Flair {0} gefilterd
+
+> Filter domain ({0})
+Domein filteren ({0})
+
+> Filtered {0}
+{0} gefilterd
+
+> Hide
+Verbergen
+
+> Mark as read
+Markeren als gelezen
+
+> Share as…
+Delen als…
+
+> Stopped watching
+Niet meer gevolgd
+
+> Explore domain ({0})
+Domein verkennen ({0})
+
+> Filter...
+Filteren...
+
+> Add r/{0} to multi...
+r/{0} toevoegen aan multi...
+
+> Delete post?
+Post verwijderen?
+
+> This can't be undone.
+Dit kan niet ongedaan worden gemaakt.
+
+## Post layouts
+
+> Collapse
+Inklappen
+
+> Expand
+Uitklappen
+
+> [locked]
+[vergrendeld]
+
+> Locked
+Vergrendeld
+
+> [you]
+[jij]
+
+> * (last edited {0})
+* (laatst bewerkt {0})
+
+> Admin
+Admin
+
+> You
+Jij
+
+> Video
+Video
+
+> [spoiler]
+[spoiler]
+
+## Format: feed names and relative times
+
+> Frontpage
+Voorpagina
+
+> Popular
+Populair
+
+> just now
+zojuist
+
+> {0}m
+{0} min
+
+> {0}h
+{0} u
+
+> {0}d
+{0} d
+
+> {0}mo
+{0} mnd
+
+> {0}y
+{0} j
+
+## Reporting and user tags
+
+> Report reasons
+Meldredenen
+
+> Couldn't load r/{0}'s rules: {1}
+Kon de regels van r/{0} niet laden: {1}
+
+> Other
+Overig
+
+> Report this comment?
+Deze reactie melden?
+
+> Report this post?
+Deze post melden?
+
+> Reason
+Reden
+
+> Tag u/{0}
+u/{0} taggen
+
+> Tag
+Tag
+
+> Tag name must not be empty.
+De tag mag niet leeg zijn.
+
+> Tag color {0}
+Tagkleur {0}
+
+> Default tag color
+Standaard tagkleur
+
+> Tag added: {0}
+Tag toegevoegd: {0}
+
+> Tag removed
+Tag verwijderd
+
+> Remove tag
+Tag verwijderen
+
+## Crossposts
+
+> crossposted from r/{0}
+gecrosspost vanuit r/{0}
+
+> Crossposted from r/{0}
+Gecrosspost vanuit r/{0}
+
+> by u/{0} · see the original comments
+door u/{0} · bekijk de oorspronkelijke reacties
+
+> Open the original post
+Oorspronkelijke post openen
+
+## Polls
+
+> Poll
+Peiling
+
+> Voting closed
+Stemmen gesloten
+
+> Voting ends in {0}
+Peiling sluit over {0}
+
+> Vote on reddit.com
+Stem op reddit.com
+
+> Your vote
+Jouw stem
+
+## Reminders
+
+> Remind me
+Herinner me
+
+> Remind me...
+Herinner me...
+
+> Reminder
+Herinnering
+
+> Reminders
+Herinneringen
+
+> Posts you asked to be reminded of
+Posts waarvoor je een herinnering hebt gevraagd
+
+> Cancel reminder
+Herinnering annuleren
+
+> Reminder canceled
+Herinnering geannuleerd
+
+> Reminder in {0}
+Herinnering over {0}
+
+> Reminder set: {0}
+Herinnering ingesteld: {0}
+
+> In 1 hour
+Over 1 uur
+
+> In 3 hours
+Over 3 uur
+
+> Tomorrow
+Morgen
+
+> In 3 days
+Over 3 dagen
+
+> In a week
+Over een week
+
+## Labels on saved posts and comments
+
+> Labels
+Labels
+
+> Labels...
+Labels...
+
+> Labels sort your saved posts and comments, like folders. They stay on this phone.
+Labels ordenen je opgeslagen posts en reacties, net als mappen. Ze blijven op deze telefoon.
+
+> New label
+Nieuw label
+
+> Add label
+Label toevoegen
+
+> All labels
+Alle labels
+
+> Nothing saved with this label
+Niets opgeslagen met dit label
+
+## Launcher shortcuts
+
+> New post
+Nieuwe post
+
+## Moderate sheets (posts and comments in communities you moderate)
+
+> Moderate...
+Modereren...
+
+> Moderate r/{0}
+r/{0} modereren
+
+> Remove as spam
+Verwijderen als spam
+
+> Lock
+Vergrendelen
+
+> Unlock
+Ontgrendelen
+
+> Sticky
+Vastzetten
+
+> Unsticky
+Losmaken
+
+> Sticky (slot 1)
+Vastzetten (plek 1)
+
+> Sticky (slot 2)
+Vastzetten (plek 2)
+
+> Distinguish as mod
+Markeren als mod
+
+> Undistinguish
+Modmarkering weghalen
+
+> Mark NSFW
+Markeren als NSFW
+
+> Unmark NSFW
+NSFW-markering weghalen
+
+> Mark as spoiler
+Markeren als spoiler
+
+> Unmark spoiler
+Spoilermarkering weghalen
+
+> Ignore reports
+Rapporten negeren
+
+> Unignore reports
+Rapporten niet meer negeren
+
+> Ban u/{0}...
+u/{0} bannen...
+
+> Mute u/{0}
+u/{0} dempen
+
+> Mute u/{0}?
+u/{0} dempen?
+
+> They won't be able to message r/{0}'s moderators for a while.
+Deze persoon kan de moderators van r/{0} een tijdje geen berichten sturen.
+
+> Ban u/{0} from r/{1}
+u/{0} bannen uit r/{1}
+
+> Length
+Duur
+
+> Permanent
+Permanent
+
+> 1 day
+1 dag
+
+> {0} days
+{0} dagen
+
+> Reason (seen by mods)
+Reden (alleen zichtbaar voor mods)
+
+> Message to u/{0} (optional)
+Bericht aan u/{0} (optioneel)
+
+> Ban
+Bannen
+
+## What a moderator action says once Reddit accepted it
+
+> Approved
+Goedgekeurd
+
+> Removed
+Verwijderd
+
+> Removed as spam
+Verwijderd als spam
+
+> Unlocked
+Ontgrendeld
+
+> Marked NSFW
+Gemarkeerd als NSFW
+
+> Unmarked NSFW
+NSFW-markering weggehaald
+
+> Marked as spoiler
+Gemarkeerd als spoiler
+
+> Unmarked spoiler
+Spoilermarkering weggehaald
+
+> Ignoring reports
+Rapporten worden genegeerd
+
+> Reports back on
+Rapporten weer aan
+
+> Stickied
+Vastgezet
+
+> Unstickied
+Losgemaakt
+
+> Distinguished
+Gemarkeerd als mod
+
+> Undistinguished
+Modmarkering weggehaald
+
+> Moderation failed: {0}
+Modereren mislukt: {0}
+
+> Banned u/{0}
+u/{0} verbannen
+
+> Couldn't ban: {0}
+Kon niet bannen: {0}
+
+> Muted u/{0}
+u/{0} gedempt
+
+> Couldn't mute: {0}
+Kon niet dempen: {0}
+
+>> {0} votes
+{0} stem
+{0} stemmen
+
+> Language
+Taal
+
+> System default
+Systeemstandaard
+
+> AI-translated
+Door AI vertaald
+
+> This translation was made by AI and hasn't been checked by a person, so some of it may be wrong or sound odd.
+Deze vertaling is gemaakt door AI en niet door een mens gecontroleerd, dus sommige delen kunnen fout zijn of vreemd klinken.
+
+## Settings screen and search
+
+> Search settings
+Instellingen doorzoeken
+
+> Recent searches
+Recente zoekopdrachten
+
+> No settings match "{0}"
+Geen instellingen gevonden voor "{0}"
+
+> Navigation
+Navigatie
+
+> Drawer navigation
+Zijmenunavigatie
+
+> A side drawer, opened from your avatar, replaces the bottom bar
+Een zijmenu, geopend via je avatar, vervangt de onderste balk
+
+> Confirm exit
+Afsluiten bevestigen
+
+> Ask before back closes the app
+Vragen voordat Terug de app sluit
+
+> Gestures
+Gebaren
+
+> Slide to go back
+Vegen om terug te gaan
+
+> Drag a page to the right to close it
+Sleep een pagina naar rechts om hem te sluiten
+
+> Fonts
+Lettertypen
+
+> Default search scope
+Standaard zoekbereik
+
+> All of Reddit
+Heel Reddit
+
+> Current community
+Huidige community
+
+> Typeface
+Lettertype
+
+> Base font size
+Basislettergrootte
+
+> Tablet mode
+Tabletmodus
+
+> On wide screens, a navigation rail replaces the bottom bar
+Op brede schermen vervangt een zijbalk de onderste balk
+
+> Navigation on the right
+Navigatie rechts
+
+> On wide screens, like a foldable's inner screen, move the bottom bar to a rail on the right edge for one-handed use
+Op brede schermen, zoals het binnenscherm van een vouwtelefoon, de onderste balk naar een zijbalk rechts verplaatsen voor bediening met één hand
+
+> Dual pane (landscape)
+Twee panelen (liggend)
+
+> Show comments next to posts in landscape
+Reacties naast posts tonen in liggende stand
+
+> Dual pane (portrait)
+Twee panelen (staand)
+
+> The same in portrait, on wide screens
+Hetzelfde in staande stand, op brede schermen
+
+> Tabbed comments
+Reacties als tabblad
+
+> Show a post and its comments as tabs
+Een post en de reacties als tabbladen tonen
+
+> Material You colors
+Material You-kleuren
+
+> Use your wallpaper's colors
+De kleuren van je achtergrond gebruiken
+
+> Theme color
+Themakleur
+
+> Extra colorful
+Extra kleurrijk
+
+> Tint backgrounds and cards with the accent too
+Achtergronden en kaarten ook met de accentkleur kleuren
+
+> Saved themes
+Opgeslagen thema's
+
+> Preview, save, share and load themes
+Thema's bekijken, opslaan, delen en laden
+
+> Theme
+Thema
+
+> Default post layout
+Standaard postweergave
+
+> All layouts
+Alle weergaven
+
+> Post media preview size
+Grootte van mediavoorbeeld in posts
+
+> Show user flair
+Gebruikersflair tonen
+
+> Show profile pictures
+Profielfoto's tonen
+
+> Authors' avatars in comment headers
+Avatars van auteurs boven reacties
+
+> Mark new comments
+Nieuwe reacties markeren
+
+> Label comments posted since you last opened the thread
+Reacties markeren die zijn geplaatst sinds je de thread voor het laatst opende
+
+> Hide AutoMod comments
+AutoMod-reacties verbergen
+
+> And the replies to them
+En de reacties daarop
+
+> Live comments refresh rate
+Verversingssnelheid live-reacties
+
+> NSFW posts
+NSFW-posts
+
+> Blur NSFW only on Frontpage, Popular & All
+NSFW alleen vervagen op Voorpagina, Populair en Alles
+
+> Double tap to open NSFW posts
+Dubbeltikken om NSFW-posts te openen
+
+> On Frontpage, Popular & All
+Op Voorpagina, Populair en Alles
+
+> Double tap to open NSFW posts is on: tap twice quickly
+Dubbeltikken voor NSFW-posts staat aan: tik twee keer snel
+
+> Show NSFW previews unblurred everywhere else
+NSFW-voorbeelden overal anders onvervaagd tonen
+
+> Blur spoiler previews
+Spoilervoorbeelden vervagen
+
+> Show post flair
+Postflair tonen
+
+> Flair chips on posts in feeds
+Flairlabels op posts in feeds
+
+> Show post author
+Auteur van post tonen
+
+> In feeds
+In feeds
+
+> Display short scores
+Korte scores tonen
+
+> 10.6k instead of 10,600
+10,6k in plaats van 10.600
+
+> Ask to keep a new sort
+Vragen of nieuwe sortering blijft
+
+> When you change a feed's sort, ask whether to always open it that way
+Als je de sortering van een feed wijzigt, vragen of hij altijd zo moet openen
+
+> Swipe actions
+Veegacties
+
+> Swipe posts
+Posts vegen
+
+> Drag a post left; drag further for the next action
+Sleep een post naar links; sleep verder voor de volgende actie
+
+> Default comment sort
+Standaard reactiesortering
+
+> Collapse all threads by default
+Alle threads standaard inklappen
+
+> The first time you open a post
+De eerste keer dat je een post opent
+
+> Initial comment count
+Aantal reacties bij openen
+
+> Tap to collapse
+Tikken om in te klappen
+
+> Tap a comment to collapse it; hold it for options
+Tik op een reactie om hem in te klappen; houd vast voor opties
+
+> Hold a comment to collapse it; tap it for options
+Houd een reactie vast om hem in te klappen; tik voor opties
+
+> Comment navigation buttons
+Navigatieknoppen voor reacties
+
+> Jump between top-level comments
+Springen tussen reacties op het hoogste niveau
+
+> Volume key navigation
+Navigatie met volumeknoppen
+
+> Volume buttons jump between top-level comments
+Volumeknoppen springen tussen reacties op het hoogste niveau
+
+> Remember comment position
+Reactiepositie onthouden
+
+> Reopen posts where you left off, threads folded as you left them
+Posts heropenen waar je was gebleven, met threads ingeklapt zoals je ze achterliet
+
+> Swipe comments
+Reacties vegen
+
+> Drag a comment left; drag further for the next action
+Sleep een reactie naar links; sleep verder voor de volgende actie
+
+> Close images by
+Afbeeldingen sluiten door
+
+> Single tap
+Eén keer tikken
+
+> Single tap, hold for the bar
+Eén keer tikken, vasthouden voor de balk
+
+> Swiping up or down
+Omhoog of omlaag vegen
+
+> Swipe to close
+Vegen om te sluiten
+
+> Always show download button
+Downloadknop altijd tonen
+
+> Keep a download button on screen while viewing an image
+Een downloadknop in beeld houden bij het bekijken van een afbeelding
+
+> View in feed
+Bekijken in feed
+
+> Back to settings
+Terug naar instellingen
+
+> Fling videos up or down, and images down, to close them
+Veeg video's omhoog of omlaag, en afbeeldingen omlaag, om ze te sluiten
+
+> Fling videos up or down to close them
+Veeg video's omhoog of omlaag om ze te sluiten
+
+> Fling images and videos up or down to close them
+Veeg afbeeldingen en video's omhoog of omlaag om ze te sluiten
+
+> Close videos by
+Video's sluiten door
+
+> Swiping up or down, or a single tap
+Omhoog of omlaag vegen, of één keer tikken
+
+> Hold to preview
+Vasthouden voor voorbeeld
+
+> Hold a picture in a feed to see it full screen until you let go
+Houd een afbeelding in een feed vast om hem schermvullend te zien tot je loslaat
+
+> Unblur NSFW previews
+NSFW-voorbeelden onvervaagd tonen
+
+> Holding a blurred NSFW picture shows it unblurred
+Een vervaagde NSFW-afbeelding vasthouden toont hem onvervaagd
+
+> Start videos muted
+Video's gedempt starten
+
+> Display seek bar
+Tijdbalk tonen
+
+> Display speed controls
+Snelheidsknoppen tonen
+
+> Open links in the app
+Links in de app openen
+
+> Custom Tabs instead of your browser app
+Custom Tabs in plaats van je browser-app
+
+> Link cards
+Linkkaarten
+
+> Number links and list them under posts and comments
+Links nummeren en onder posts en reacties opsommen
+
+> Pictures in comments
+Afbeeldingen in reacties
+
+> Show GIFs and images under the comments that post or link them, instead of their links
+GIF's en afbeeldingen tonen onder de reacties die ze plaatsen of linken, in plaats van de links
+
+> Open Reddit links in Faden
+Reddit-links openen in Faden
+
+> Under "Open by default", add reddit.com and redd.it, so links from other apps open here
+Voeg onder "Standaard openen" reddit.com en redd.it toe, zodat links uit andere apps hier openen
+
+> Couldn't open the app's link settings
+Kon de linkinstellingen van de app niet openen
+
+> Mark posts as read on scroll
+Posts als gelezen markeren bij scrollen
+
+> Posts you scroll past in a feed count as read
+Posts waar je in een feed langs scrolt tellen als gelezen
+
+> Hide read posts
+Gelezen posts verbergen
+
+> Leave out posts you have already opened when a feed loads
+Posts die je al hebt geopend weglaten bij het laden van een feed
+
+> Data saving mode
+Databesparingsmodus
+
+> Data saving leaves feed thumbnails and previews unloaded and opens Reddit videos in SD
+Databesparing laadt geen miniaturen en voorbeelden in feeds en opent Reddit-video's in SD
+
+> HD Reddit video quality
+HD-kwaliteit voor Reddit-video's
+
+> Autoplay
+Automatisch afspelen
+
+> Videos and GIFs play muted in Cards, Slides and Swipe mode, one at a time, unless data saving is on. Customize view can override it per view
+Video's en GIF's spelen gedempt af in Kaarten, Dia's en Swipemodus, één tegelijk, tenzij databesparing aan staat. Weergave aanpassen kan dit per weergave overschrijven
+
+> As in Data options
+Zoals in Data-opties
+
+> Per view: Cards, Slides and Swipe mode
+Per weergave: Kaarten, Dia's en Swipemodus
+
+> Client ID, redirect URI, user agent
+Client-ID, redirect-URI, user agent
+
+> Version
+Versie
+
+> What's new
+Wat is er nieuw
+
+> What changed in each version
+Wat er in elke versie is veranderd
+
+> Check for updates
+Controleren op updates
+
+> Say when a new version is out on GitHub
+Melden wanneer er een nieuwe versie op GitHub staat
+
+> Support Faden
+Faden steunen
+
+> Donate on Ko-fi. Faden stays free either way
+Doneer via Ko-fi. Faden blijft hoe dan ook gratis
+
+> Submit feedback
+Feedback sturen
+
+> Report a bug or suggest an idea on GitHub
+Meld een bug of stel een idee voor op GitHub
+
+> Enjoying Faden?
+Vind je Faden fijn?
+
+> Don't show this again
+Niet meer tonen
+
+> Donate
+Doneren
+
+> Not now
+Niet nu
+
+> Allow notifications to hear about new messages
+Sta meldingen toe om te horen over nieuwe berichten
+
+> Periodically check for new messages
+Regelmatig controleren op nieuwe berichten
+
+> Check now
+Nu controleren
+
+> Look for new messages without waiting for the next check
+Naar nieuwe berichten zoeken zonder op de volgende controle te wachten
+
+> None yet
+Nog geen
+
+> Tap Watch on a community to get a notification for each new post
+Tik op Volgen in een community om een melding te krijgen bij elke nieuwe post
+
+> Look for new posts and comments without waiting for the hourly check
+Naar nieuwe posts en reacties zoeken zonder op de controle van elk uur te wachten
+
+> Checked every hour
+Elk uur gecontroleerd
+
+> Stop watching r/{0}
+r/{0} niet meer volgen
+
+> r/{0} · new comments are checked every hour
+r/{0} · nieuwe reacties worden elk uur gecontroleerd
+
+> First swipe action
+Eerste veegactie
+
+> Second swipe action
+Tweede veegactie
+
+> Third swipe action
+Derde veegactie
+
+## Settings categories
+
+> Appearance
+Uiterlijk
+
+> General
+Algemeen
+
+> Navigation, gestures, fonts & quick actions
+Navigatie, gebaren, lettertypen en snelle acties
+
+> Tablet
+Tablet
+
+> Theme management
+Themabeheer
+
+> Colors, saved themes & sharing
+Kleuren, opgeslagen thema's en delen
+
+> Light, dark or auto, and the dark overlay
+Licht, donker of automatisch, en de donkere overlay
+
+> View type
+Weergavetype
+
+> Customize how posts look
+Aanpassen hoe posts eruitzien
+
+> Customize how comments look
+Aanpassen hoe reacties eruitzien
+
+> Content
+Inhoud
+
+> NSFW, flair, scores, swipe actions & more
+NSFW, flair, scores, veegacties en meer
+
+> Sorting, navigation, swipe actions & more
+Sortering, navigatie, veegacties en meer
+
+> Messaging
+Berichten
+
+> Message checks, watched communities & posts
+Berichtcontroles, gevolgde community's en posts
+
+> Media
+Media
+
+> Closing the viewer & video playback
+Viewer sluiten en video afspelen
+
+> Link handling
+Links
+
+> In-app browser & link cards
+In-app browser en linkkaarten
+
+> History
+Geschiedenis
+
+> Marking as read & hiding read posts
+Als gelezen markeren en gelezen posts verbergen
+
+> Data options
+Data-opties
+
+> Data saving & video quality
+Databesparing en videokwaliteit
+
+> Post filters
+Postfilters
+
+> Backup
+Back-up
+
+> Backup & restore
+Back-up en herstel
+
+> Everything else
+Al het andere
+
+> Reddit API setup & app info
+Reddit-API-instellingen en app-info
+
+## Search-only summaries
+
+> Move the bottom bar to a rail on the right edge, for one-handed use
+De onderste balk naar een zijbalk rechts verplaatsen, voor bediening met één hand
+
+> With Tablet mode on: comments next to posts in landscape
+Met Tabletmodus aan: reacties naast posts in liggende stand
+
+> With Tablet mode on: the same in portrait, on wide screens
+Met Tabletmodus aan: hetzelfde in staande stand, op brede schermen
+
+> With Tablet mode on: a post and its comments as tabs
+Met Tabletmodus aan: een post en de reacties als tabbladen
+
+> Light, dark, black or follow the system
+Licht, donker, zwart of volgens systeem
+
+> With Dark overlay on
+Met Donkere overlay aan
+
+> With NSFW posts set to blur
+Als NSFW-posts vervaagd worden
+
+> Post swipe actions
+Veegacties voor posts
+
+> First, second and third swipe action
+Eerste, tweede en derde veegactie
+
+> Tap a comment to collapse it and hold it for options, instead of the other way round
+Tik op een reactie om hem in te klappen en houd vast voor opties, in plaats van andersom
+
+> Comment swipe actions
+Veegacties voor reacties
+
+> Look for new messages, posts and comments now
+Nu zoeken naar nieuwe berichten, posts en reacties
+
+> A notification for each new post
+Een melding bij elke nieuwe post
+
+> New comments are checked every hour
+Nieuwe reacties worden elk uur gecontroleerd
+
+> Single tap, with or without holding for the bar, or swiping up or down
+Eén keer tikken, met of zonder vasthouden voor de balk, of omhoog of omlaag vegen
+
+> Fling videos and images to close them
+Veeg video's en afbeeldingen weg om ze te sluiten
+
+> With Hold to preview on: holding a blurred NSFW picture shows it unblurred
+Met Vasthouden voor voorbeeld aan: een vervaagde NSFW-afbeelding vasthouden toont hem onvervaagd
+
+> Links to reddit.com and redd.it from other apps open here
+Links naar reddit.com en redd.it uit andere apps openen hier
+
+## Customize view
+
+> Columns on main screen
+Kolommen op hoofdscherm
+
+> Columns on cover screen
+Kolommen op buitenscherm
+
+> Reset {0} to defaults
+{0} terugzetten naar standaard
+
+> {0} (this screen)
+{0} (dit scherm)
+
+> Preview options
+Voorbeeldopties
+
+> Image options
+Afbeeldingsopties
+
+> Fonts and sizing
+Lettertypen en grootte
+
+> Buttons
+Knoppen
+
+> Experimental options
+Experimentele opties
+
+> Selftext options
+Tekstopties
+
+> Card options
+Kaartopties
+
+> Example post
+Voorbeeldpost
+
+> Example
+Voorbeeld
+
+> Example text post
+Voorbeeld-tekstpost
+
+> This is how a text post's preview looks in this view.\n\nThe rest of the post stays in the thread.
+Zo ziet het voorbeeld van een tekstpost eruit in deze weergave.\n\nDe rest van de post blijft in de thread.
+
+> Show image previews
+Afbeeldingsvoorbeelden tonen
+
+> Show selftext previews
+Tekstvoorbeelden tonen
+
+> Show subreddit icons
+Subreddit-iconen tonen
+
+> Shown on Frontpage, All, search etc
+Getoond op Voorpagina, Alles, zoeken enz.
+
+> Show a border around selftext
+Rand rond tekst tonen
+
+> Image above title
+Afbeelding boven titel
+
+> Align thumbnail left
+Miniatuur links uitlijnen
+
+> Thumbnails
+Miniaturen
+
+> Type indicators
+Type-indicatoren
+
+> Limit title to a single line
+Titel beperken tot één regel
+
+> Align thumbnail right
+Miniatuur rechts uitlijnen
+
+> Preview full height
+Voorbeeld op volle hoogte
+
+> Preview full width
+Voorbeeld op volle breedte
+
+> Preview before title
+Voorbeeld vóór titel
+
+> Full width cards
+Kaarten op volle breedte
+
+> Single column only
+Alleen bij één kolom
+
+> Full height
+Volle hoogte
+
+> This is only shown for subs you moderate
+Dit wordt alleen getoond in subs die je modereert
+
+> Right aligned voting
+Stemknoppen rechts
+
+> Hide all buttons
+Alle knoppen verbergen
+
+> Title font size
+Lettergrootte titel
+
+> Description font size
+Lettergrootte beschrijving
+
+> Selftext font size
+Lettergrootte tekst
+
+> Show a thick divider between posts
+Dikke scheidingslijn tussen posts tonen
+
+> Recommended as this improves post viewability
+Aanbevolen, want zo zijn posts beter leesbaar
+
+## Theme management
+
+> Light
+Licht
+
+> Black
+Zwart
+
+> Dark
+Donker
+
+> Automatic
+Automatisch
+
+> Manual selection
+Handmatige keuze
+
+> Following your wallpaper's colors (Material You). Pick a color below to use it instead.
+Volgt de kleuren van je achtergrond (Material You). Kies hieronder een kleur om die te gebruiken.
+
+> Using the color you picked below.
+Gebruikt de kleur die je hieronder hebt gekozen.
+
+> Using Faden's default palette. Automatic follows your wallpaper's colors instead.
+Gebruikt het standaardpalet van Faden. Automatisch volgt in plaats daarvan de kleuren van je achtergrond.
+
+> Using Faden's default palette: this Android version has no wallpaper colors.
+Gebruikt het standaardpalet van Faden: deze Android-versie heeft geen achtergrondkleuren.
+
+> Mode
+Modus
+
+> Theme color {0}
+Themakleur {0}
+
+> Default theme color
+Standaard themakleur
+
+> Classic
+Klassiek
+
+> Using the Classic palette, Sync's own colors.
+Gebruikt het klassieke palet, de eigen kleuren van Sync.
+
+> Color intensity
+Kleurintensiteit
+
+> Dark tweaks
+Donkere aanpassingen
+
+> Pure black (AMOLED)
+Puur zwart (AMOLED)
+
+> Black backgrounds whenever the app is dark
+Zwarte achtergronden wanneer de app donker is
+
+> Dim the whole app, for reading at night
+De hele app dimmen, om 's nachts te lezen
+
+> Overlay darkness
+Donkerte van overlay
+
+> Save the theme you're using to switch back to it later
+Sla je huidige thema op om er later naar terug te gaan
+
+> {0} · In use
+{0} · In gebruik
+
+> Share {0}
+{0} delen
+
+> Delete {0}
+{0} verwijderen
+
+> Save current theme
+Huidig thema opslaan
+
+> Extra
+Extra
+
+> View palette
+Palet bekijken
+
+> The colors the theme in use is built from
+De kleuren waaruit het huidige thema bestaat
+
+> Share theme
+Thema delen
+
+> Send the theme you're using as a code to paste
+Je huidige thema als code om te plakken versturen
+
+> Faden theme
+Faden-thema
+
+> Load theme
+Thema laden
+
+> Paste a shared theme code
+Een gedeelde themacode plakken
+
+> Theme {0}
+Thema {0}
+
+> Save theme
+Thema opslaan
+
+> Replaces the saved theme with this name
+Vervangt het opgeslagen thema met deze naam
+
+> Theme code
+Themacode
+
+> That isn't a theme code
+Dat is geen themacode
+
+> Unnamed theme
+Naamloos thema
+
+> Loaded theme
+Geladen thema
+
+> Apply and save
+Toepassen en opslaan
+
+> The theme you're using stays as it is.
+Je huidige thema blijft zoals het is.
+
+> Palette
+Palet
+
+> Primary
+Primair
+
+> On primary
+Op primair
+
+> Primary container
+Primaire container
+
+> On primary container
+Op primaire container
+
+> Secondary
+Secundair
+
+> Secondary container
+Secundaire container
+
+> Tertiary
+Tertiair
+
+> Tertiary container
+Tertiaire container
+
+> Background
+Achtergrond
+
+> Surface
+Oppervlak
+
+> Surface container low
+Oppervlakcontainer laag
+
+> Surface container
+Oppervlakcontainer
+
+> Surface container high
+Oppervlakcontainer hoog
+
+> Surface container highest
+Oppervlakcontainer hoogst
+
+> Surface variant
+Oppervlakvariant
+
+> On surface
+Op oppervlak
+
+> On surface variant
+Op oppervlakvariant
+
+> Outline
+Omlijning
+
+> Outline variant
+Omlijningsvariant
+
+> Default color
+Standaardkleur
+
+## Backup
+
+> the saved file doesn't match
+het opgeslagen bestand komt niet overeen
+
+> Backup saved
+Back-up opgeslagen
+
+> Couldn't save the backup: {0}
+Kon de back-up niet opslaan: {0}
+
+> Couldn't read the backup: {0}
+Kon de back-up niet lezen: {0}
+
+> Backups hold this device's settings, filters, tags, favorites, watched items, drafts and Reddit API setup. Signed-in accounts can be included too, protected by a password.
+Back-ups bevatten de instellingen, filters, tags, favorieten, gevolgde items, concepten en Reddit-API-instellingen van dit apparaat. Ingelogde accounts kunnen er ook in, beschermd met een wachtwoord.
+
+> Backup now
+Nu back-up maken
+
+> Clear offline cache
+Offline cache wissen
+
+> Feeds and threads you've opened, kept so they load offline
+Feeds en threads die je hebt geopend, bewaard zodat ze offline laden
+
+> Feeds and threads you've opened, kept so they load offline · {0}
+Feeds en threads die je hebt geopend, bewaard zodat ze offline laden · {0}
+
+> Save a backup file wherever you choose
+Een back-upbestand opslaan waar je maar wilt
+
+> Restore from backup
+Herstellen vanuit back-up
+
+> Replace this device's data with a backup file
+De gegevens van dit apparaat vervangen door een back-upbestand
+
+> Undo last restore
+Laatste herstel ongedaan maken
+
+> Put back everything as it was before restoring on {0}
+Alles terugzetten zoals het was vóór het herstel op {0}
+
+> Put back everything as it was before restoring
+Alles terugzetten zoals het was vóór het herstel
+
+> Wrong password
+Verkeerd wachtwoord
+
+> Couldn't restore: {0}
+Kon niet herstellen: {0}
+
+> Undo last restore?
+Laatste herstel ongedaan maken?
+
+> Everything, accounts included, goes back to how it was just before the last restore. Faden restarts afterwards.
+Alles, ook de accounts, gaat terug naar hoe het was vlak voor het laatste herstel. Faden start daarna opnieuw op.
+
+> Couldn't undo: {0}
+Kon niet ongedaan maken: {0}
+
+> Undo
+Ongedaan maken
+
+> Your data is back as it was before the restore.
+Je gegevens zijn weer zoals vóór het herstel.
+
+> The backup was restored.
+De back-up is hersteld.
+
+> The restored API setup uses a different client ID, so the accounts that were here were signed out.
+De herstelde API-instellingen gebruiken een andere client-ID, dus de accounts die hier stonden zijn uitgelogd.
+
+> You can undo this from Settings › Backup.
+Je kunt dit ongedaan maken via Instellingen › Back-up.
+
+> Restore undone
+Herstel ongedaan gemaakt
+
+> Backup restored
+Back-up hersteld
+
+> {0} Faden restarts to load it.
+{0} Faden start opnieuw op om het te laden.
+
+> At least {0} characters
+Minstens {0} tekens
+
+> The passwords don't match
+De wachtwoorden komen niet overeen
+
+> Include signed-in accounts
+Ingelogde accounts meenemen
+
+> Restoring signs you straight back in. Their sign-ins are encrypted with a password you'll need to restore them; it can't be recovered if forgotten.
+Bij herstel ben je meteen weer ingelogd. De logins worden versleuteld met een wachtwoord dat je nodig hebt om ze te herstellen; als je het vergeet, is het niet terug te halen.
+
+> Password
+Wachtwoord
+
+> Confirm password
+Wachtwoord bevestigen
+
+> Choose location
+Locatie kiezen
+
+> Restore from backup?
+Herstellen vanuit back-up?
+
+> Backup from {0}
+Back-up van {0}
+
+> Replace on this device:
+Vervangen op dit apparaat:
+
+> Reddit API setup
+Reddit-API-instellingen
+
+> Needed for the backed-up accounts' sign-ins
+Nodig voor de logins van de geback-upte accounts
+
+> Client ID, redirect URI and user agent. A different client ID signs out the accounts on this device.
+Client-ID, redirect-URI en user agent. Een andere client-ID logt de accounts op dit apparaat uit.
+
+> Signed-in accounts
+Ingelogde accounts
+
+> Signs in as {0}
+Logt in als {0}
+
+> Signs in to the backed-up accounts
+Logt in op de geback-upte accounts
+
+> Backup password
+Back-upwachtwoord
+
+> Accounts on this device stay signed in.
+Accounts op dit apparaat blijven ingelogd.
+
+> What's here now is saved first, so you can undo the restore. Faden restarts to load the backup.
+Wat hier nu staat wordt eerst opgeslagen, zodat je het herstel ongedaan kunt maken. Faden start opnieuw op om de back-up te laden.
+
+> Restore
+Herstellen
+
+> Wrong password, or the backup is damaged
+Verkeerd wachtwoord, of de back-up is beschadigd
+
+> That file isn't a Faden backup
+Dat bestand is geen Faden-back-up
+
+> That backup has no version
+Die back-up heeft geen versie
+
+> That backup's version ({0}) isn't valid
+De versie van die back-up ({0}) is ongeldig
+
+> That backup is from a newer Faden; update the app to restore it
+Die back-up komt van een nieuwere Faden; werk de app bij om hem te herstellen
+
+> That backup has no data
+Die back-up bevat geen gegevens
+
+> couldn't write the restored data
+kon de herstelde gegevens niet schrijven
+
+> The saved copy is damaged
+De opgeslagen kopie is beschadigd
+
+> couldn't write the saved copy
+kon de opgeslagen kopie niet schrijven
+
+> Favorites, defaults and recently visited
+Favorieten, standaarden en recent bezocht
+
+> User tags
+Gebruikerstags
+
+> Labels on saved posts
+Labels op opgeslagen posts
+
+> Watched communities and posts
+Gevolgde community's en posts
+
+> Read posts
+Gelezen posts
+
+> Comment positions
+Reactieposities
+
+> Recently viewed posts
+Recent bekeken posts
+
+> Messages already notified about
+Berichten waarvoor al een melding is gegeven
+
+## Filters
+
+> Remove all
+Alles verwijderen
+
+> Stop filtering {0}
+{0} niet meer filteren
+
+> Remove all?
+Alles verwijderen?
+
+> Every entry in {0} will be removed.
+Alle items in {0} worden verwijderd.
+
+> Keyword filters
+Trefwoordfilters
+
+> Hide posts by title keywords
+Posts verbergen op trefwoorden in de titel
+
+> Word or phrase in the title
+Woord of zin in de titel
+
+> No keyword filters
+Geen trefwoordfilters
+
+> Domain filters
+Domeinfilters
+
+> Hide posts by domain
+Posts verbergen op domein
+
+> Domain, like example.com
+Domein, zoals voorbeeld.nl
+
+> No domain filters
+Geen domeinfilters
+
+> Subreddit filters
+Subredditfilters
+
+> Hide posts by subreddit
+Posts verbergen op subreddit
+
+> Community name
+Naam van community
+
+> No subreddit filters
+Geen subredditfilters
+
+> User filters
+Gebruikersfilters
+
+> Hide posts by users
+Posts verbergen op gebruiker
+
+> No user filters
+Geen gebruikersfilters
+
+> Flair filters
+Flairfilters
+
+> Hide posts by flair (user and link)
+Posts verbergen op flair (gebruiker en post)
+
+> Flair text, exactly
+Flairtekst, exact
+
+> No flair filters
+Geen flairfilters
+
+## Settings choices (data/Settings.kt enums)
+
+> Follow system
+Volgens systeem
+
+> Black (AMOLED)
+Zwart (AMOLED)
+
+> Compact
+Compact
+
+> Smaller cards
+Kleinere kaarten
+
+> Small cards
+Kleine kaarten
+
+> Cards
+Kaarten
+
+> Slides
+Dia's
+
+> Smallest
+Kleinst
+
+> Smaller
+Kleiner
+
+> Normal
+Normaal
+
+> Larger
+Groter
+
+> Largest
+Grootst
+
+> Sans serif (system)
+Schreefloos (systeem)
+
+> Serif
+Schreef
+
+> Auto
+Auto
+
+> Small
+Klein
+
+> Large
+Groot
+
+> Hide NSFW posts
+NSFW-posts verbergen
+
+> Blur previews
+Voorbeelden vervagen
+
+> Show
+Tonen
+
+> Off
+Uit
+
+> Every 15 minutes
+Elke 15 minuten
+
+> Every 30 minutes
+Elke 30 minuten
+
+> Every 60 minutes
+Elke 60 minuten
+
+> Every 3 hours
+Elke 3 uur
+
+> Every 6 hours
+Elke 6 uur
+
+> Every 12 hours
+Elke 12 uur
+
+> Every 24 hours
+Elke 24 uur
+
+> On launch
+Bij opstarten
+
+> WiFi only
+Alleen via wifi
+
+> Never
+Nooit
+
+> On mobile data
+Bij mobiele data
+
+> All (up to 500)
+Alle (tot 500)
+
+> Every 2 seconds
+Elke 2 seconden
+
+> Every 5 seconds
+Elke 5 seconden
+
+> Every 10 seconds
+Elke 10 seconden
+
+> Every 15 seconds
+Elke 15 seconden
+
+> Every 20 seconds
+Elke 20 seconden
+
+> Every 25 seconds
+Elke 25 seconden
+
+> Every 30 seconds
+Elke 30 seconden
+
+> Every 45 seconds
+Elke 45 seconden
+
+> Every 60 seconds
+Elke 60 seconden
+
+> Cropped height
+Bijgesneden hoogte
+
+>> Backup saved, with {0} accounts
+Back-up opgeslagen, met {0} account
+Back-up opgeslagen, met {0} accounts
+
+>> Signed in to {0} accounts from the backup.
+Ingelogd op {0} account uit de back-up.
+Ingelogd op {0} accounts uit de back-up.
+
+> Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
+Faden is gratis, zonder advertenties of tracking, en dat blijft zo. Heb je er iets aan, dan helpt een fooi via Ko-fi om het draaiende te houden.

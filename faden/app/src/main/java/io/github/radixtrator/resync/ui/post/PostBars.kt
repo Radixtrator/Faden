@@ -70,7 +70,7 @@ internal fun SportsBar(seconds: Int, onRefresh: () -> Unit, onStop: () -> Unit) 
 private val ReaderSpeeds = listOf(0.5f, 0.75f, 1.0f, 1.25f, 1.5f, 2.0f)
 
 private fun speedLabel(rate: Float): String =
-    (if (rate == rate.toInt().toFloat()) rate.toInt().toString() else rate.toString().let { if (I18n.locale.language == "de") it.replace('.', ',') else it }) + "×"
+    (if (rate == rate.toInt().toFloat()) rate.toInt().toString() else rate.toString().replace('.', java.text.DecimalFormatSymbols.getInstance(I18n.locale).decimalSeparator)) + "×"
 
 /**
  * Sync's comment text-to-speech player (`view_tts`): what's being read, then Stop, Previous, Play/Pause, Next,
