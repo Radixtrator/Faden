@@ -2330,9 +2330,6 @@ NSFW 投稿はダブルタップで開く
 > Volume key navigation
 音量キーでナビゲーション
 
-> Volume buttons jump between top-level comments
-音量ボタンでトップレベルのコメント間を移動します
-
 > Remember comment position
 コメントの位置を記憶
 
@@ -3411,3 +3408,65 @@ Wi-Fi のみ
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden は無料で、広告もトラッキングもありません。これからも変わりません。役に立っていると感じたら、Ko-fi でのチップが開発の継続を支えます。
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+すでに{0}です
+
+> Can't translate {0} into {1} yet
+{0}から{1}への翻訳にはまだ対応していません
+
+> Couldn't translate: {0}
+翻訳できませんでした: {0}
+
+> Show original
+原文を表示
+
+> Show translation
+翻訳を表示
+
+> Translating...
+翻訳中…
+
+> Downloading language... {0}%
+言語をダウンロード中… {0}%
+
+> Translated from {0}
+{0}から翻訳
+
+> Original in {0}
+原文: {0}
+
+> Download {0}?
+{0}をダウンロードしますか?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+翻訳には Mozilla の言語ファイルが必要です: {0} ({1})。ダウンロードは一度だけで、その後はオフラインで翻訳でき、読んだ内容がどこかに送信されることはありません。
+
+> What language is this?
+これは何語ですか?
+
+> Hide text when collapsed
+折りたたみ時にテキストを隠す
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+折りたたんだコメントには投稿者と展開用の矢印だけが表示されます
+
+> Volume buttons jump between top-level comments and scroll feeds
+音量ボタンでトップレベルのコメント間を移動し、フィードをスクロールします
+
+> Translate into
+翻訳先
+
+> App language
+アプリの言語
+
+> Translation
+翻訳
+
+> Downloaded the first time you translate a comment in a language
+ある言語のコメントを初めて翻訳するときにダウンロードされます
+
+> No languages downloaded
+ダウンロード済みの言語はありません

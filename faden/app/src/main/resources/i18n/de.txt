@@ -2336,9 +2336,6 @@ Zwischen Kommentaren der obersten Ebene springen
 > Volume key navigation
 Navigation mit Lautstärketasten
 
-> Volume buttons jump between top-level comments
-Die Lautstärketasten springen zwischen Kommentaren der obersten Ebene
-
 > Remember comment position
 Kommentarposition merken
 
@@ -3419,3 +3416,65 @@ Mit {0} Konten aus dem Backup angemeldet.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden ist kostenlos, ohne Werbung und ohne Tracking, und das bleibt auch so. Wenn dir die App nützt, hilft ein Trinkgeld auf Ko-fi, sie am Leben zu halten.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Bereits in dieser Sprache: {0}
+
+> Can't translate {0} into {1} yet
+{0} → {1} gibt es noch nicht
+
+> Couldn't translate: {0}
+Übersetzen fehlgeschlagen: {0}
+
+> Show original
+Original anzeigen
+
+> Show translation
+Übersetzung anzeigen
+
+> Translating...
+Wird übersetzt …
+
+> Downloading language... {0}%
+Sprache wird heruntergeladen … {0} %
+
+> Translated from {0}
+Übersetzt aus: {0}
+
+> Original in {0}
+Original: {0}
+
+> Download {0}?
+{0} herunterladen?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Zum Übersetzen braucht es Mozillas Sprachdateien: {0} ({1}). Sie werden einmal heruntergeladen; danach funktioniert das Übersetzen offline und nichts, was du liest, wird irgendwohin gesendet.
+
+> What language is this?
+Welche Sprache ist das?
+
+> Hide text when collapsed
+Text beim Einklappen verbergen
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Ein eingeklappter Kommentar zeigt nur, wer ihn geschrieben hat, mit einem Pfeil zum Ausklappen
+
+> Volume buttons jump between top-level comments and scroll feeds
+Die Lautstärketasten springen zwischen Kommentaren der obersten Ebene und scrollen durch Feeds
+
+> Translate into
+Übersetzen in
+
+> App language
+App-Sprache
+
+> Translation
+Übersetzung
+
+> Downloaded the first time you translate a comment in a language
+Wird heruntergeladen, wenn du zum ersten Mal einen Kommentar in einer Sprache übersetzt
+
+> No languages downloaded
+Keine Sprachen heruntergeladen

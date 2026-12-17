@@ -19,6 +19,9 @@
 - Holding an image shows a filling ring, so you can see the menu is about to open
 - Multireddits show their name instead of a list of communities
 - Status bar icons are light in dark mode
+- Faden in 10 more languages: Spanish, Portuguese (Brazil), French, Italian, Dutch, Polish, Swedish, Turkish, Russian and Japanese, plus plain German. They're translated by AI and say so in Settings › General › Language
+- The r/ich_iel German is now its own language, ich_iel
+- Pure black (AMOLED) in Settings › Dark mode makes every dark theme black, Material You and Follow system included
 
 ## 0.18.1
 - Double tap to open NSFW posts no longer shows a message on every first tap. It only reminds you the setting is on when a second tap comes too slowly to open the post

@@ -2342,9 +2342,6 @@ Przeskakuj między komentarzami najwyższego poziomu
 > Volume key navigation
 Nawigacja przyciskami głośności
 
-> Volume buttons jump between top-level comments
-Przyciski głośności przeskakują między komentarzami najwyższego poziomu
-
 > Remember comment position
 Zapamiętuj pozycję w komentarzach
 
@@ -3428,3 +3425,64 @@ Zalogowano na {0} kont z kopii zapasowej.
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden jest darmowy, bez reklam i śledzenia, i tak zostanie. Jeśli ci się przydaje, napiwek na Ko-fi pomaga go rozwijać.
 
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Już w języku: {0}
+
+> Can't translate {0} into {1} yet
+Tłumaczenie {0} → {1} nie jest jeszcze dostępne
+
+> Couldn't translate: {0}
+Nie udało się przetłumaczyć: {0}
+
+> Show original
+Pokaż oryginał
+
+> Show translation
+Pokaż tłumaczenie
+
+> Translating...
+Tłumaczenie…
+
+> Downloading language... {0}%
+Pobieranie języka… {0}%
+
+> Translated from {0}
+Przetłumaczono z języka: {0}
+
+> Original in {0}
+Oryginał w języku: {0}
+
+> Download {0}?
+Pobrać {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Tłumaczenie wymaga plików językowych Mozilli: {0} ({1}). Pobierają się raz; potem tłumaczenie działa offline i nic, co czytasz, nie jest nigdzie wysyłane.
+
+> What language is this?
+Jaki to język?
+
+> Hide text when collapsed
+Ukryj tekst po zwinięciu
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Zwinięty komentarz pokazuje tylko autora i strzałkę do rozwinięcia
+
+> Volume buttons jump between top-level comments and scroll feeds
+Przyciski głośności przeskakują między komentarzami najwyższego poziomu i przewijają feedy
+
+> Translate into
+Tłumacz na
+
+> App language
+Język aplikacji
+
+> Translation
+Tłumaczenie
+
+> Downloaded the first time you translate a comment in a language
+Pobierane przy pierwszym tłumaczeniu komentarza w danym języku
+
+> No languages downloaded
+Brak pobranych języków

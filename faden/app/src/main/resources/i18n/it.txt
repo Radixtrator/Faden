@@ -2334,9 +2334,6 @@ Salta tra i commenti principali
 > Volume key navigation
 Navigazione con tasti volume
 
-> Volume buttons jump between top-level comments
-I tasti del volume saltano tra i commenti principali
-
 > Remember comment position
 Ricorda posizione nei commenti
 
@@ -3416,3 +3413,65 @@ Accesso effettuato a {0} account dal backup.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden è gratuito, senza pubblicità né tracciamento, e resterà così. Se ti è utile, una mancia su Ko-fi aiuta a mandarlo avanti.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Già in {0}
+
+> Can't translate {0} into {1} yet
+Non è ancora possibile tradurre da {0} a {1}
+
+> Couldn't translate: {0}
+Traduzione non riuscita: {0}
+
+> Show original
+Mostra originale
+
+> Show translation
+Mostra traduzione
+
+> Translating...
+Traduzione in corso…
+
+> Downloading language... {0}%
+Download della lingua… {0}%
+
+> Translated from {0}
+Tradotto da: {0}
+
+> Original in {0}
+Originale: {0}
+
+> Download {0}?
+Scaricare {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Per tradurre servono i file di lingua di Mozilla: {0} ({1}). Si scaricano una volta; poi la traduzione funziona offline e niente di ciò che leggi viene inviato da nessuna parte.
+
+> What language is this?
+Che lingua è questa?
+
+> Hide text when collapsed
+Nascondi testo quando compresso
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Un commento compresso mostra solo chi l'ha scritto, con una freccia per espanderlo
+
+> Volume buttons jump between top-level comments and scroll feeds
+I tasti del volume saltano tra i commenti principali e scorrono i feed
+
+> Translate into
+Traduci in
+
+> App language
+Lingua dell'app
+
+> Translation
+Traduzione
+
+> Downloaded the first time you translate a comment in a language
+Scaricata la prima volta che traduci un commento in una lingua
+
+> No languages downloaded
+Nessuna lingua scaricata

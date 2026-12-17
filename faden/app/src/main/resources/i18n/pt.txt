@@ -2336,9 +2336,6 @@ Pular entre comentários principais
 > Volume key navigation
 Navegação com teclas de volume
 
-> Volume buttons jump between top-level comments
-Os botões de volume pulam entre comentários principais
-
 > Remember comment position
 Lembrar posição nos comentários
 
@@ -3419,3 +3416,65 @@ Conectado a {0} contas do backup.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 O Faden é gratuito, sem anúncios nem rastreamento, e vai continuar assim. Se ele te ajuda, uma contribuição no Ko-fi ajuda a mantê-lo.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Já está em {0}
+
+> Can't translate {0} into {1} yet
+Ainda não dá para traduzir de {0} para {1}
+
+> Couldn't translate: {0}
+Não foi possível traduzir: {0}
+
+> Show original
+Ver original
+
+> Show translation
+Ver tradução
+
+> Translating...
+Traduzindo…
+
+> Downloading language... {0}%
+Baixando idioma… {0}%
+
+> Translated from {0}
+Traduzido de {0}
+
+> Original in {0}
+Original em {0}
+
+> Download {0}?
+Baixar {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Para traduzir, são necessários os arquivos de idioma da Mozilla: {0} ({1}). Eles são baixados uma vez; depois a tradução funciona offline e nada do que você lê é enviado a lugar nenhum.
+
+> What language is this?
+Que idioma é este?
+
+> Hide text when collapsed
+Ocultar texto ao recolher
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Um comentário recolhido mostra só quem escreveu, com uma seta para expandir
+
+> Volume buttons jump between top-level comments and scroll feeds
+Os botões de volume pulam entre comentários principais e rolam os feeds
+
+> Translate into
+Traduzir para
+
+> App language
+Idioma do app
+
+> Translation
+Tradução
+
+> Downloaded the first time you translate a comment in a language
+Baixado na primeira vez que você traduz um comentário em um idioma
+
+> No languages downloaded
+Nenhum idioma baixado

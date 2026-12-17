@@ -2342,9 +2342,6 @@ NSFW-посты
 > Volume key navigation
 Навигация клавишами громкости
 
-> Volume buttons jump between top-level comments
-Кнопки громкости переключают комментарии верхнего уровня
-
 > Remember comment position
 Запоминать позицию в комментариях
 
@@ -3428,3 +3425,64 @@ Client ID, redirect URI и user agent. Другой client ID выполнит �
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden бесплатный, без рекламы и слежки, и таким останется. Если он тебе полезен, чаевые на Ko-fi помогут его развитию.
 
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Уже на языке: {0}
+
+> Can't translate {0} into {1} yet
+Перевод {0} → {1} пока недоступен
+
+> Couldn't translate: {0}
+Не удалось перевести: {0}
+
+> Show original
+Показать оригинал
+
+> Show translation
+Показать перевод
+
+> Translating...
+Перевод…
+
+> Downloading language... {0}%
+Загрузка языка… {0}%
+
+> Translated from {0}
+Переведено с языка: {0}
+
+> Original in {0}
+Оригинал на языке: {0}
+
+> Download {0}?
+Скачать {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Для перевода нужны языковые файлы Mozilla: {0} ({1}). Они скачиваются один раз; потом перевод работает офлайн, и ничего из прочитанного никуда не отправляется.
+
+> What language is this?
+Что это за язык?
+
+> Hide text when collapsed
+Скрывать текст при сворачивании
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Свёрнутый комментарий показывает только автора и стрелку, чтобы развернуть
+
+> Volume buttons jump between top-level comments and scroll feeds
+Кнопки громкости переходят между комментариями верхнего уровня и прокручивают ленты
+
+> Translate into
+Переводить на
+
+> App language
+Язык приложения
+
+> Translation
+Перевод
+
+> Downloaded the first time you translate a comment in a language
+Скачивается при первом переводе комментария на этом языке
+
+> No languages downloaded
+Нет скачанных языков

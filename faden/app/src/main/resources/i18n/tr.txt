@@ -2336,9 +2336,6 @@ Yorum gezinme düğmeleri
 > Volume key navigation
 Ses tuşlarıyla gezinme
 
-> Volume buttons jump between top-level comments
-Ses tuşları üst düzey yorumlar arasında atlar
-
 > Remember comment position
 Yorum konumunu hatırla
 
@@ -3419,3 +3416,65 @@ Yedekten {0} hesaba giriş yapıldı.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden ücretsizdir, reklam veya izleme içermez ve böyle kalacak. İşine yarıyorsa Ko-fi'de küçük bir bağış projenin sürmesine yardımcı olur.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Zaten bu dilde: {0}
+
+> Can't translate {0} into {1} yet
+{0} → {1} çevirisi henüz yok
+
+> Couldn't translate: {0}
+Çevrilemedi: {0}
+
+> Show original
+Orijinali göster
+
+> Show translation
+Çeviriyi göster
+
+> Translating...
+Çevriliyor…
+
+> Downloading language... {0}%
+Dil indiriliyor… %{0}
+
+> Translated from {0}
+Çevrildiği dil: {0}
+
+> Original in {0}
+Orijinal dil: {0}
+
+> Download {0}?
+İndirilsin mi: {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Çeviri için Mozilla'nın dil dosyaları gerekiyor: {0} ({1}). Bir kez indirilir; sonra çeviri çevrimdışı çalışır ve okuduğun hiçbir şey bir yere gönderilmez.
+
+> What language is this?
+Bu hangi dil?
+
+> Hide text when collapsed
+Daraltınca metni gizle
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Daraltılmış yorum yalnızca kimin yazdığını ve genişletme okunu gösterir
+
+> Volume buttons jump between top-level comments and scroll feeds
+Ses tuşları üst düzey yorumlar arasında atlar ve akışları kaydırır
+
+> Translate into
+Çeviri dili
+
+> App language
+Uygulama dili
+
+> Translation
+Çeviri
+
+> Downloaded the first time you translate a comment in a language
+Bir dildeki yorumu ilk kez çevirdiğinde indirilir
+
+> No languages downloaded
+İndirilmiş dil yok

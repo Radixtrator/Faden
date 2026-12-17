@@ -2336,9 +2336,6 @@ Springen tussen reacties op het hoogste niveau
 > Volume key navigation
 Navigatie met volumeknoppen
 
-> Volume buttons jump between top-level comments
-Volumeknoppen springen tussen reacties op het hoogste niveau
-
 > Remember comment position
 Reactiepositie onthouden
 
@@ -3419,3 +3416,65 @@ Ingelogd op {0} accounts uit de back-up.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden is gratis, zonder advertenties of tracking, en dat blijft zo. Heb je er iets aan, dan helpt een fooi via Ko-fi om het draaiende te houden.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Al in het {0}
+
+> Can't translate {0} into {1} yet
+{0} naar {1} vertalen kan nog niet
+
+> Couldn't translate: {0}
+Vertalen mislukt: {0}
+
+> Show original
+Origineel tonen
+
+> Show translation
+Vertaling tonen
+
+> Translating...
+Vertalen…
+
+> Downloading language... {0}%
+Taal downloaden… {0}%
+
+> Translated from {0}
+Vertaald uit het {0}
+
+> Original in {0}
+Origineel in het {0}
+
+> Download {0}?
+{0} downloaden?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Voor vertalen zijn de taalbestanden van Mozilla nodig: {0} ({1}). Ze worden één keer gedownload; daarna werkt vertalen offline en wordt niets van wat je leest ergens naartoe gestuurd.
+
+> What language is this?
+Welke taal is dit?
+
+> Hide text when collapsed
+Tekst verbergen bij inklappen
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Een ingeklapte reactie toont alleen wie hem schreef, met een pijl om hem uit te klappen
+
+> Volume buttons jump between top-level comments and scroll feeds
+Volumeknoppen springen tussen hoofdreacties en scrollen door feeds
+
+> Translate into
+Vertalen naar
+
+> App language
+App-taal
+
+> Translation
+Vertaling
+
+> Downloaded the first time you translate a comment in a language
+Wordt gedownload als je voor het eerst een reactie in een taal vertaalt
+
+> No languages downloaded
+Geen talen gedownload

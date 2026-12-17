@@ -2336,9 +2336,6 @@ Hoppa mellan kommentarer på översta nivån
 > Volume key navigation
 Navigering med volymknappar
 
-> Volume buttons jump between top-level comments
-Volymknapparna hoppar mellan kommentarer på översta nivån
-
 > Remember comment position
 Kom ihåg kommentarsposition
 
@@ -3420,3 +3417,64 @@ Inloggad på {0} konton från säkerhetskopian.
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden är gratis, utan annonser eller spårning, och det förblir så. Om du har nytta av den hjälper ett bidrag på Ko-fi till att hålla den igång.
 
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Redan på {0}
+
+> Can't translate {0} into {1} yet
+Kan inte översätta {0} till {1} än
+
+> Couldn't translate: {0}
+Kunde inte översätta: {0}
+
+> Show original
+Visa original
+
+> Show translation
+Visa översättning
+
+> Translating...
+Översätter…
+
+> Downloading language... {0}%
+Laddar ner språk… {0} %
+
+> Translated from {0}
+Översatt från {0}
+
+> Original in {0}
+Original på {0}
+
+> Download {0}?
+Ladda ner {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Översättning kräver Mozillas språkfiler: {0} ({1}). De laddas ner en gång; sedan fungerar översättning offline och inget du läser skickas någonstans.
+
+> What language is this?
+Vilket språk är det här?
+
+> Hide text when collapsed
+Dölj text när ihopfälld
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+En ihopfälld kommentar visar bara vem som skrev den, med en pil för att fälla ut den
+
+> Volume buttons jump between top-level comments and scroll feeds
+Volymknapparna hoppar mellan toppkommentarer och skrollar flöden
+
+> Translate into
+Översätt till
+
+> App language
+Appspråk
+
+> Translation
+Översättning
+
+> Downloaded the first time you translate a comment in a language
+Laddas ner första gången du översätter en kommentar på ett språk
+
+> No languages downloaded
+Inga språk nedladdade

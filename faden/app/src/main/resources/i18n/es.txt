@@ -2336,9 +2336,6 @@ Saltar entre comentarios principales
 > Volume key navigation
 Navegación con teclas de volumen
 
-> Volume buttons jump between top-level comments
-Los botones de volumen saltan entre comentarios principales
-
 > Remember comment position
 Recordar posición en los comentarios
 
@@ -3419,3 +3416,65 @@ Sesión iniciada en {0} cuentas de la copia de seguridad.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden es gratis, sin anuncios ni rastreo, y seguirá así. Si te resulta útil, una propina en Ko-fi ayuda a mantenerlo.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Ya está en {0}
+
+> Can't translate {0} into {1} yet
+Aún no se puede traducir de {0} a {1}
+
+> Couldn't translate: {0}
+No se pudo traducir: {0}
+
+> Show original
+Ver original
+
+> Show translation
+Ver traducción
+
+> Translating...
+Traduciendo…
+
+> Downloading language... {0}%
+Descargando idioma… {0} %
+
+> Translated from {0}
+Traducido del {0}
+
+> Original in {0}
+Original en {0}
+
+> Download {0}?
+¿Descargar {0}?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+Para traducir hacen falta los archivos de idioma de Mozilla: {0} ({1}). Se descargan una vez; después la traducción funciona sin conexión y nada de lo que lees se envía a ningún sitio.
+
+> What language is this?
+¿Qué idioma es este?
+
+> Hide text when collapsed
+Ocultar texto al contraer
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Un comentario contraído solo muestra quién lo escribió, con una flecha para expandirlo
+
+> Volume buttons jump between top-level comments and scroll feeds
+Los botones de volumen saltan entre comentarios principales y desplazan los feeds
+
+> Translate into
+Traducir a
+
+> App language
+Idioma de la app
+
+> Translation
+Traducción
+
+> Downloaded the first time you translate a comment in a language
+Se descarga la primera vez que traduces un comentario en un idioma
+
+> No languages downloaded
+No hay idiomas descargados

@@ -2336,9 +2336,6 @@ Sauter entre les commentaires de premier niveau
 > Volume key navigation
 Navigation avec les touches de volume
 
-> Volume buttons jump between top-level comments
-Les touches de volume sautent entre les commentaires de premier niveau
-
 > Remember comment position
 Mémoriser la position dans les commentaires
 
@@ -3419,3 +3416,65 @@ Connecté à {0} comptes depuis la sauvegarde.
 
 > Faden is free, with no ads or tracking, and it stays that way. If it's useful to you, a tip on Ko-fi helps keep it going.
 Faden est gratuit, sans pub ni pistage, et le restera. S'il t'est utile, un petit don sur Ko-fi aide à le faire vivre.
+
+## On-device translation, comment options (0.19)
+
+> Already in {0}
+Déjà en {0}
+
+> Can't translate {0} into {1} yet
+Impossible de traduire du {0} vers le {1} pour l'instant
+
+> Couldn't translate: {0}
+Échec de la traduction : {0}
+
+> Show original
+Voir l'original
+
+> Show translation
+Voir la traduction
+
+> Translating...
+Traduction…
+
+> Downloading language... {0}%
+Téléchargement de la langue… {0} %
+
+> Translated from {0}
+Traduit de : {0}
+
+> Original in {0}
+Original : {0}
+
+> Download {0}?
+Télécharger {0} ?
+
+> Translating needs Mozilla's language files: {0} ({1}). They download once; translating then works offline and nothing you read is sent anywhere.
+La traduction a besoin des fichiers de langue de Mozilla : {0} ({1}). Ils se téléchargent une fois ; ensuite la traduction marche hors ligne et rien de ce que tu lis n'est envoyé nulle part.
+
+> What language is this?
+C'est quelle langue ?
+
+> Hide text when collapsed
+Masquer le texte une fois replié
+
+> A collapsed comment shows only who wrote it, with an arrow to expand it
+Un commentaire replié montre seulement son auteur, avec une flèche pour le déplier
+
+> Volume buttons jump between top-level comments and scroll feeds
+Les boutons de volume sautent entre les commentaires principaux et font défiler les feeds
+
+> Translate into
+Traduire en
+
+> App language
+Langue de l'app
+
+> Translation
+Traduction
+
+> Downloaded the first time you translate a comment in a language
+Téléchargée la première fois que tu traduis un commentaire dans une langue
+
+> No languages downloaded
+Aucune langue téléchargée
