@@ -42,6 +42,7 @@ import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.Constraints
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
 import coil3.compose.AsyncImage
 import io.github.radixtrator.resync.data.ImageSource
 import io.github.radixtrator.resync.data.Post
@@ -158,6 +159,7 @@ fun CardPreview(post: Post, onClick: () -> Unit, modifier: Modifier = Modifier, 
                 Icon(typeIcon(post), null, tint = MaterialTheme.colorScheme.onSurfaceVariant, modifier = Modifier.align(Alignment.Center).size(32.dp))
             }
         }
+        if (post.isGif()) GifLabel(Modifier.align(Alignment.TopStart).padding(8.dp))
         (post.media as? PostMedia.Link)?.let { UrlBand(post.domain, post.url, Modifier.align(Alignment.BottomCenter), title = it.title) }
         if (blur) {
             Text(
@@ -243,7 +245,30 @@ internal fun Thumbnail(post: Post, size: Dp, shape: Shape, onClick: () -> Unit, 
         } else {
             Icon(typeIcon(post), null, tint = MaterialTheme.colorScheme.onSurfaceVariant)
         }
+        if (post.isGif()) GifLabel(Modifier.align(Alignment.BottomEnd).padding(3.dp), small = true)
     }
+}
+
+/** An animated GIF, or a GIF-like clip (silent, looping), so its preview is known to move before it's opened. */
+internal fun Post.isGif(): Boolean = when (val m = media) {
+    is PostMedia.Image -> m.isGif
+    is PostMedia.Video -> m.loop
+    else -> false
+}
+
+/** The small "GIF" tag in a corner of a [CardPreview] or [Thumbnail]. */
+@Composable
+private fun GifLabel(modifier: Modifier, small: Boolean = false) {
+    Text(
+        "GIF",
+        color = Color.White,
+        style = if (small) MaterialTheme.typography.labelSmall.copy(fontSize = 9.sp, lineHeight = 10.sp) else MaterialTheme.typography.labelMedium,
+        fontWeight = FontWeight.Bold,
+        modifier = modifier
+            .clip(MaterialTheme.shapes.extraSmall)
+            .background(Color.Black.copy(alpha = 0.6f))
+            .padding(horizontal = if (small) 3.dp else 6.dp, vertical = if (small) 0.dp else 2.dp),
+    )
 }
 
 internal fun typeIcon(post: Post): ImageVector = if (post.poll != null) AppIcons.Bars else when (post.media) {
