@@ -2,6 +2,9 @@
 
 package io.github.radixtrator.resync.ui.post
 
+import io.github.radixtrator.resync.ui.navigation.LocalContainer
+import io.github.radixtrator.resync.translate.TranslateTarget
+import io.github.radixtrator.resync.translate.Translation
 import io.github.radixtrator.resync.ui.common.Symbols
 import androidx.compose.material3.pulltorefresh.rememberPullToRefreshState
 import androidx.compose.material3.pulltorefresh.PullToRefreshDefaults
@@ -502,7 +505,7 @@ fun PostScreen(route: PostRoute, container: AppContainer) {
 
     val post = state.post
     if (postSheet && post != null) {
-        PostActionsSheet(post = post, onDismiss = { postSheet = false }, onHide = null, onDelete = { vm.delete(post.fullname) }, onToggleSave = vm::toggleSavePost)
+        PostActionsSheet(post = post, onDismiss = { postSheet = false }, translatable = true, onHide = null, onDelete = { vm.delete(post.fullname) }, onToggleSave = vm::toggleSavePost)
     }
     if (sortOpen) CommentSortSheet(state.sort, onDismiss = { sortOpen = false }, onPick = vm::setSort)
     if (actionsOpen && post != null) {
@@ -583,8 +586,12 @@ private fun PostHeader(post: Post, onVote: (Int) -> Unit, onToggleSave: () -> Un
             val cropped = LocalSettings.current.postMediaPreview == MediaPreviewSize.CROPPED
             CardPreview(post, onClick = { nav.openMedia(post) }, maxHeight = if (cropped) 180.dp else null)
         }
+        // Post options › Translate: title and text translated in place, until "Show original".
+        val translator = LocalContainer.current.translator
+        val translation = translator.states[post.fullname]
+        val translated = (translation as? Translation.Done)?.takeIf { it.showing }
         Column(Modifier.padding(start = 16.dp, end = 16.dp, top = 12.dp)) {
-            PostTitle(post, MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold), dimWhenRead = false)
+            PostTitle(translated?.title?.let { post.copy(title = it) } ?: post, MaterialTheme.typography.headlineSmall.copy(fontWeight = FontWeight.ExtraBold), dimWhenRead = false)
             Spacer(Modifier.height(4.dp))
             PostMeta(post, showSubreddit = false, maxLines = 3, suffix = post.upvoteRatio?.let { t("{0}% upvoted", (it * 100).roundToInt()) })
             if (post.flair != null) {
@@ -599,12 +606,13 @@ private fun PostHeader(post: Post, onVote: (Int) -> Unit, onToggleSave: () -> Un
                 Spacer(Modifier.height(10.dp))
                 LinkRow(post, onClick = { nav.openMedia(post) })
             }
-            post.selfTextHtml?.takeIf { it.isNotBlank() }?.let { html ->
+            (translated?.html?.takeIf { it.isNotBlank() } ?: post.selfTextHtml)?.takeIf { it.isNotBlank() }?.let { html ->
                 val body = rememberRedditText(html, footnotes = LocalSettings.current.linkCards)
                 Spacer(Modifier.height(10.dp))
                 RedditBodyText(body.text, CommentBody)
                 LinkCards(body.links, Modifier.padding(top = 12.dp))
             }
+            if (translation != null) TranslationLine(post.fullname, translation) { translator.toggle(TranslateTarget.of(post)) }
             post.poll?.let {
                 Spacer(Modifier.height(12.dp))
                 PollCard(post, it)

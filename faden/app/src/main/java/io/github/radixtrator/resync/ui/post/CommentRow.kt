@@ -70,7 +70,7 @@ import androidx.compose.ui.unit.em
 import androidx.compose.ui.unit.sp
 import io.github.radixtrator.resync.data.Comment
 import io.github.radixtrator.resync.ui.navigation.LocalContainer
-import io.github.radixtrator.resync.translate.CommentTranslation
+import io.github.radixtrator.resync.translate.Translation
 import io.github.radixtrator.resync.translate.TranslationModels
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.heightIn
@@ -246,8 +246,9 @@ internal fun CommentRow(
                 // comment folds to its header.
                 if (!folded) {
                     // Translate (Comment options): the translation in place of the text, until "Show original".
-                    val translation = LocalContainer.current.translator.states[comment.fullname]
-                    val shownHtml = (translation as? CommentTranslation.Done)?.takeIf { it.showing }?.html ?: comment.bodyHtml
+                    val translator = LocalContainer.current.translator
+                    val translation = translator.states[comment.fullname]
+                    val shownHtml = (translation as? Translation.Done)?.takeIf { it.showing }?.html ?: comment.bodyHtml
                     val split = remember(shownHtml, comment.gifs, display.commentGifs) {
                         if (display.commentGifs) cachedGifBody(shownHtml, comment.gifs) else GifBody(shownHtml, emptyList())
                     }
@@ -262,7 +263,7 @@ internal fun CommentRow(
                         Modifier.padding(top = 8.dp),
                     )
                     LinkCards(body.links, Modifier.padding(top = 10.dp))
-                    if (translation != null) TranslationLine(comment, translation)
+                    if (translation != null) TranslationLine(comment.fullname, translation) { translator.toggle(comment) }
                 }
             }
         }
@@ -562,9 +563,9 @@ private fun UserAvatar(name: String, url: String?, size: Dp) {
     )
 }
 
-/** Under a translated comment: where it's up to, or which language it came from with a way back to the original. */
+/** Under a translated comment or post: where it's up to, or which language it came from with a way back to the original. */
 @Composable
-private fun TranslationLine(comment: Comment, state: CommentTranslation) {
+internal fun TranslationLine(key: String, state: Translation, onToggle: () -> Unit) {
     val translator = LocalContainer.current.translator
     val style = MaterialTheme.typography.labelMedium
     val muted = MaterialTheme.colorScheme.onSurfaceVariant
@@ -575,7 +576,7 @@ private fun TranslationLine(comment: Comment, state: CommentTranslation) {
     ) {
         Icon(Symbols.Translate, contentDescription = null, tint = muted, modifier = Modifier.size(16.dp))
         when (state) {
-            is CommentTranslation.Working -> {
+            is Translation.Working -> {
                 val progress = state.progress
                 Text(
                     if (progress == null) t("Translating...") else t("Downloading language... {0}%", (progress * 100).toInt().toString()),
@@ -586,10 +587,10 @@ private fun TranslationLine(comment: Comment, state: CommentTranslation) {
                     t("Cancel"),
                     style = style,
                     color = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.clickable { translator.cancel(comment) }.padding(4.dp),
+                    modifier = Modifier.clickable { translator.cancel(key) }.padding(4.dp),
                 )
             }
-            is CommentTranslation.Done -> {
+            is Translation.Done -> {
                 val language = TranslationModels.languageName(state.from)
                 Text(
                     if (state.showing) t("Translated from {0}", language) else t("Original in {0}", language),
@@ -600,7 +601,7 @@ private fun TranslationLine(comment: Comment, state: CommentTranslation) {
                     if (state.showing) t("Show original") else t("Show translation"),
                     style = style,
                     color = MaterialTheme.colorScheme.primary,
-                    modifier = Modifier.clickable { translator.toggle(comment) }.padding(4.dp),
+                    modifier = Modifier.clickable { onToggle() }.padding(4.dp),
                 )
             }
         }

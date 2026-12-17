@@ -22,7 +22,7 @@ import io.github.radixtrator.resync.translate.TranslatePrompt
 import io.github.radixtrator.resync.translate.TranslationModels
 import io.github.radixtrator.resync.translate.Translator
 
-/** The questions [Translator] asks before translating a comment: download a language, or which language it's in. */
+/** The questions [Translator] asks before translating a comment or post: download a language, or which language it's in. */
 @Composable
 fun TranslatePromptHost(translator: Translator) {
     when (val prompt = translator.prompt) {

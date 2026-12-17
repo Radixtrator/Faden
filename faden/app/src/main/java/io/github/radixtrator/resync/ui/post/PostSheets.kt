@@ -171,7 +171,7 @@ internal fun CommentOptionsSheet(comment: Comment, post: Post, onDismiss: () -> 
                 OptionRow(t("Select text"), AppIcons.Text, onClick = { selecting = true })
                 OptionRow(t("Copy..."), AppIcons.Copy, onClick = { copying = true })
                 if (translator.available) {
-                    val translated = translator.states[comment.fullname] as? io.github.radixtrator.resync.translate.CommentTranslation.Done
+                    val translated = translator.states[comment.fullname] as? io.github.radixtrator.resync.translate.Translation.Done
                     val label = when {
                         translated == null -> t("Translate")
                         translated.showing -> t("Show original")

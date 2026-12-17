@@ -198,6 +198,8 @@ fun PostActionsSheet(
     onDelete: () -> Unit,
     onToggleSave: () -> Unit,
     onMarkRead: (() -> Unit)? = null,
+    /** Offer Translate: only where the post's title and text are shown in full, the post screen. */
+    translatable: Boolean = false,
 ) {
     val nav = LocalNavigator.current
     val clipboard = LocalClipboardManager.current
@@ -358,6 +360,17 @@ fun PostActionsSheet(
                 OptionRow(t("Share"), Symbols.Share, onClick = { act { nav.share(permalink, post.title) } }, trailing = {
                     IconButton(onClick = { sharing = true }) { Icon(Symbols.MoreVert, t("Share as…")) }
                 })
+                if (translatable && container.translator.available) {
+                    val translated = container.translator.states[post.fullname] as? io.github.radixtrator.resync.translate.Translation.Done
+                    val label = when {
+                        translated == null -> t("Translate")
+                        translated.showing -> t("Show original")
+                        else -> t("Show translation")
+                    }
+                    OptionRow(label, Symbols.Translate, onClick = {
+                        act { container.translator.toggle(io.github.radixtrator.resync.translate.TranslateTarget.of(post)) }
+                    })
+                }
                 OptionRow(if (watching) t("Stop watching") else t("Watch"), if (watching) Symbols.NotificationsFilled else Symbols.Notifications, onClick = {
                     when {
                         watching -> {

@@ -12,6 +12,7 @@ import androidx.compose.runtime.mutableStateMapOf
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.setValue
 import io.github.radixtrator.resync.data.Comment
+import io.github.radixtrator.resync.data.Post
 import io.github.radixtrator.resync.data.SettingsStore
 import io.github.radixtrator.resync.data.plainText
 import io.github.radixtrator.resync.i18n.AppLanguage
@@ -26,28 +27,57 @@ import kotlinx.coroutines.sync.withLock
 import kotlinx.coroutines.withContext
 import java.util.Locale
 
-/** Where a comment's translation is up to. */
-sealed interface CommentTranslation {
-    /** Downloading models ([progress] 0 to 1) or, with [progress] null, translating. */
-    data class Working(val progress: Float? = null) : CommentTranslation
+/**
+ * Something to translate: a comment, or a post's text and title. [key] is its fullname; [html] is Reddit's HTML of
+ * its text (blank for none), [text] the plain text language detection reads.
+ */
+data class TranslateTarget(val key: String, val html: String, val text: String, val title: String? = null) {
+    companion object {
+        fun of(comment: Comment) = TranslateTarget(
+            key = comment.fullname,
+            html = comment.bodyHtml.ifBlank { comment.body.takeIf { it.isNotBlank() }?.let { "<p>" + Html.escapeHtml(it) + "</p>" }.orEmpty() },
+            text = plainText(comment.bodyHtml, comment.body),
+        )
 
-    /** Translated from [from] into [html]; [showing] is false while the original is shown instead. */
-    data class Done(val html: String, val from: String, val showing: Boolean = true) : CommentTranslation
+        fun of(post: Post): TranslateTarget {
+            val body = plainText(post.selfTextHtml.orEmpty(), post.selfText)
+            return TranslateTarget(
+                key = post.fullname,
+                html = post.selfTextHtml?.takeIf { it.isNotBlank() }
+                    ?: post.selfText.takeIf { it.isNotBlank() }?.let { "<p>" + Html.escapeHtml(it) + "</p>" }.orEmpty(),
+                // The title as well, so a short post still gives detection something to go on.
+                text = listOf(post.title, body).filter { it.isNotBlank() }.joinToString("\n\n"),
+                title = post.title,
+            )
+        }
+    }
+}
+
+/** Where a translation is up to. */
+sealed interface Translation {
+    /** Downloading models ([progress] 0 to 1) or, with [progress] null, translating. */
+    data class Working(val progress: Float? = null) : Translation
+
+    /**
+     * Translated from [from]: the text into [html] (blank when there was none) and, for a post, its title into
+     * [title]. [showing] is false while the original is shown instead.
+     */
+    data class Done(val html: String, val from: String, val showing: Boolean = true, val title: String? = null) : Translation
 }
 
 /** A question the comment screen asks before translating. */
 sealed interface TranslatePrompt {
-    val comment: Comment
+    val target: TranslateTarget
 
     /** The models for [from] → [to] aren't downloaded yet: [missing] would be fetched, about [bytes] in all. */
-    data class Download(override val comment: Comment, val from: String, val to: String, val missing: List<ModelEntry>, val bytes: Long) : TranslatePrompt
+    data class Download(override val target: TranslateTarget, val from: String, val to: String, val missing: List<ModelEntry>, val bytes: Long) : TranslatePrompt
 
     /** The comment's language couldn't be told: pick it from [options]. */
-    data class PickSource(override val comment: Comment, val options: List<String>) : TranslatePrompt
+    data class PickSource(override val target: TranslateTarget, val options: List<String>) : TranslatePrompt
 }
 
 /**
- * Translates comments on the device with [TranslationEngine]. Mozilla's models are downloaded once per language
+ * Translates comments and posts on the device with [TranslationEngine]. Mozilla's models are downloaded once per language
  * pair, when first needed and only after asking; after that translating works offline and sends nothing anywhere.
  *
  * Comments are translated as HTML, so links, quotes and formatting survive. Results are kept for the session,
@@ -60,8 +90,8 @@ class Translator(
 ) {
     val models = TranslationModels(context.filesDir)
 
-    /** By comment fullname. */
-    val states = mutableStateMapOf<String, CommentTranslation>()
+    /** By comment or post fullname. */
+    val states = mutableStateMapOf<String, Translation>()
 
     /** Shown by [TranslatePromptHost] on the comment screen. */
     var prompt by mutableStateOf<TranslatePrompt?>(null)
@@ -74,14 +104,16 @@ class Translator(
     private val loadLock = Mutex()
     private val loaded = LinkedHashMap<LanguagePair, TranslationEngine.Model>()
 
-    /** The menu's item for [comment]: translate, or flip between the translation and the original. */
-    fun toggle(comment: Comment) {
-        when (val state = states[comment.fullname]) {
-            is CommentTranslation.Done -> states[comment.fullname] = state.copy(showing = !state.showing)
-            is CommentTranslation.Working -> Unit
-            null -> start(comment)
+    /** The menu's item for [target]: translate, or flip between the translation and the original. */
+    fun toggle(target: TranslateTarget) {
+        when (val state = states[target.key]) {
+            is Translation.Done -> states[target.key] = state.copy(showing = !state.showing)
+            is Translation.Working -> Unit
+            null -> start(target)
         }
     }
+
+    fun toggle(comment: Comment) = toggle(TranslateTarget.of(comment))
 
     fun dismissPrompt() {
         prompt = null
@@ -90,16 +122,16 @@ class Translator(
     /** The comment's language, picked by hand after detection failed. */
     fun pickSource(prompt: TranslatePrompt.PickSource, from: String) {
         this.prompt = null
-        start(prompt.comment, from)
+        start(prompt.target, from)
     }
 
     /** Download the models [prompt] asked about, then translate. */
     fun confirmDownload(prompt: TranslatePrompt.Download) {
         this.prompt = null
-        val key = prompt.comment.fullname
+        val key = prompt.target.key
         launch(key) {
             val catalog = models.catalog()
-            states[key] = CommentTranslation.Working(0f)
+            states[key] = Translation.Working(0f)
             val total = prompt.missing.sumOf { it.approxBytes }.coerceAtLeast(1)
             var before = 0L
             var shown = -1
@@ -109,30 +141,30 @@ class Translator(
                     // Once a percent: progress comes per network read, far more often than worth redrawing.
                     if (percent != shown) {
                         shown = percent
-                        states[key] = CommentTranslation.Working(percent / 100f)
+                        states[key] = Translation.Working(percent / 100f)
                     }
                 }
                 before += entry.approxBytes
             }
-            translate(prompt.comment, prompt.from, prompt.to)
+            translate(prompt.target, prompt.from, prompt.to)
         }
     }
 
-    fun cancel(comment: Comment) {
-        jobs.remove(comment.fullname)?.cancel()
-        states.remove(comment.fullname)
+    fun cancel(key: String) {
+        jobs.remove(key)?.cancel()
+        states.remove(key)
     }
 
-    private fun start(comment: Comment, knownSource: String? = null) {
-        val key = comment.fullname
+    private fun start(target: TranslateTarget, knownSource: String? = null) {
+        val key = target.key
         launch(key) {
-            states[key] = CommentTranslation.Working()
+            states[key] = Translation.Working()
             val catalog = models.catalog()
             val sources = catalog.sources.toSet() + ModelCatalog.ENGLISH
-            val from = knownSource ?: detect(plainText(comment.bodyHtml, comment.body))?.let(catalog::sourceFor)
+            val from = knownSource ?: detect(target.text)?.let(catalog::sourceFor)
             if (from == null) {
                 states.remove(key)
-                prompt = TranslatePrompt.PickSource(comment, sources.sortedBy { TranslationModels.languageName(it) })
+                prompt = TranslatePrompt.PickSource(target, sources.sortedBy { TranslationModels.languageName(it) })
                 return@launch
             }
             val to = targetLanguage(catalog)
@@ -150,28 +182,29 @@ class Translator(
             val missing = route.filter { models.installed(it.pair) == null }
             if (missing.isNotEmpty()) {
                 states.remove(key)
-                prompt = TranslatePrompt.Download(comment, from, to, missing, missing.sumOf { it.approxBytes })
+                prompt = TranslatePrompt.Download(target, from, to, missing, missing.sumOf { it.approxBytes })
                 return@launch
             }
-            translate(comment, from, to)
+            translate(target, from, to)
         }
     }
 
-    private suspend fun translate(comment: Comment, from: String, to: String) {
-        val key = comment.fullname
-        states[key] = CommentTranslation.Working()
+    private suspend fun translate(target: TranslateTarget, from: String, to: String) {
+        val key = target.key
+        states[key] = Translation.Working()
         val route = models.catalog().route(from, to) ?: error("No route")
-        val html = comment.bodyHtml.ifBlank { "<p>" + Html.escapeHtml(comment.body) + "</p>" }
-        val result = withContext(Dispatchers.Default) {
+        val (html, title) = withContext(Dispatchers.Default) {
             loadLock.withLock {
                 val legs = route.map { model(it.pair) }
-                when (legs.size) {
-                    1 -> TranslationEngine.translate(legs[0], listOf(html), html = true)
-                    else -> TranslationEngine.pivot(legs[0], legs[1], listOf(html), html = true)
-                }.first()
+                fun run(texts: List<String>, html: Boolean) = when (legs.size) {
+                    1 -> TranslationEngine.translate(legs[0], texts, html)
+                    else -> TranslationEngine.pivot(legs[0], legs[1], texts, html)
+                }
+                val body = target.html.takeIf { it.isNotBlank() }?.let { run(listOf(it), html = true).first() }.orEmpty()
+                body to target.title?.let { run(listOf(it), html = false).first() }
             }
         }
-        states[key] = CommentTranslation.Done(result, from)
+        states[key] = Translation.Done(html, from, title = title)
     }
 
     /** A loaded model, kept for the next comment; the oldest is freed past [LOADED_MAX] (each is tens of MB). */

@@ -54,9 +54,9 @@ Chinese and Japanese), and a shortlist. Together they're about 15 to 45 MB unzip
 unzips them as they arrive and checks the model against the list's SHA-256. It writes to a temporary folder that
 only becomes the pair's folder (`files/translation/models/<from>-<to>/`) once complete.
 
-## Translating a comment
+## Translating a comment or post
 
-`Translator` (in `AppContainer`) does it, from Comment options › Translate:
+`Translator` (in `AppContainer`) does it, from Comment options › Translate, or Post options › Translate on the post screen, which also translates the title:
 
 1. The language comes from Android's own on-device detector (`TextClassificationManager`, Android 10 and newer).
    When it's unsure or missing, Faden asks which language the comment is in.
