@@ -44,9 +44,31 @@ In `CMakeLists.txt` here, without touching the engine:
 
 ## Models
 
-Not bundled. Mozilla publishes one model per language pair (mostly to or from English), each three files:
-`model.*.intgemm.alphas.bin`, `vocab.*.spm` and `lex.50.50.*.s2t.bin` (gzipped as published, about 15 to 40 MB
-together). `TranslationEngine.load` takes the unzipped files. Downloading and managing them is still to come.
+Not bundled. Mozilla publishes one model per language pair, mostly to or from English, and lists them in
+`db/models.json` in its public storage bucket (`TranslationModels.CATALOG_URL`). Faden fetches that list at most once
+a week and takes, per pair, the model released for Android, else the one released everywhere. Nightly-only and
+experimental models are skipped.
+
+Each model is three or four gzipped files: the model, its vocabulary (separate source and target vocabularies for
+Chinese and Japanese), and a shortlist. Together they're about 15 to 45 MB unzipped. `TranslationModels.download`
+unzips them as they arrive and checks the model against the list's SHA-256. It writes to a temporary folder that
+only becomes the pair's folder (`files/translation/models/<from>-<to>/`) once complete.
+
+## Translating a comment
+
+`Translator` (in `AppContainer`) does it, from Comment options › Translate:
+
+1. The language comes from Android's own on-device detector (`TextClassificationManager`, Android 10 and newer).
+   When it's unsure or missing, Faden asks which language the comment is in.
+2. The target is Settings › Comment options › Translate into, else the app's language, else the phone's. It falls
+   back to English when Mozilla has no model into it.
+3. Pairs without English go through it, as Firefox does: two models, using the engine's pivot.
+4. Missing models are downloaded only after asking, with their size.
+5. The comment's HTML is translated in the engine's HTML mode, so links, quotes and formatting stay. Texts cross
+   JNI as UTF-8 byte arrays, because JNI's modified UTF-8 breaks emoji.
+
+Up to three loaded models stay in memory for the next comment. Settings lists downloaded pairs, and deleting one
+frees its memory first.
 
 ## Checked so far
 

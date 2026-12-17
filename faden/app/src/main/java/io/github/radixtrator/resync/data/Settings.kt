@@ -428,6 +428,8 @@ data class Settings(
     val tapToCollapse: Boolean = false,
     /** Comment options › "Hide text when collapsed": a collapsed comment folds to its header, replies or not. */
     val collapseHidesText: Boolean = false,
+    /** The language comments are translated into, as Mozilla codes it; empty follows the app's language. */
+    val translateInto: String = "",
     /** Ask GitHub now and then whether a newer release is out, and say so. */
     val checkForUpdates: Boolean = true,
     val messageCheck: MessageCheck = MessageCheck.HOUR,

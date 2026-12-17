@@ -120,6 +120,7 @@ object SettingsIndex {
                 row(SettingsCategory.COMMENT_OPTIONS, t("Comment navigation buttons"), t("Jump between top-level comments"), "next previous nächster vorheriger jump arrows springen pfeile"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Volume key navigation"), t("Volume buttons jump between top-level comments and scroll feeds"), "volume lautstärke taste button knopf next previous nächster vorheriger"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Remember comment position"), t("Reopen posts where you left off, threads folded as you left them"), "scroll scrollen position resume bookmark fortsetzen merken lesezeichen"),
+                row(SettingsCategory.COMMENT_OPTIONS, t("Translate into"), t("App language"), "translate übersetzen translation übersetzung language sprache offline mozilla download"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Swipe comments"), t("Drag a comment left; drag further for the next action"), "gesture geste wischen fingerfeger"),
                 row(SettingsCategory.COMMENT_OPTIONS, t("Comment swipe actions"), t("First, second and third swipe action"), "gesture geste wischen fingerfeger"),
 

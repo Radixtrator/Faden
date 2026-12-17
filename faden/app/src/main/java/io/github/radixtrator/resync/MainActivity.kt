@@ -209,6 +209,7 @@ class MainActivity : ComponentActivity() {
                             onLinkOpened = { openLink = null },
                             donationDue = donationDue,
                         )
+                        io.github.radixtrator.resync.ui.post.TranslatePromptHost(container.translator)
                     }
                 }
             }

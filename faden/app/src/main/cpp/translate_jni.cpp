@@ -45,34 +45,43 @@ std::string toStd(JNIEnv* env, jstring s) {
   return out;
 }
 
+// Texts cross as UTF-8 byte arrays, not jstrings: JNI's string functions use "modified UTF-8", which splits emoji
+// into surrogate halves the engine can't read, and NewStringUTF can abort on the real UTF-8 the engine returns.
 std::vector<std::string> toStd(JNIEnv* env, jobjectArray texts) {
   jsize n = env->GetArrayLength(texts);
   std::vector<std::string> out;
   out.reserve(n);
   for (jsize i = 0; i < n; ++i) {
-    auto s = static_cast<jstring>(env->GetObjectArrayElement(texts, i));
-    out.push_back(toStd(env, s));
-    env->DeleteLocalRef(s);
+    auto bytes = static_cast<jbyteArray>(env->GetObjectArrayElement(texts, i));
+    jsize length = env->GetArrayLength(bytes);
+    std::string text(static_cast<size_t>(length), '\0');
+    env->GetByteArrayRegion(bytes, 0, length, reinterpret_cast<jbyte*>(text.data()));
+    out.push_back(std::move(text));
+    env->DeleteLocalRef(bytes);
   }
   return out;
 }
 
 jobjectArray toJava(JNIEnv* env, const std::vector<Response>& responses) {
-  jclass stringClass = env->FindClass("java/lang/String");
-  jobjectArray out = env->NewObjectArray(static_cast<jsize>(responses.size()), stringClass, nullptr);
+  jclass bytesClass = env->FindClass("[B");
+  jobjectArray out = env->NewObjectArray(static_cast<jsize>(responses.size()), bytesClass, nullptr);
   for (size_t i = 0; i < responses.size(); ++i) {
-    jstring s = env->NewStringUTF(responses[i].target.text.c_str());
-    env->SetObjectArrayElement(out, static_cast<jsize>(i), s);
-    env->DeleteLocalRef(s);
+    const std::string& text = responses[i].target.text;
+    jbyteArray bytes = env->NewByteArray(static_cast<jsize>(text.size()));
+    env->SetByteArrayRegion(bytes, 0, static_cast<jsize>(text.size()), reinterpret_cast<const jbyte*>(text.data()));
+    env->SetObjectArrayElement(out, static_cast<jsize>(i), bytes);
+    env->DeleteLocalRef(bytes);
   }
   return out;
 }
 
-std::vector<ResponseOptions> plainOptions(size_t n) {
+// html: the texts are HTML; the engine translates the text between tags and puts the tags back around it.
+std::vector<ResponseOptions> responseOptions(size_t n, bool html) {
   ResponseOptions options;
   options.qualityScores = false;
-  options.alignment = false;
-  options.HTML = false;
+  // The engine moves tags into the translation by its word alignments, so HTML needs them.
+  options.alignment = html;
+  options.HTML = html;
   return std::vector<ResponseOptions>(n, options);
 }
 
@@ -102,10 +111,10 @@ JNIEXPORT void JNICALL Java_io_github_radixtrator_resync_translate_TranslationEn
 }
 
 JNIEXPORT jobjectArray JNICALL Java_io_github_radixtrator_resync_translate_TranslationEngine_nativeTranslate(
-    JNIEnv* env, jclass, jlong model, jobjectArray texts) {
+    JNIEnv* env, jclass, jlong model, jobjectArray texts, jboolean html) {
   try {
     auto sources = toStd(env, texts);
-    auto options = plainOptions(sources.size());
+    auto options = responseOptions(sources.size(), html == JNI_TRUE);
     return toJava(env, service().translateMultiple(handle(model)->model, std::move(sources), options));
   } catch (const std::exception& e) {
     throwJava(env, e.what());
@@ -114,10 +123,10 @@ JNIEXPORT jobjectArray JNICALL Java_io_github_radixtrator_resync_translate_Trans
 }
 
 JNIEXPORT jobjectArray JNICALL Java_io_github_radixtrator_resync_translate_TranslationEngine_nativePivot(
-    JNIEnv* env, jclass, jlong first, jlong second, jobjectArray texts) {
+    JNIEnv* env, jclass, jlong first, jlong second, jobjectArray texts, jboolean html) {
   try {
     auto sources = toStd(env, texts);
-    auto options = plainOptions(sources.size());
+    auto options = responseOptions(sources.size(), html == JNI_TRUE);
     return toJava(env, service().pivotMultiple(handle(first)->model, handle(second)->model, std::move(sources), options));
   } catch (const std::exception& e) {
     throwJava(env, e.what());

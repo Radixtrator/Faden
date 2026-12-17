@@ -80,6 +80,8 @@ class AppContainer(context: Context) {
     // moved here from "resync" on the first launch of the version that split them.
     private val history = context.getSharedPreferences(HistoryPrefs.FILE, Context.MODE_PRIVATE).also { HistoryPrefs.migrate(prefs, it) }
     private val scope = CoroutineScope(SupervisorJob() + Dispatchers.Main.immediate)
+    /** On-device comment translation; see [Translator]. */
+    val translator = io.github.radixtrator.resync.translate.Translator(context.applicationContext, settings, scope)
     // Their writes are coalesced and flushed to disk shortly after the last change, and whenever an activity stops.
     private val historyWrites = DeferredWrites(scope)
     val visited = VisitedStore(history, historyWrites)
