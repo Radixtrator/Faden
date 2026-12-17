@@ -9,6 +9,16 @@
 ## 0.19.0
 - Random and Random nsfw show a loading animation while they pick a community, and the community they open has a floating Next random button for another of the same kind
 - Back from a random community goes straight to the front page
+- Translate comments and posts on your phone: Translate in a comment's or post's options. Each language downloads once from Mozilla (the engine in Firefox), then translating works offline and sends nothing anywhere
+- Hide text when collapsed: a collapsed comment can fold to just who wrote it, in Settings › Comment options
+- Subreddit icons beside subreddit names in feeds. Turn them on in Customize view › Image options
+- Two more post title sizes: Medium and Extra large
+- Read posts are easier to tell apart: their titles and thumbnails fade
+- Hold a tab in the navigation bar: Posts scrolls to the top, Explore shows what you viewed recently, Inbox switches accounts
+- Volume buttons scroll feeds, and scroll a post when there's no comment to jump to
+- Holding an image shows a filling ring, so you can see the menu is about to open
+- Multireddits show their name instead of a list of communities
+- Status bar icons are light in dark mode
 
 ## 0.18.1
 - Double tap to open NSFW posts no longer shows a message on every first tap. It only reminds you the setting is on when a second tap comes too slowly to open the post
