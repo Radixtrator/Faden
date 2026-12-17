@@ -128,7 +128,9 @@ fun PostMeta(
     val minute = LocalMinuteClock.current.value
     val text = remember(post, showSubreddit, withIcon, showAuthor, suffix, me, tag, tagStyle, accent, flairBg, minute) { buildAnnotatedString {
         if (withIcon) {
-            appendInlineContent("subreddit", "")
+            // The icon is decorative (the name follows), but Compose rejects an empty alternate text: a zero-width
+            // space keeps it silent for screen readers and copying.
+            appendInlineContent("subreddit", "​")
             append(" ")
         }
         if (showSubreddit) {
