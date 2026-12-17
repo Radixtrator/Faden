@@ -83,6 +83,9 @@ class ParserTest {
         val gallery = assertIs<PostMedia.Gallery>(byId.getValue("dm0003").media)
         assertEquals(3, gallery.images.size)
         assertEquals(1080, gallery.preview?.width)
+        // Each picture keeps its narrower renditions, so feeds swiping through it load fitting sizes.
+        assertEquals(listOf(640), gallery.images.first().smaller.map { it.width })
+        assertEquals(listOf(640, 1080), gallery.images[1].smaller.map { it.width }, "a landscape picture wider than its renditions")
 
         assertIs<PostMedia.Link>(byId.getValue("dm0004").media)
 
