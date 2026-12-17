@@ -446,7 +446,7 @@ private fun LazyListScope.searchResults(
 }
 
 /** Sync's subscriber counts: "9664", "152k", "33.58m". */
-private fun subscriberCount(n: Int): String = when {
+internal fun subscriberCount(n: Int): String = when {
     n < 10_000 -> n.toString()
     n < 1_000_000 -> "${n / 1_000}k"
     else -> String.format(I18n.locale, "%.2fm", n / 1_000_000.0)

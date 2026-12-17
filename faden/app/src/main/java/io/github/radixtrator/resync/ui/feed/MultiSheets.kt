@@ -4,10 +4,8 @@ package io.github.radixtrator.resync.ui.feed
 
 import io.github.radixtrator.resync.ui.common.Symbols
 import android.widget.Toast
-import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.Column
-import androidx.compose.foundation.layout.Row
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.heightIn
 import androidx.compose.foundation.layout.imePadding
@@ -18,7 +16,6 @@ import androidx.compose.foundation.lazy.items
 import androidx.compose.foundation.text.KeyboardActions
 import androidx.compose.foundation.text.KeyboardOptions
 import androidx.compose.material3.AlertDialog
-import androidx.compose.material3.Button
 import androidx.compose.material3.ExperimentalMaterial3Api
 import androidx.compose.material3.Icon
 import androidx.compose.material3.IconButton
@@ -30,6 +27,7 @@ import androidx.compose.material3.OutlinedTextField
 import androidx.compose.material3.Text
 import androidx.compose.material3.TextButton
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.LaunchedEffect
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
@@ -44,6 +42,11 @@ import androidx.compose.ui.text.input.ImeAction
 import androidx.compose.ui.unit.dp
 import io.github.radixtrator.resync.AppContainer
 import io.github.radixtrator.resync.data.Multi
+import io.github.radixtrator.resync.data.Subreddit
+import io.github.radixtrator.resync.ui.home.FeedIcon
+import io.github.radixtrator.resync.ui.home.subscriberCount
+import androidx.lifecycle.compose.collectAsStateWithLifecycle
+import kotlinx.coroutines.delay
 import io.github.radixtrator.resync.ui.common.SheetHandle
 import io.github.radixtrator.resync.ui.common.SheetTitle
 import kotlin.coroutines.cancellation.CancellationException
@@ -85,9 +88,9 @@ fun DeleteMultiDialog(multi: Multi, onConfirm: () -> Unit, onDismiss: () -> Unit
 }
 
 /**
- * "Manage communities" for a custom feed: its communities with a remove button each, and a field to add
- * one. Each change is sent to Reddit at once; [onChanged] runs after every successful change so the caller
- * can reload its list.
+ * "Manage communities" for a custom feed: a search field whose results each have a plus to add them, and,
+ * with nothing typed, the feed's communities with a remove button each. Each change is sent to Reddit at
+ * once; [onChanged] runs after every successful change so the caller can reload its list.
  */
 @Composable
 fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Unit, onDismiss: () -> Unit) {
@@ -97,6 +100,19 @@ fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Uni
     var text by rememberSaveable { mutableStateOf("") }
     var busy by remember { mutableStateOf(false) }
     val typed = text.trim().removePrefix("/").removePrefix("r/").trim('/')
+    var results by remember { mutableStateOf<List<Subreddit>>(emptyList()) }
+    val icons by container.subredditIcons.collectAsStateWithLifecycle()
+
+    LaunchedEffect(typed) {
+        results = emptyList()
+        if (typed.length < 2) return@LaunchedEffect
+        delay(300) // debounce typing
+        runCatching { container.api.searchSubreddits(typed, after = null) }
+            .onSuccess { results = it.items }
+            .onFailure { if (it is CancellationException) throw it }
+    }
+
+    fun inFeed(name: String) = subreddits.any { it.equals(name, ignoreCase = true) }
 
     fun change(subreddit: String, add: Boolean) {
         if (busy) return
@@ -111,7 +127,6 @@ fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Uni
                     } else {
                         subreddits.filterNot { it.equals(subreddit, ignoreCase = true) }
                     }
-                    if (add) text = ""
                     onChanged()
                 },
                 onFailure = {
@@ -130,23 +145,31 @@ fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Uni
     ) {
         Column(Modifier.navigationBarsPadding().imePadding()) {
             SheetTitle(multi.name, topPadding = 0.dp)
-            Row(
-                Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
-                verticalAlignment = Alignment.CenterVertically,
-                horizontalArrangement = Arrangement.spacedBy(8.dp),
-            ) {
-                OutlinedTextField(
-                    value = text,
-                    onValueChange = { text = it },
-                    singleLine = true,
-                    label = { Text(t("Add a community")) },
-                    keyboardOptions = KeyboardOptions(imeAction = ImeAction.Done),
-                    keyboardActions = KeyboardActions(onDone = { if (typed.isNotEmpty()) change(typed, add = true) }),
-                    modifier = Modifier.weight(1f),
-                )
-                Button(onClick = { change(typed, add = true) }, enabled = typed.isNotEmpty() && !busy) { Text(t("Add")) }
-            }
-            if (subreddits.isEmpty()) {
+            OutlinedTextField(
+                value = text,
+                onValueChange = { text = it },
+                singleLine = true,
+                placeholder = { Text(t("Search communities")) },
+                leadingIcon = { Icon(Symbols.Search, null) },
+                trailingIcon = if (text.isNotEmpty()) {
+                    { IconButton(onClick = { text = "" }) { Icon(Symbols.Close, t("Clear")) } }
+                } else null,
+                keyboardOptions = KeyboardOptions(imeAction = ImeAction.Search),
+                keyboardActions = KeyboardActions(onSearch = { if (typed.isNotEmpty() && !inFeed(typed)) change(typed, add = true) }),
+                modifier = Modifier.fillMaxWidth().padding(horizontal = 16.dp, vertical = 8.dp),
+            )
+            if (typed.isNotEmpty()) {
+                // The typed name itself first, unless search found it, so a community search misses can still be added.
+                val exact = results.none { it.name.equals(typed, ignoreCase = true) }
+                LazyColumn(Modifier.heightIn(max = 480.dp)) {
+                    if (exact) {
+                        item(key = "typed") { CommunityRow(typed, icons[typed.lowercase()], null, inFeed(typed), busy, ::change) }
+                    }
+                    items(results, key = { it.name.lowercase() }) { sub ->
+                        CommunityRow(sub.name, sub.iconUrl, t("{0} subs", subscriberCount(sub.subscribers)), inFeed(sub.name), busy, ::change)
+                    }
+                }
+            } else if (subreddits.isEmpty()) {
                 Box(Modifier.fillMaxWidth().padding(32.dp), contentAlignment = Alignment.Center) {
                     Text(t("No communities yet"), style = MaterialTheme.typography.bodyMedium, color = MaterialTheme.colorScheme.onSurfaceVariant)
                 }
@@ -154,6 +177,7 @@ fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Uni
                 LazyColumn(Modifier.heightIn(max = 480.dp)) {
                     items(subreddits, key = { it.lowercase() }) { name ->
                         ListItem(
+                            leadingContent = { FeedIcon(name, icons[name.lowercase()]) },
                             trailingContent = {
                                 IconButton(onClick = { change(name, add = false) }, enabled = !busy) { Icon(Symbols.Close, t("Remove r/{0}", name)) }
                             },
@@ -164,4 +188,23 @@ fun ManageMultiSheet(container: AppContainer, multi: Multi, onChanged: () -> Uni
             }
         }
     }
+}
+
+/** A search result: its icon, name and [note], then a plus to add it, or a check (tap to remove) once it's in the feed. */
+@Composable
+private fun CommunityRow(name: String, iconUrl: String?, note: String?, added: Boolean, busy: Boolean, change: (String, Boolean) -> Unit) {
+    ListItem(
+        leadingContent = { FeedIcon(name, iconUrl) },
+        supportingContent = note?.let { n -> @Composable { Text(n) } },
+        trailingContent = {
+            IconButton(onClick = { change(name, !added) }, enabled = !busy) {
+                if (added) {
+                    Icon(Symbols.Check, t("Remove r/{0}", name), tint = MaterialTheme.colorScheme.primary)
+                } else {
+                    Icon(Symbols.Add, t("Add r/{0}", name))
+                }
+            }
+        },
+        colors = ListItemDefaults.colors(containerColor = Color.Transparent),
+    ) { Text("r/$name") }
 }

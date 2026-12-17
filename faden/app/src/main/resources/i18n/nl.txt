@@ -1082,9 +1082,6 @@ Kon r/{0} niet toevoegen: {1}
 > Couldn't remove r/{0}: {1}
 Kon r/{0} niet verwijderen: {1}
 
-> Add a community
-Community toevoegen
-
 > Add
 Toevoegen
 
@@ -1093,6 +1090,9 @@ Nog geen community's
 
 > Remove r/{0}
 r/{0} verwijderen
+
+> Add r/{0}
+r/{0} toevoegen
 
 > View wiki
 Wiki bekijken

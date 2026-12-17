@@ -1082,9 +1082,6 @@ Não foi possível adicionar r/{0}: {1}
 > Couldn't remove r/{0}: {1}
 Não foi possível remover r/{0}: {1}
 
-> Add a community
-Adicionar uma comunidade
-
 > Add
 Adicionar
 
@@ -1093,6 +1090,9 @@ Nenhuma comunidade ainda
 
 > Remove r/{0}
 Remover r/{0}
+
+> Add r/{0}
+Adicionar r/{0}
 
 > View wiki
 Ver wiki

@@ -1084,9 +1084,6 @@ Nie udało się dodać r/{0}: {1}
 > Couldn't remove r/{0}: {1}
 Nie udało się usunąć r/{0}: {1}
 
-> Add a community
-Dodaj społeczność
-
 > Add
 Dodaj
 
@@ -1095,6 +1092,9 @@ Brak społeczności
 
 > Remove r/{0}
 Usuń r/{0}
+
+> Add r/{0}
+Dodaj r/{0}
 
 > View wiki
 Pokaż wiki

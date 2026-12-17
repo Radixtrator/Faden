@@ -1082,9 +1082,6 @@ r/{0} eklenemedi: {1}
 > Couldn't remove r/{0}: {1}
 r/{0} kaldırılamadı: {1}
 
-> Add a community
-Topluluk ekle
-
 > Add
 Ekle
 
@@ -1093,6 +1090,9 @@ Henüz topluluk yok
 
 > Remove r/{0}
 r/{0} kaldır
+
+> Add r/{0}
+r/{0} ekle
 
 > View wiki
 Wiki'yi görüntüle

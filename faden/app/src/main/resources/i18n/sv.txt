@@ -1082,9 +1082,6 @@ Kunde inte lägga till r/{0}: {1}
 > Couldn't remove r/{0}: {1}
 Kunde inte ta bort r/{0}: {1}
 
-> Add a community
-Lägg till en subreddit
-
 > Add
 Lägg till
 
@@ -1093,6 +1090,9 @@ Inga subreddits än
 
 > Remove r/{0}
 Ta bort r/{0}
+
+> Add r/{0}
+Lägg till r/{0}
 
 > View wiki
 Visa wiki
